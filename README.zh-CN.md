@@ -137,16 +137,14 @@ Mac 应用还会装一个在后台运行的小程序（登录项），窗口关�
 |---|---|
 | `coteam3/`、`run.py` | 核心，跑在每个人自己的电脑上。登录中转服务、收问题、通过只读的工具服务让编程 Agent 写草稿，并在 127.0.0.1 上提供应用显示的页面。Python 3.9 以上，只用标准库 |
 | `desktop-app/` | Mac 应用：包在核心外面的 Electron 外壳，负责窗口、菜单栏图标、通知和快捷提问窗口。见 [desktop-app/README.md](desktop-app/README.md) |
-| `relay/` | 团队所有成员连接的中转服务，以及给浏览器的网页和管理页。见 [relay/README.zh-CN.md](relay/README.zh-CN.md) |
+| `relay/` | 团队所有成员连接的中转服务，以及给浏览器的网页。见 [relay/README.zh-CN.md](relay/README.zh-CN.md) |
 | `tests/` | 核心和中转服务的测试，中英文各走一遍 |
 
 ## 自己部署中转服务
 
 公司可以把中转服务放在自己的服务器上，用自己的邮件服务：`relay/server.py` 就是一个 Python 文件。在应用的登录页点 **使用公司自己的服务**，填它的地址。
 
-![管理页：邀请码，以及申请的人怎么拿到邀请码](.github/screenshots/zh-admin.png)
-
-[relay/README.zh-CN.md](relay/README.zh-CN.md) 里有全部选项、Fly.io 的例子、备份和管理页的说明。管理页能管邀请码、团队和用户，看使用数据和服务状态，看不到任何人的对话。邀请码（`--invite-codes`）和浏览器用的网页（`--web`）都可以不开。
+[relay/README.zh-CN.md](relay/README.zh-CN.md) 里有全部选项、Fly.io 的例子和备份的说明。邀请码（`--invite-codes`）和浏览器用的网页（`--web`）都可以不开。
 
 ## 从源码运行
 

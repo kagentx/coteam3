@@ -169,7 +169,7 @@ The official relay is run by the author. A relay you run yourself sends nothing 
 |---|---|
 | `coteam3/`, `run.py` | The core, which runs on each person's computer. It logs in at a relay, takes in questions, has the coding agent write drafts through a read-only tool server, and serves the page the app shows on 127.0.0.1. Python 3.9+, standard library only |
 | `desktop-app/` | The Mac app: an Electron shell around the core, with the window, the menu bar icon, notifications and the quick-question window. See [desktop-app/README.md](desktop-app/README.md) (Chinese) |
-| `relay/` | The relay every member of a team connects to, the page for a browser, and the admin page. See [relay/README.md](relay/README.md) |
+| `relay/` | The relay every member of a team connects to, and the page for a browser. See [relay/README.md](relay/README.md) |
 | `tests/` | Tests for the core and the relay, in both languages |
 
 ## Run your own relay
@@ -177,11 +177,8 @@ The official relay is run by the author. A relay you run yourself sends nothing 
 A company can run the relay on its own server, with its own mail server: `relay/server.py` is one Python file. In the
 app, **Use your company's own server** on the login screen takes its address.
 
-![The admin page: invitation codes and how people who ask get one (the admin page is in Chinese only)](.github/screenshots/zh-admin.png)
-
-[relay/README.md](relay/README.md) has every option, a Fly.io example, backups and the admin page: invitation codes,
-teams and users, usage numbers and the service's state. It never shows anyone's conversations. Invitation codes are
-optional (`--invite-codes`), and so is the page for a browser (`--web`).
+[relay/README.md](relay/README.md) has every option, a Fly.io example and backups. Invitation codes are optional
+(`--invite-codes`), and so is the page for a browser (`--web`).
 
 ## Run it from source
 
