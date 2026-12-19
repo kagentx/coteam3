@@ -398,7 +398,9 @@ def main(argv=None):
         print('已装好后台 Agent。' if said == 'installed' else '后台 Agent 没装成：%s' % said, flush=True)
         return 0 if said == 'installed' else 1
     wait = 0
-    if a.keep_agent:
+    if a.keep_agent and os.environ.get('COTEAM3_AGENT') == '0':
+        print('agent: not kept: COTEAM3_AGENT=0', file=sys.stderr, flush=True)     # tests: the Mac's own agent is left as it is
+    elif a.keep_agent:
         try:
             said = keep_agent()
         except Exception as e:          # the app runs without it, as before

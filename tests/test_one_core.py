@@ -66,7 +66,7 @@ class OneCore(unittest.TestCase):
             self.assertEqual(json.load(f)['pid'], first.pid)
         first.kill()
         first.wait()
-        deadline = time.time() + 15
+        deadline = time.time() + 60                     # a slow computer (GitHub's) takes longer than 15 seconds
         while time.time() < deadline and stage(port) != 'login':
             time.sleep(0.3)
         self.assertEqual(stage(port), 'login')          # the same address, served by the second now

@@ -273,9 +273,10 @@ test('the real core ends by itself when what started it is gone', { timeout: 600
     setInterval(() => {}, 1000)
   `
   // COTEAM3_DATA: nothing of the person's own data is touched. COTEAM3_KEYCHAIN=0: nor their keychain.
+  // COTEAM3_AGENT=0: nor the small agent program on this Mac (--keep-agent would put this code in its place).
   // COTEAM3_RELAY: an address nothing listens on, so that nothing leaves this computer.
   const parent = spawn(process.execPath, ['-e', script], {
-    env: { ...process.env, COTEAM3_DATA: data, COTEAM3_KEYCHAIN: '0', COTEAM3_RELAY: 'http://127.0.0.1:9' },
+    env: { ...process.env, COTEAM3_DATA: data, COTEAM3_KEYCHAIN: '0', COTEAM3_AGENT: '0', COTEAM3_RELAY: 'http://127.0.0.1:9' },
     stdio: ['ignore', 'pipe', 'inherit'],
   })
   t.after(() => parent.kill('SIGKILL'))
