@@ -1,0 +1,8 @@
+# The relay's image (relay/Dockerfile, built from here) takes only these: the relay, and the app's own code for the page
+# for a browser. Nothing else of the repository goes to the builder.
+*
+!relay/server.py
+!relay/web.py
+!relay/admin.html
+!coteam3/
+coteam3/**/__pycache__

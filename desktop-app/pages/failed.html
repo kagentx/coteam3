@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Co Team 3</title>
+<style>
+body{margin:0;display:grid;place-items:center;height:100vh;background:#f6f6f8;color:#16161b;font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+div{max-width:440px;padding:24px}h1{font-size:20px;margin:0 0 8px}p{margin:0 0 8px;color:#565662}code{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+body{-webkit-app-region:drag;app-region:drag}
+div{-webkit-app-region:no-drag;app-region:no-drag}
+/* in English when the address ends in #en (windows.js: the language its owner reads the app in); no script may run here */
+#en{display:none}#en:target{display:block}#en:target~#zh{display:none}
+</style>
+</head>
+<body>
+<!-- Shown only when the program behind the app did not start, or ended on its own. When it runs, the window shows
+     that program's own page. The window has no title bar: it is moved by the empty part of this page, and the words
+     in the middle stay out of that, so the path of the log file can be selected. -->
+<div id="en" lang="en">
+  <h1>Co Team 3 didn't start</h1>
+  <p>The program behind the app didn't start, so there is nothing to show here.</p>
+  <p>Quit the app and open it again. If you see this again, send us this file:<br><code>~/Library/Logs/Co Team 3/shell.log</code></p>
+</div>
+<div id="zh">
+  <h1>Co Team 3 没有启动成功</h1>
+  <p>应用背后的程序没有启动起来，所以这里没有内容。</p>
+  <p>请退出应用再打开一次。还是这样的话，把这个文件发给我们：<br><code>~/Library/Logs/Co Team 3/shell.log</code></p>
+</div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+# The official relay of Co Team 3 on Fly.io: an example of putting one online (relay/README.md says what each setting does).
+#
+#   fly deploy --config relay/fly.toml --dockerfile relay/Dockerfile --ha=false      (from the repository's root: the image
+#   takes coteam3/ too, for the page for a browser)
+#
+# Three things are not here because they are not for a public file (fly secrets set ...): RELAY_KEY, the relay's key;
+# RELAY_SMTP_PASS, the mail service's API key; RELAY_ADMINS, the addresses that may use the page at /admin.
+
+app = "coteam3-relay"          # has to be unique on Fly.io: choose another if this one is taken
+primary_region = "iad"                  # US east (Ashburn): the cheapest region
+
+[env]
+  RELAY_DATA = "/data"
+  RELAY_CLIENT_IP_HEADER = "Fly-Client-IP"      # Fly's proxy puts the real client address there: limits are per address
+  RELAY_SMTP_HOST = "smtp.resend.com"
+  RELAY_SMTP_PORT = "587"
+  RELAY_SMTP_USER = "resend"
+  RELAY_MAIL_PER_DAY = "95"                     # Resend's free plan sends 100 a day: stop before it does
+  RELAY_MAIL_PER_DAY_NEW = "60"                 # of those, the most to people in no team yet: 35 stay for the members of teams
+  RELAY_FREE_SEATS = "3"                        # a team on the free plan: this many people, those invited counted
+  RELAY_SMTP_FROM = "Co Team 3 <login@coteam3.com>"
+  RELAY_APP_URL = "https://app.coteam3.com/download/mac"   # written into invitation mails: where the Mac app is downloaded
+  RELAY_INVITE_CODES = "1"                      # a team is started with an invitation code (made on the page at /admin)
+  RELAY_SIGNUP_URL = "https://coteam3.com/"     # shown in the app to someone without a code: where to ask for one
+  RELAY_TZ_HOURS = "8"                          # what is counted by the day: a day begins at midnight in Beijing
+  RELAY_WEB = "1"                               # the page for a browser too (relay/web.py), at app.coteam3.com
+  RELAY_WEB_URL = "https://app.coteam3.com"     # written into invitation mails: where to open it
+  RELAY_WEB_API_URL = "https://relay.coteam3.com"   # what the small agent program on a Mac talks to (the Mac app's too)
+  RELAY_WEB_DIST = "/data/dist"                 # the agent's bundle (relay/agent.sh), put there with fly ssh sftp
+
+[mounts]
+  source = "relay_data"                 # one volume, on one server: copies are taken elsewhere every day (relay/backup.sh)
+  destination = "/data"
+  snapshot_retention = 14               # Fly's own daily snapshots, kept two weeks instead of five days
+
+[http_service]
+  internal_port = 8787
+  force_https = true
+  auto_stop_machines = "off"            # always on: every member's computer waits here for what is new
+  auto_start_machines = false
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "connections"                # each computer that is on holds one connection open
+    soft_limit = 800
+    hard_limit = 1000
+
+  [[http_service.checks]]
+    grace_period = "10s"
+    interval = "30s"
+    method = "GET"
+    path = "/v1/health"
+    timeout = "5s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

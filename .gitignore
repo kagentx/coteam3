@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Electron: dependencies and build output
+desktop-app/node_modules/
+desktop-app/build/
+desktop-app/out.noindex/
+desktop-app/out/
+
+# secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+*.p12
+.claude/settings.local.json

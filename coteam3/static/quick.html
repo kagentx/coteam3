@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快捷提问</title><!-- zh-only: the script says it in its owner's language (render) -->
+<style>
+/* the same look as the main window (static/index.html): quiet, one blue, no cards */
+:root{--bg:#f6f6f7;--surface:#fff;--ink:#1d1d1f;--muted:#6e6e73;--faint:#8e8e93;--line:#d2d2d7;--hold:#5b9bf5;--ac:#0a66e8;--ok:#1a7f37;--ok-bg:#ebf7ef;--bad:#c4302b;--bad-bg:#fdecec}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",sans-serif}
+button,textarea,select{font:inherit;color:inherit}
+/* the Mac app draws this window's close button over the top left corner: the top strip stays empty */
+#box{height:100%;padding:34px 18px 14px;display:flex;flex-direction:column;gap:10px}
+.to{display:flex;align-items:center;gap:8px;font-weight:600}
+select{border:1px solid var(--line);border-radius:7px;padding:6px 10px;background:var(--surface);max-width:320px;font-weight:600}
+textarea{flex:1;width:100%;min-height:80px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface);resize:none;line-height:1.6}
+:focus-visible{outline:2px solid var(--hold);outline-offset:1px}
+.end{display:flex;align-items:center;gap:10px}.end .note{flex:1}
+.note{color:var(--muted);font-size:13px}
+.btn{border:1px solid var(--ac);background:var(--ac);color:#fff;border-radius:7px;padding:6px 14px;font-weight:600;font-size:14px;cursor:pointer;white-space:nowrap}
+.btn:disabled{opacity:.4;cursor:not-allowed}.btn.plain{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.link{border:0;background:none;color:var(--muted);font-size:13px;cursor:pointer;padding:2px 4px}.link:hover{color:var(--ink);text-decoration:underline}
+.err{color:var(--bad);background:var(--bad-bg);border-radius:8px;padding:6px 10px;font-size:13.5px}
+.done{flex:1;display:grid;place-items:center;text-align:center}.done b{display:block;color:var(--ok);font-size:17px}
+</style>
+</head>
+<body>
+<!-- The quick question window of the Mac app: brought up by a key anywhere on the computer. Pick a colleague, write,
+     Enter. The same page works in a browser at /quick. -->
+<div id="box"></div>
+<script>
+// The words in the language its owner reads the app in, as in static/index.html (coteam3/lang.py fills WORDS in)
+var WORDS = {};
+function lang(){ return (S && S.lang) || (/^zh/i.test((navigator.languages || [])[0] || navigator.language || '') ? 'zh' : 'en'); }
+function N_(text){ return text; }
+function tr(text, o){
+  var w = WORDS[lang()], s = (w && w[text]) || text.split('##')[0];      // '同事##左栏分组': what follows ## is never shown
+  return o ? s.replace(/\{(\w+)\}/g, function(m, k){ return k in o ? String(o[k]) : m; }) : s;
+}
+var S = null, err = '', sent = '', busy = false;
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function away(){ location.href = '/quick/close'; }                      // the Mac app hides the window instead of going there
+function whole(){ var to = document.getElementById('to'); location.href = '/quick/open' + (to && to.value ? '?peer=' + encodeURIComponent(to.value) : ''); }
+function people(){
+  var all = S.colleagues || [];             // colleagues first, oneself last: a quick question is nearly always for someone else
+  return all.filter(function(c){ return !c.me; }).concat(all.filter(function(c){ return c.me; }));
+}
+// what the box says before anything is written: whether the one who is picked looks at an answer before it is sent
+function hint(slug){
+  var c = people().filter(function(x){ return x.slug === slug; })[0] || people()[0] || {};
+  return tr('写下你想知道的事。') + (c.me && S.confirm === false ? tr('你的 Agent 查完资料就直接回答，不等你确认。') :
+    !c.me && c.auto ? tr('对方的 Agent 查完资料就直接回答你，本人通常没看过。') : tr('对方的 Agent 先查资料写草稿，本人确认后你才收到回答。'));
+}
+function render(){
+  var box = document.getElementById('box'), h;
+  document.documentElement.lang = lang() === 'zh' ? 'zh-CN' : lang();
+  document.title = tr('快捷提问');
+  if (!S) h = '<div class="done"><div class="note">' + esc(tr('正在连接…')) + '</div></div>';
+  else if (sent) h = '<div class="done"><div><b>' + esc(tr('已发给 {who} 的 Agent', {who: sent})) + '</b><div class="note">' + esc(tr('回答来了会通知你。')) + '</div></div></div>';
+  else if (S.stage !== 'in') h = '<div class="done"><div><div style="margin-bottom:10px">' + esc(S.stage === 'login' ? tr('还没有登录，登录后才能提问。') : tr('这台电脑现在不在团队里，还不能提问。')) +
+      '</div><button class="btn" id="whole">' + esc(tr('打开 Co Team 3')) + '</button></div></div>';
+  else {
+    var last = localStorage.getItem('quick-to') || '', list = people(), keep = (document.getElementById('q') || {}).value || '';
+    // "ask … 's agent", the list of colleagues in the middle: the words on either side of it, in the language's own order
+    var around = tr('问 {who} 的 Agent').split('{who}').map(function(x){ x = x.trim(); return x ? '<span>' + esc(x) + '</span>' : ''; });
+    h = '<div class="to">' + around[0] + '<select id="to" aria-label="' + esc(tr('问哪位同事')) + '">' + list.map(function(c){
+        return '<option value="' + esc(c.slug) + '"' + (c.slug === last ? ' selected' : '') + '>' + esc(c.name) + esc(c.me ? tr('（我自己）') : '') + esc(c.online ? '' : c.seen ? tr(' · 不在线') : tr(' · 还没登录')) + '</option>'; }).join('') +
+      '</select>' + (around[1] || '') + '</div>' +
+      '<textarea id="q" placeholder="' + esc(hint(list.some(function(c){ return c.slug === last; }) ? last : '')) + '">' + esc(keep) + '</textarea>' +
+      (err ? '<div class="err">' + esc(err) + '</div>' : '') +
+      '<div class="end"><span class="note">' + esc(tr('回车发出 · Shift+回车换行 · Esc 关闭')) + '</span><button class="link" id="whole">' + esc(tr('打开完整窗口')) + '</button><button class="btn" id="send"' + (busy ? ' disabled' : '') + '>' + esc(tr('发出')) + '</button></div>';
+  }
+  box.innerHTML = h;
+  var q = document.getElementById('q'); if (q) q.focus();
+}
+function load(){
+  return fetch('/api/state').then(function(r){ return r.json(); }).then(function(s){ S = s; })
+    .catch(function(){ S = {stage: 'gone'}; err = tr('连不上本机的程序，它可能已经退出'); }).then(render);
+}
+function send(){
+  var to = document.getElementById('to'), q = document.getElementById('q');
+  if (busy || !to || !q || !q.value.trim()) return;
+  busy = true; err = '';
+  var name = (people().filter(function(c){ return c.slug === to.value; })[0] || {}).name || '';
+  localStorage.setItem('quick-to', to.value);
+  fetch('/api/ask', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({to: to.value, text: q.value.trim()})})
+    .then(function(r){ return r.json(); }).catch(function(){ return {error: tr('连不上本机的程序，它可能已经退出')}; })
+    .then(function(d){
+      busy = false;
+      if (d.ok){ q.value = ''; sent = name; render(); setTimeout(function(){ sent = ''; away(); }, 1400); }
+      else { err = d.error || tr('没有发出去'); render(); }
+    });
+}
+document.addEventListener('click', function(e){
+  if (e.target.id === 'send') send();
+  if (e.target.id === 'whole') whole();
+});
+document.addEventListener('change', function(e){
+  var q = document.getElementById('q');
+  if (e.target.id === 'to' && q) q.placeholder = hint(e.target.value);
+});
+document.addEventListener('keydown', function(e){
+  if (e.key === 'Escape') return away();
+  // Enter sends; not while a Chinese input method is still composing the word
+  if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.keyCode !== 229 && e.target.id === 'q'){ e.preventDefault(); send(); }
+});
+// the Mac app calls this each time the window is brought up: the list of colleagues as it is now, the cursor in the box
+window.latQuick = function(){ sent = ''; err = ''; return load(); };
+load();
+</script>
+</body>
+</html>

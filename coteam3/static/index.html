@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Co Team 3</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAM00lEQVR4nNRbC3BU1Rn+7mPvbnaTzWPzZANJSAjyCE4egCJiVEQpWuwoUk0ZX9WxPlrbqvVRW+1MZxydOtW2jsrUjlO1MwqIWKVSQXkqKER5SgAJIeQdNslu9r33es5NNtnd7H3sZnl9Mzd/zv3vf85//nvO///n3LM8dEKSJENDw503BQKBm3iem8bzvI1h2Gy/329kGIbycS4o0cNLqIPo0RsKhb4TBGHVW2+9sYbcC+jpF6P1wPz587MrK2c8Rxr4mcfjNft8Pvh8flAaDAZxPoAYAUajcfgSkJZmcgqC6T9NTfse37Ztm0NNVtEA06cvE6ZP5x4xmy2/a2/vsLpcgziXbzpRajabYbdPGOjv73+uqUn6y8GD7/l1G2Du3LnW0tIp632+wLzOzk5cyCgsLIAgGDc0N3cv27lz/UAsn4u9sXDhkmkVFZXbOjq6qhwOx7BFqQ9AhIUvnLLT6YIohsonTy7+qc2W///jx492KxqgtrY+t7KybMvhw02ldJ6PgtQWNVgurLLf78Pp047syZNLl2RkWN5paWlxh3kjT9XW1hrKyiq/cDj6agcHB4ctiJRRUcgBVzQHyKwAk5YLmGzkypUvhheG1B5sh+Q6BZBLGmwjtAVSVyOYkCclemRkpMNqzfjqxImjl+3evVuOEnzYAHZ72ZPkrde6XK5RO0rjpLk1YCfMA/JqYcgqhxYYS5F8oaBuVIegF1LLBkhH10Aa+H5c+jidTuIc02YXFZU8Cex+Vm6T/qmuvjxv6tTS48ePN1viedWhx5S97hh+fjXYql+AzZmGVELs2Q/x2Grg5MZx6VdePtlFRkH5jh07umQfcOWV9a91dHTWkSRnxGJMxJTSXc6aAm7O0+Bm3E2GeR5SDcacD7a4HiiaB6n7W8DXl5h+wyA5jGC3Tyrav//b95kHHnjA1tHR297SctIQa6lwOZbG8iWGAzfzHnAXNci8swFJDCF05D2E9q0EI/pV9Yunf3FxsT893TaBKy4uWUri/S1JOz5TFgwLXgRXcs1Z6zwFScPB5s4EZ1+A0MlNxFF6E9KbZIucz+duZIPB0HU0rZWGPYUoSrKVwuUhKsXlM7aZMCx6kyhShXMFJrMMwsLXIZkLx+hHoaT/cJ+vY4klZ9HC6MPRlP4b7z6TezFp+FUy121IBqJvAKKzFSHi2EKdjRBPfwfRP4hkwKRPgHD1a4C1TLf+ZG1D/53FcxyXTwvUMlFxe7g8onAk31oCw+XPIxGI3n6IbVvJcN0CqXMXpJA/rqOSDBlg0+1gCi8BX34D+b9IV/30RQhXvQLf5w8DjkPq+hPq8fhgs3H5zI033uIjmZEAvTBlw7joDbCWQl2Pi4OdCB54A6Fj65AMGDK9+Mrl4Euu1vW8FPTAt37FUEKlgZKSSX42EPDLnY83TGKpxKdBuOKvujpPExj/Vy/A+8FSufN66o9Hxe69COz4PbybH4Po7tVslyE6Gmoe1lV/IBAU2ESUMVx8P7icSk0lRHc3vBvuQfDI6qQ6HY+Kp7bA89FyBFu3abbP2efrrFcEK4qirodhLYWh8mbNxkM9B+D9eAVER5PuzumlTMAF3+bfItS6RVUHiThYvfXyehs31j0CLYj9x+Hd+CAQdI/IVVXNxOLF19L0ExzHIhnQJW1j4zdYvXotaL7i3fwojPUvgrdfFvf5wLC/0ZxexDHyo3FTeX3N2y8FX1inqiSdn56Nv4QUGByRnz27DitXvoJUoL5+ARYtugYNDbfL9Xs/+zVMVzwPfmJ91HOB5k8RaHxZtT/hMu13xAhgYiw0WhZqfqOqnBRww7PpIUjuzij5pUuvRyoxY8Y0TJo0ESRqyfVTx2io+jkM5T8m0aYdgUPvkOmxWe6YWn8iyzx1BOGb0eniUJktuhRsZomqYr7Gf5A5f2SMvM2Wg1TDZrPJBgjr59+7EgGyHhhtN1p/tbJsgOi0EWMoR9fzKqBxPtC0CuFpFCnf09ODVKO3t0dV38SoHAWU00UKXsMAPvIG6Mosnvy6dR8hldi//wCam0+MaUdNfy3+iA8IDwuKkTSSbFtxmZMUFZJCAeJxP1SU37lzF26//W7ZeVVUlEdFgby8PJqJjamTfNyQPX4kaBTYs6cRq1atiao/KkTGaV+LL0eBSB8Qu57mJ14FNQTbvpSNMOpgxq7HqeJ79nwDxKzHly9fhqeeenxMnXRhdtdd90bVp7Ufoda+Gp/eipsJDoVGMv+zK6CGQOtWqMmrxV816JUfP1+keYCIUQfGRK+ajFmqioZ6D8Y4pGj56NATzR96M0qQNOVTwycjQM1BMMZMqBrA1TUuB6TY/RQ5OC0+NQYbPSyid07UDCBX7ulC+E3Gkx/iKfGhCm35VPBF6gSV8wDWpDwF6Iov9k2OjbNQ4SuPglh9kqtfmz88ApRXgzS+K0NSlNNDtZBsvYlS1f0A0aOcybFkj368jZ/rzo9kgkoPSSoGoLGU+ohUG2F0mJ61ESApMkNujVzelDOuxpVwtjov+wC1fXS1EUBhyKuKej5WXq2sjsTrS64sqfsAf/chVTWFsmugJn++jwBKY6JAtKUCp7arRgLBTlaKZBdWSV67rGWEMzsSZANEDocxlOz0+Nt2KSrJcAaYpt+qLK9B9XX+TFId+wH+ls+hBkv1vWQoqEeD+PWrVqtDfvx8+q/qapCWfSc+U1WUFdJhqb1fUV6tfiWcvdWgFP1dIGyp0T0zsubvb4G3Rf1jhKVqBQzEH8STj/cmKH9gYCBuXf39fbrkw2Vzzf3IbdiI3Ns2wlx9n+72I3yAtgUHvtD+EJq16CX5o2k8+Xj1HzoUP8IcOHBQ9xukbWbMfgh8xgRw5MqY8ytkXfs33fKUcoWFE57xer3DzY/um4fLsrPw9JIGJsKQexGUwHACjBMXwP3dWvrtO0o+4qmR+nt7T4OOvtraWrJVNnRa7/DhJjzxxNPo63Noyufc8C+YSurH6MFnl4M1psPXslVVniItLQ1MTc0ciR6IHNomCj8ojSlzGUUoWLEZWvB17sPp9feR7889qvUlXeaMsC15HcbiSxR1oOcMOv9Zo1lfVlaW+n7AkPWGysGBdjj3rIQWjAVVyF/+Ibi8WVHyqVjPc1mlyFu2WrXzFDQ866lf9gFhZwCFeBnJH9j1EvzkDWuBS8tB/s3vwXr5H0mItOquX41vnnErCm77BIacKZrte09s1V0/TYTksyJqcXSEhnzo/vAuMhpOQg/SqxrItPkc6Rffoa/+OJQvqEbO4leRXf+srjbFgAf92/+sq34yDfxMdfXslr6+vomi1h5VBDjyqaxg2RqyY5SpW4YekfGQnMLd9JFqbkGX2Lx1InFwV8A89ScwZJdCL0SSufasuxP+9t2az9JvFJmZmSeZqqrqrzweTx09J5TIeXxDYQ0Kbn4XySLk7ZONEiIRBuTbAiuYiWHLiI9LRzKgne/+4A6587r0NxhoFPiay88vmEtu1iT664+Qq53MtS1Im7wQrMGMRMHyJnBkz5En0YW3FoOzFJB7+o8qRYJ6/e73G4h/+ka3jCDIba2na4H/sSwbM0f0rapog+1v/wj+Lm3HeKYg+pyk87eR8Lt3jH5qZZZlyMWvZXNyrBuJAXyjzMQo3R3uePcmOPe+jbMN97FP0fb2dTGd10dJ8uWvq5v1KUe+tXtJNlhGpkC1KH/lTeK4LNlf9xzfBN/J7RDyZpDhnI8zieBAK7o/fhDOr/8uj4BE9RUEA73e3LDhkzVyUlhaWlposVib+/v7jUgB0iYvQta8RyHYtGN2IvC07oJr37/hPrqejP3kf7FGvL+vp2dwUmfnsa6RrL+8vPJlMiweooeQxv17AUJFQtPss2Gecj25loC3JHd8njo416E1GPj2TYQcR3W3r8Sn+T8pv3DkyKHHMMyRkZNTYbXZDNsDAf9Mvz8Q9xjreMppk+bBMvVGGGyV8h4CK1jAGCwkEozmEoH+kwj2NSPQd4JchDq+h+/Ul7IRUqEPDX2CYNzldg/Ut7a2eqIMQGG324ut1pydLpdzAj2okMj3+fOdT70+GfrfOxw9c9va2ka2u6MO7p06darV6XQstlgsTmotrfX0hcKnvyzNyEjv7e8/fW1k54GYERAGGQk2k8nyXyJ/icfjjno83n7B+cxPSzORt89u8nhct5AXPOawcVwDDIMtLZ3yoCDwz7jd7mw6JaSRtlK4vj9DZTqCTSZTFwntfzh27Ahdx8dd7KgZQEZxcXGO2Zz+p2AwdAfZRrYEgyLodnIoNERHmlSIu2eDTzNZ+hMausCh1GDgBwn31b6+nmd7enqcav3TNMCoAhJTVlaxlIgsIw1PJ07FRpQgl5T4QiCFIHq4iR69RA9y4SAxwqqjRw+vJSNC0iP/AwAAAP//Ojy5xwAAAAZJREFUAwBH6E2R1Y8YaAAAAABJRU5ErkJggg==">
+<style>
+/* The window holds the conversation and nothing else: colleagues on the left (those with something for its owner
+   to do on top), the conversation with one of them in the middle, the draft that waits for its owner on the right.
+   The team and "my agent" are dialogs over it, opened from the two corners of the sidebar. No cards: three panes and
+   hairlines; one accent colour, kept for the one thing to do next; what is selected is grey, not blue; what a
+   colleague's state is, is said in a line of words, not in a coloured tag. As in an app of the Mac's own, the words
+   of the window itself cannot be selected and the pointer stays an arrow; what was written by people can be copied.
+   In the Mac app the window has no title bar: the top row of each pane (--bar high) is what the window is moved by
+   (data-tauri-drag-region), and the sidebar's leaves room for the window's three buttons (body.overlay). */
+:root{--ac:#0a66e8;--ac2:#085ad0;--tx:#1d1d1f;--tx2:#6e6e73;--tx3:#8e8e93;--sep:#e2e2e6;--sep2:#efeff2;--sb:#ececef;--insp:#f6f6f7;--warn:#b25000;--ok:#1a7f37;--bad:#c4302b;--field:#d2d2d7;--sel:rgba(0,0,0,.08);--hov:rgba(0,0,0,.045);--fill:#efeff1;--fill2:#e6e6e9;--bar:52px}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;overflow:hidden;background:#fff;color:var(--tx);font:13px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased;cursor:default;-webkit-user-select:none;user-select:none}
+#root{height:100%}
+b,h1,h3,h4,h5,h6{font-weight:600}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:default}
+input,textarea,.sel,.mb,.qr,.bs{-webkit-user-select:text;user-select:text}.sel,.mb,.qr,.bs{cursor:text}
+:focus-visible{outline:2px solid #5b9bf5;outline-offset:1px}
+.b{border:1px solid transparent;background:var(--fill);border-radius:7px;padding:3px 12px;font-weight:400;white-space:nowrap}
+.b:hover{background:var(--fill2)}.b:active{background:#dcdce0}
+.b.pri{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:500}.b.pri:hover{background:var(--ac2)}
+.b.danger{color:var(--bad)}.b:disabled{opacity:.4}
+.b.q{border-color:transparent;background:none;box-shadow:none;color:var(--tx2)}.b.q:hover{background:var(--hov);color:var(--tx)}
+.b kbd{font:inherit;font-size:11.5px;opacity:.78;margin-left:8px}
+.ln{color:var(--ac);text-decoration:none}.ln:hover{text-decoration:underline}
+/* a button that looks like a link (grey words, underlined under the pointer) also takes the pointing hand, as a link does */
+.lk{border:0;background:none;color:var(--tx3);padding:0 2px;font-size:12px;white-space:nowrap;cursor:pointer}.lk:hover{color:var(--tx);text-decoration:underline}
+input[type=text],input[type=email],input[type=password],select{border:1px solid transparent;border-radius:7px;padding:4px 10px;background:var(--fill);min-width:0}
+textarea{border:1px solid var(--field);border-radius:6px;padding:4px 8px;background:#fff;min-width:0}
+.in .b,.in input[type=text]{background:#fff;border-color:var(--field)}.in .b:hover{background:#f6f6f7}.in .b.pri{background:var(--ac);border-color:var(--ac)}.in .b.pri:hover{background:var(--ac2)}
+input[type=text]:focus,input[type=email]:focus,input[type=password]:focus,select:focus,textarea.dr:focus{outline:3px solid rgba(10,102,232,.26);outline-offset:0;border-color:#6aa2f3}
+input[type=file]{font-size:12px;color:var(--tx2)}
+input[type=file]::file-selector-button{font:inherit;color:var(--tx);border:0;background:var(--fill);border-radius:7px;padding:4px 12px;margin-right:8px}
+.hint{color:var(--tx3);font-size:11.5px;margin:0}
+.mut{color:var(--tx3)}
+h6{margin:8px 0 0;font-size:11.5px;color:var(--tx3)}
+.rw{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.rw>input,.rw>select{flex:1}
+.wr{display:flex;gap:8px;color:var(--warn);font-size:12.5px}
+.wr i{flex:none;width:16px;height:16px;border-radius:50%;background:var(--warn);color:#fff;font-style:normal;font-size:11px;font-weight:700;display:grid;place-items:center;margin-top:1px}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:11.5px;font-weight:600;color:#fff;background:var(--c,#8e8e93);flex:none;position:relative}
+.av.on::after{content:"";position:absolute;right:-2px;bottom:-2px;width:9px;height:9px;border-radius:50%;background:#2fbf55;border:2px solid var(--ring,var(--sb))}
+.av.sm{width:26px;height:26px;font-size:10.5px}.av.sm::after{display:none}.av.big{width:52px;height:52px;font-size:18px}.av.big::after{display:none}
+/* what the window is moved by where a pane has no top row of its own; only in the Mac app */
+.grab{display:none}
+body.overlay .grab{display:block;flex:none;height:16px}
+body.overlay .gate>.grab,body.overlay .shb>.grab{position:absolute;top:0;left:0;right:0;height:var(--bar)}
+/* the Electron app moves the window by the same rows; a control in such a row stays a control. Under an open dialog only the dialog's own strip moves the window */
+body.overlay:not(:has(.shb)) [data-tauri-drag-region],body.overlay .shb>.grab{-webkit-app-region:drag;app-region:drag}
+body.overlay:not(:has(.shb)) [data-tauri-drag-region] :is(button,a,input,select,textarea,label,summary),body.overlay .sheet,body.overlay .card{-webkit-app-region:no-drag;app-region:no-drag}
+/* before the team is there: logging in, making a team */
+.gate{height:100%;display:grid;place-items:center;background:#fff;padding:20px;overflow:auto;position:relative}
+.card{width:100%;max-width:340px;display:grid;gap:12px}
+.card h1{font-size:19px;margin:0}.card p{margin:0;color:var(--tx2)}.card label{display:grid;gap:4px;font-size:12px;color:var(--tx2)}.card input{padding:7px 10px;font-size:14px}
+.card .b{padding:6px 14px}
+/* asking for an invitation code (the pages before a team is there) */
+.card .b.ap-big{padding:9px 14px;width:100%;font-size:14.5px;text-align:center;white-space:normal}
+.ap-q{display:grid;gap:5px}.ap-q>b{font-weight:550;font-size:13.5px}
+.ap-opt{display:flex;gap:9px;align-items:center;width:100%;text-align:left;border:0;border-radius:7px;padding:7px 10px;background:var(--fill);font-size:14px;white-space:normal}
+.ap-opt::before{content:"";flex:none;width:13px;height:13px;border-radius:50%;border:1.5px solid var(--tx3);background:#fff}
+.ap-opt[aria-checked=true]{background:rgba(10,102,232,.11)}.ap-opt[aria-checked=true]::before{border:4px solid var(--ac)}
+.card p.ap-w{color:var(--warn);font-size:12.5px}
+.ap-more{display:grid;gap:10px}.ap-more textarea{width:100%;min-height:60px;resize:vertical;font-size:14px;padding:7px 10px;border-color:transparent;background:var(--fill);border-radius:7px}
+.ap-more select{padding:7px 10px;font-size:14px}
+.ap-code{font:600 30px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;-webkit-user-select:text;user-select:text}
+.ap-way{display:grid;gap:5px}.ap-way small{color:var(--tx2);font-size:12.5px;line-height:1.5}
+.ap-steps{margin:0;padding-left:20px;display:grid;gap:8px}
+.ap-foot{border-top:1px solid var(--sep2);padding-top:10px;display:grid;gap:6px;font-size:12.5px;color:var(--tx2)}
+.ap-ok,.card p.ap-ok{font-size:12px;color:var(--ok)}
+.lk.ln{color:var(--ac);font-size:inherit}
+.msgline{border-radius:7px;padding:6px 10px;font-size:12.5px}.msgline.bad{color:var(--bad);background:#fdecec}.msgline.good{color:var(--ok);background:#ebf7ef}
+/* the three panes */
+.app{height:100%;display:grid;grid-template-columns:248px minmax(0,1fr) 372px;position:relative}
+.sb{background:var(--sb);border-right:1px solid var(--sep);display:flex;flex-direction:column;min-height:0}
+.sbt{height:var(--bar);flex:none;display:flex;align-items:center;padding:0 10px}
+body.overlay .sbt{padding-left:82px}      /* the Mac app: the window's three buttons are drawn over this corner */
+body.overlay.full .sbt{padding-left:10px} /* over the whole screen they are gone */
+.tm{border:0;background:none;font-weight:600;border-radius:6px;padding:4px 7px;display:flex;gap:4px;align-items:center;max-width:100%;min-width:0}.tm:hover{background:var(--hov)}
+.tm span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tm svg{flex:none;color:var(--tx3)}
+.sbl{flex:1;min-height:0;overflow:auto;padding:0 8px 8px;display:flex;flex-direction:column;gap:1px}
+.gl{font-size:11px;font-weight:600;color:var(--tx3);padding:10px 8px 4px}
+.r{border:0;background:none;text-align:left;border-radius:7px;padding:6px 8px;display:flex;gap:9px;align-items:center}
+.r:hover{background:var(--hov)}.r[aria-current=true]{background:var(--sel)}
+.r .t{flex:1;min-width:0;display:grid}.r b{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.r.need b{font-weight:600}
+.r small{color:var(--tx2);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.r .u{width:8px;height:8px;border-radius:50%;background:var(--ac);flex:none}
+.inv{border:0;background:none;text-align:left;border-radius:7px;padding:7px 9px;margin-top:6px;color:var(--tx2);display:flex;gap:7px;align-items:center}.inv:hover{background:var(--hov);color:var(--tx)}
+.mec{flex:none;border:0;border-top:1px solid var(--sep);background:none;display:flex;gap:9px;align-items:center;padding:9px 12px;text-align:left}.mec:hover{background:var(--hov)}
+.mec .t{flex:1;min-width:0;display:grid}.mec b{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mec small{color:var(--tx2);font-size:11.5px;display:flex;align-items:center;gap:5px}
+.mec small i{width:7px;height:7px;border-radius:50%;background:#2fbf55;flex:none}.mec small i.no{background:#e08a00}.mec svg{flex:none;color:var(--tx3)}
+.th{display:flex;flex-direction:column;min-width:0;min-height:0}
+.hd{height:var(--bar);flex:none;padding:0 18px;border-bottom:1px solid var(--sep);display:flex;gap:10px;align-items:center}
+.hd b{font-size:14px;white-space:nowrap}.hd>span{color:var(--tx2);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hd .end{margin-left:auto;flex:none}
+.ml{flex:1;min-height:0;overflow:auto;padding:10px 18px}
+/* a conversation reads as in a chat app: what the other side wrote on the left, what I wrote on the right, with my
+   own face; each in a soft bubble, grey for theirs, light blue for mine (the strong blue stays for the one thing to do) */
+.ms{display:flex;gap:10px;padding:7px 0;align-items:flex-start}
+.ms>div{flex:0 1 auto;min-width:0;max-width:min(76%,640px);display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.ms.me{flex-direction:row-reverse}.ms.me>div{align-items:flex-end}
+.mh{display:flex;gap:8px;align-items:baseline;font-size:11.5px;color:var(--tx3);padding:0 4px}.mh b{font-size:12px;font-weight:500;color:var(--tx2)}
+.ms.me .mh{flex-direction:row-reverse}
+.mh em{font-style:normal;font-weight:500;color:var(--ac)}.mh em.ok{color:var(--ok)}.mh em.mut{color:var(--tx2)}
+.mh .acts{display:flex;gap:6px;opacity:0}.ms:hover .acts,.ms:focus-within .acts{opacity:1}
+.mb{font-size:14px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f0f3;border-radius:16px;padding:8px 13px;max-width:100%}
+.ms.me .mb{background:#dde9fc}
+.ms.wait .mb{background:#eef5ff;box-shadow:inset 0 0 0 1.5px #7fb0f5}
+.ms .pg,.ms .sure,.ms .hint{width:380px;max-width:100%}
+.sure{margin-top:8px;border:1px solid var(--sep);border-radius:8px;padding:9px 11px;display:grid;gap:7px;background:var(--insp);font-size:12.5px;max-width:480px}
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:8px;max-width:460px}
+.pg span{border-top:3px solid #d9d9de;padding-top:3px;font-size:11.5px;color:var(--tx3)}
+.pg .d{border-color:var(--ac);color:var(--tx2)}.pg .n{border-color:var(--ac);color:var(--tx);font-weight:600}
+/* the box a question is written in: one rounded box, the button to send it a round one in its corner */
+.cm{padding:8px 18px 12px;display:grid;gap:5px}
+.cm .f{display:flex;flex-direction:column;gap:6px;border:1px solid var(--field);border-radius:12px;padding:8px 8px 8px 13px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.cm .f:focus-within{border-color:#8fb8f6;box-shadow:0 0 0 3px rgba(10,102,232,.14)}
+.cm textarea{flex:1;border:0;outline:0;resize:none;font-size:14px;line-height:1.5;padding:0;border-radius:0;background:none}
+.send{flex:none;width:28px;height:28px;border-radius:50%;border:0;padding:0;background:var(--ac);color:#fff;display:grid;place-items:center}.send:hover{background:var(--ac2)}
+.cm textarea:placeholder-shown+.send{background:#d6d6db}
+.in{background:var(--insp);border-left:1px solid var(--sep);display:flex;flex-direction:column;min-height:0;--ring:var(--insp)}
+.in header{padding:15px 16px 6px}
+.wr.nf{margin:4px 10px 8px;font-size:12px}.wr.nf small{display:block;color:var(--tx2);margin-top:3px}.nfb{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}.nfb .b{font-size:12px;padding:2px 10px;color:var(--tx)}
+.zh{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.zn{display:flex;align-items:center;gap:4px;flex:none}
+.in header .zn span{color:var(--tx2);font-size:12px;font-variant-numeric:tabular-nums;min-width:2.6em;text-align:center}
+.zn .ar{display:grid;place-items:center;width:24px;height:24px;padding:0;border:1px solid var(--field);border-radius:6px;background:#fff;color:var(--tx2);cursor:pointer}
+.zn .ar:hover{background:#f6f6f7;color:var(--tx)}
+.mh .lk.em{font-size:11.5px;font-weight:500;color:var(--ac)}.in header b{font-size:14px;display:block}.in header span{color:var(--tx2);font-size:12px}
+.isc{flex:1;min-height:0;overflow:auto;padding:0 16px 10px;display:grid;gap:6px;align-content:start;grid-auto-rows:max-content}
+.qr{background:#fff;border-radius:8px;padding:7px 10px;font-size:13.5px;white-space:pre-wrap;overflow-wrap:anywhere}
+textarea.dr{width:100%;min-height:170px;border-radius:8px;padding:9px 11px;font-size:14px;line-height:1.6;resize:vertical}
+.by{color:var(--tx3);font-size:11.5px;margin:0}
+.dis{border:0;background:none;color:var(--tx2);text-align:left;padding:2px 0;justify-self:start}
+.bs{font-size:12.5px;color:var(--tx2);display:grid;gap:2px;padding-left:14px}.bs code{font-family:ui-monospace,Menlo,monospace;font-size:11.5px}
+.in footer{border-top:1px solid var(--sep);padding:10px 16px 12px;display:grid;gap:6px}
+.in footer .pri{padding:7px;font-size:13.5px}.twob{display:grid;grid-template-columns:1fr 1fr;gap:6px}.twob .b{white-space:normal}
+.in footer small{color:var(--tx3);font-size:11.5px;text-align:center}
+.busy{display:grid;place-items:center;text-align:center;color:var(--tx2);padding:26px 10px;background:#fff;border-radius:8px}
+.bigc{display:grid;justify-items:center;gap:4px;padding:18px 0 6px;text-align:center}.bigc b{font-size:14px}
+.li{background:#fff;border-radius:8px;padding:7px 10px;display:flex;gap:8px;align-items:center}.li i{color:var(--ok);font-style:normal;font-weight:700}
+.gs{display:grid;background:#fff;border-radius:10px;overflow:hidden}
+.gs>div{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border-bottom:1px solid var(--sep2)}.gs>div:last-child{border:0}
+.gs .n{flex:none;width:22px;height:22px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:600}.gs .n.dn{background:var(--ok)}
+.gs .t{flex:1;min-width:0}.gs .t small{display:block;color:var(--tx2);font-size:12px}.gs .b{white-space:normal;text-align:left;margin-top:6px}
+.float{position:absolute;left:50%;top:60px;transform:translateX(-50%);z-index:9;max-width:70%;border-radius:10px;padding:7px 16px;font-size:13px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.float.good{background:rgba(40,40,44,.94);color:#fff}.float.bad{background:#fdecec;color:var(--bad);border:1px solid #f1c2c0}
+/* the dialogs over the conversation (the team, my agent): in the middle of the window, its parts listed on the left,
+   one part on the right; closed by the cross, by Esc, or by a click beside it */
+.shb{position:absolute;inset:0;background:rgba(0,0,0,.3);display:grid;place-items:center;z-index:7}
+.sheet{width:min(820px,calc(100% - 96px));height:min(580px,calc(100% - 96px));background:#fff;border-radius:12px;box-shadow:0 0 0 .5px rgba(0,0,0,.22),0 22px 70px rgba(0,0,0,.32);display:grid;grid-template-columns:196px minmax(0,1fr);overflow:hidden;--ring:#fff}
+/* asking before what cannot be undone (deleting): a small alert in the middle of the window, over everything;
+   closed by its buttons, by Esc, or by a click beside it */
+.alert{width:300px;background:#fff;border-radius:12px;box-shadow:0 0 0 .5px rgba(0,0,0,.22),0 22px 70px rgba(0,0,0,.32);padding:20px 18px 16px;display:grid;gap:6px;text-align:center}
+.alert b{font-size:13.5px}.alert p{margin:0;color:var(--tx2);font-size:12.5px}
+.alert blockquote{margin:4px 0 0;padding:7px 10px;background:var(--insp);border-radius:8px;color:var(--tx);font-size:12.5px;text-align:left;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.alert.wide{width:380px;text-align:left}.alert textarea{margin-top:6px;width:100%;box-sizing:border-box;font:inherit;font-size:13px;padding:8px 10px;border:1px solid var(--sep);border-radius:8px;resize:vertical}
+.qt{font-size:12px;color:var(--tx2);margin:2px 0 3px;border-left:2px solid var(--sep);padding-left:7px}
+.hd .who{all:unset;cursor:default;display:flex;align-items:baseline;gap:6px;flex:none}.hd .who small{color:var(--tx3);font-size:11.5px}.hd .who:hover small{color:var(--ac);text-decoration:underline}
+.alert .twob{margin-top:10px}.alert .b{padding:5px 12px}.alert .b.danger{background:var(--bad);border-color:var(--bad);color:#fff;font-weight:500}.alert .b.danger:hover{background:#a92823}
+.snav{background:var(--insp);border-right:1px solid var(--sep);padding:16px 8px;display:flex;flex-direction:column;gap:1px;min-height:0}
+.snav h4{margin:0 10px 10px;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.snav button{border:0;background:none;text-align:left;border-radius:7px;padding:5px 9px;display:flex;gap:8px;align-items:center}.snav button svg{flex:none;color:var(--tx2)}.snav button:hover{background:var(--hov)}.snav button[aria-current=true]{background:var(--sel);font-weight:500}
+.sbody{display:flex;flex-direction:column;min-width:0;min-height:0}
+.shd{flex:none;display:flex;align-items:center;gap:10px;padding:13px 14px 9px 24px}.shd h3{margin:0;font-size:16px;flex:1}
+.xb{border:0;background:none;width:26px;height:26px;border-radius:6px;padding:0;display:grid;place-items:center;color:var(--tx2)}.xb:hover{background:var(--hov);color:var(--tx)}
+.sc{flex:1;min-height:0;overflow:auto;padding:2px 24px 22px;display:grid;gap:14px;align-content:start}
+.sec{display:grid;gap:4px}.sec h5{margin:0;font-size:11.5px;color:var(--tx3)}
+.ls{border-top:1px solid var(--sep2)}
+.row{display:flex;gap:11px;align-items:center;padding:8px 0;border-bottom:1px solid var(--sep2);min-height:46px}
+.row .t{flex:1;min-width:0;overflow-wrap:anywhere}.row .t small{display:block;color:var(--tx3);font-size:11.5px}
+.row.dim .t,.row.dim .tile{color:var(--tx3)}.row.open{border-bottom-color:transparent}.row.top{align-items:flex-start}
+.row select{width:210px;flex:none}.row>time{color:var(--tx3);font-size:11.5px;white-space:nowrap}
+.seg{flex:none;display:flex;background:var(--fill);border-radius:8px;padding:2px;gap:1px}
+.seg button{border:0;background:none;border-radius:6px;padding:3px 12px;white-space:nowrap}.seg button:disabled{color:var(--tx3);opacity:.6}
+.seg button[aria-checked=true]{background:#fff;box-shadow:0 0 0 .5px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.14);font-weight:500}
+.ck{flex:none;width:16px;height:16px;display:grid;place-items:center;color:var(--ac)}
+.pp{position:relative;flex:none}
+.pb{border:0;background:var(--fill);border-radius:8px;padding:4px 9px 4px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between;min-width:190px;max-width:280px}
+.pb:hover,.pb[aria-expanded=true]{background:var(--fill2)}.pb span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pb svg{flex:none;color:var(--tx2)}
+.mn{position:absolute;right:0;top:calc(100% + 4px);z-index:3;min-width:100%;max-width:340px;max-height:260px;overflow:auto;background:#fff;border-radius:10px;padding:4px;display:grid;box-shadow:0 0 0 .5px rgba(0,0,0,.16),0 10px 30px rgba(0,0,0,.18)}
+.mn button{border:0;background:none;text-align:left;border-radius:6px;padding:5px 12px 5px 6px;display:flex;gap:6px;align-items:center;white-space:nowrap}
+.mn button:hover,.mn button:focus{background:var(--fill);outline:0}.mn button:disabled{color:var(--tx3);background:none}
+.tile{flex:none;width:28px;height:28px;border-radius:7px;background:#f0f0f3;color:#4b4b52;display:grid;place-items:center}
+.tile.tx{font-size:11px;font-weight:600;letter-spacing:.02em}
+.row .fold{all:unset;flex:1;min-width:0;overflow-wrap:anywhere;cursor:default}.row .fold small{display:block;color:var(--tx3);font-size:11.5px}
+.row .on{flex:none;display:flex;gap:3px;align-items:center;color:var(--tx2);font-size:12px;white-space:nowrap}.row .on svg{color:var(--ac)}.row .on.dim{color:var(--tx3)}
+.setup code,.hint code{font-size:11.5px;background:var(--fill);border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
+.setup .rw>span:first-child{flex:none;color:var(--tx2)}
+pre.er{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:11.5px;background:var(--fill);border-radius:6px;padding:6px 8px;color:var(--tx2)}
+.setup{padding:0 0 12px 39px;border-bottom:1px solid var(--sep2);display:grid;gap:6px}
+.setup textarea.dirs{width:100%;box-sizing:border-box;font:inherit;font-size:13px;line-height:1.6;padding:7px 10px;border-radius:8px;resize:vertical;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.rw.end{justify-content:flex-end}.lines{white-space:pre-line}.rw.end .hint{flex:1;margin:0;text-align:left}
+.st{display:flex;gap:9px;align-items:flex-start}.st i{flex:none;width:8px;height:8px;border-radius:50%;background:#2fbf55;margin-top:6px}.st.no i{background:#e08a00}
+.st b{display:block}.st small{color:var(--tx2);font-size:12px}
+.ns textarea{width:100%;box-sizing:border-box;font-size:13px;line-height:1.65;padding:8px 10px;border-radius:8px;resize:vertical;min-height:150px}
+.ns .st2{color:var(--tx3);font-size:11.5px;margin-left:auto}
+.warnline{color:var(--warn);font-size:12px;margin:0}
+.sw{width:34px;height:20px;border-radius:99px;border:0;background:#d9d9de;position:relative;padding:0;flex:none}
+.sw::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .15s}
+.sw[aria-checked=true]{background:var(--ac)}.sw[aria-checked=true]::after{transform:translateX(14px)}
+/* adding a system its owner uses ("添加其他系统"), and the two ways to connect Notion */
+.addb{border:0;background:none;text-align:left;border-radius:7px;padding:8px 6px;margin-top:4px;display:grid;grid-template-columns:28px 1fr;column-gap:11px;align-items:center;color:var(--ac)}
+.gst{margin:8px 0 0;padding:0;list-style:none;counter-reset:g}.gst li{counter-increment:g;display:grid;grid-template-columns:20px minmax(0,1fr) auto;column-gap:8px;align-items:start;padding:7px 0;border-top:1px solid var(--ln);font-size:12.5px;color:var(--tx)}.gst li::before{content:counter(g);width:18px;height:18px;border-radius:50%;background:#f0f0f3;color:var(--tx2);font-size:11px;display:grid;place-items:center;margin-top:1px}.gre{margin-top:6px}.gre summary{color:var(--ac);font-size:12px;cursor:pointer}.gst li small{display:block;color:var(--tx3);font-size:11.5px;margin-top:2px}.gst li .lk{margin-top:1px}
+.addb:hover{background:var(--hov)}.addb svg{justify-self:center}.addb small{grid-column:2;color:var(--tx3);font-size:11.5px}
+small.warn,.warn,.row .t small.warn{color:var(--warn)}
+.way{display:grid;gap:5px;justify-items:start}
+.or{display:flex;align-items:center;gap:8px;color:var(--tx3);font-size:11.5px}.or::before,.or::after{content:"";flex:1;border-top:1px solid var(--sep2)}
+.fm{display:grid;gap:11px}.fm:not(.cloud) .ifcloud,.fm.cloud .ifnot{display:none}
+.fl{display:grid;grid-template-columns:116px minmax(0,1fr);column-gap:12px;row-gap:3px;align-items:center}
+.fl>span{color:var(--tx2);text-align:right}.fl>small{grid-column:2;color:var(--tx3);font-size:11.5px}
+.fl textarea{width:100%;font-size:12.5px;font-family:ui-monospace,Menlo,monospace}
+.adv summary{color:var(--tx2);font-size:12px;cursor:default;padding-left:128px}.adv textarea{margin:6px 0 0 128px;width:calc(100% - 128px);font-size:12px;font-family:ui-monospace,Menlo,monospace}
+.lk.danger{color:var(--bad)}.lk.blue{color:var(--ac)}.lk svg{vertical-align:-1px}
+.shd .xb:first-child{margin-left:-8px}
+/* the conversation: answers are white with a thin line, questions filled; a day is said once, above its first message */
+.app.narrow{grid-template-columns:248px minmax(0,1fr) 300px}         /* no draft waits: the right pane gives the conversation room */
+.dsep{text-align:center;color:var(--tx3);font-size:11.5px;padding:8px 0 2px}
+.mb.ans,.ms.me .mb.ans{background:#fff;box-shadow:inset 0 0 0 1px #dcdce1}.ms.me .mb.ans{box-shadow:inset 0 0 0 1px #b9d1f7}
+.mb.rt{white-space:normal}.mb.rt p,.rich p{margin:0 0 6px}.mb.rt p:last-child,.rich p:last-child{margin:0}
+.mb.rt ol,.mb.rt ul,.rich ol,.rich ul{margin:2px 0 6px;padding-left:22px}.mb.rt li,.rich li{margin:2px 0}.mb.rt li>ol,.mb.rt li>ul,.rich li>ol,.rich li>ul{margin:2px 0}
+.mb.rt a,.rich a{color:var(--ac);text-decoration:none;cursor:pointer}.mb.rt a:hover{text-decoration:underline}
+.mb.rt code,.rich code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;background:rgba(0,0,0,.05);border-radius:4px;padding:0 4px}
+/* what can be done with a message (copy, ask on from it, answer again, delete): shown beside it under the pointer */
+.bw{display:flex;gap:6px;align-items:flex-end;max-width:100%;min-width:0}.ms.me .bw{flex-direction:row-reverse}
+.tools{display:flex;gap:2px;align-items:center;flex:none;opacity:0}.ms:hover .tools,.ms:focus-within .tools{opacity:1}
+.ti{width:26px;height:26px;border-radius:6px;border:0;background:none;color:var(--tx3);display:grid;place-items:center;padding:0;cursor:pointer}.ti:hover{background:var(--hov);color:var(--tx)}
+.qt.go{border-left-color:#b9d1f7;max-width:420px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* the top row: the note for my agent is a button; what is seldom done is under "…" */
+.hd .pen{border:1px solid var(--sep);background:#fff;border-radius:99px;padding:1px 10px 1px 8px;font-size:12px;color:var(--tx2);display:flex;gap:4px;align-items:center;flex:none;cursor:pointer}
+.hd .pen:hover{color:var(--tx);border-color:#c9c9ce}
+.more{border:0;background:none;width:28px;height:28px;border-radius:6px;display:grid;place-items:center;color:var(--tx2)}.more:hover,.more[aria-expanded=true]{background:var(--hov)}
+.mn .bad{color:var(--bad)}
+.hd>span.end{overflow:visible;display:flex;align-items:center}      /* its menu unfolds below it, over the conversation */
+/* under the box: what is sure now (here or not, how many questions their agent has), with its dot */
+.cm{grid-template-columns:minmax(0,1fr)}.cm .f{min-width:0}
+.cm .line{display:flex;gap:8px;align-items:flex-end}
+.stat{display:flex;gap:6px;align-items:baseline;font-size:12px;color:var(--tx2);padding:0 2px}
+.stat i{flex:none;width:7px;height:7px;border-radius:50%;background:#2fbf55;transform:translateY(-1px)}.stat i.off{background:#b8b8be}.stat i.queued{background:#e08a00}
+.stat.full{color:var(--warn)}
+.going{display:flex;gap:8px;align-items:center;background:var(--insp);border-radius:8px;padding:5px 6px 5px 9px;font-size:12.5px;color:var(--tx2)}
+.going span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* the right pane, no cards: a dot and a line */
+.onl{display:flex;gap:5px;align-items:center;color:var(--tx2);font-size:11.5px}.onl i{width:7px;height:7px;border-radius:50%;background:#2fbf55}.onl.off i{background:#b8b8be}
+.pen2{border:0;background:none;color:var(--ac);font-size:12px;padding:0;display:flex;gap:3px;align-items:center;cursor:pointer}.pen2:hover{text-decoration:underline}
+.fa{display:flex;gap:8px;align-items:baseline;padding:3px 2px;font-size:12.5px}
+.fa i{flex:none;width:6px;height:6px;border-radius:50%;background:var(--tx3);transform:translateY(-1px)}.fa i.g{background:#2fbf55}.fa i.w{background:#e08a00}
+/* the draft as it will be read: laid out, and written in directly */
+.rich{background:#fff;border:1px solid var(--field);border-radius:8px;padding:9px 11px;font-size:14px;line-height:1.6;min-height:150px;outline:0;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text;cursor:text}
+.rich:focus{border-color:#6aa2f3;outline:3px solid rgba(10,102,232,.26);outline-offset:0}
+.rich:empty::before{content:attr(data-ph);color:var(--tx3)}
+/* how it feels under the mouse: what is pointed at lights up softly, what is pressed is pressed, what opens opens
+   (the page is no longer put together anew on each change: morph, so these can run) */
+.r,.ti,.more,.hd .pen,.pen2,.lk,.b,.tm,.mec,.inv,.send,.snav button,.seg button,.mn button,.xb,.pb,.dis{transition:background-color .12s ease,color .12s ease,border-color .12s ease,box-shadow .12s ease,opacity .12s ease,transform .08s ease}
+.tools{transition:opacity .12s ease}
+.app{transition:grid-template-columns .18s ease}
+.r:active{background:rgba(0,0,0,.1)}.r[aria-current=true]:active{background:rgba(0,0,0,.12)}
+.ti:active,.more:active,.xb:active{background:rgba(0,0,0,.09);transform:scale(.94)}
+.lk:active,.pen2:active{opacity:.6}
+.hd .pen:active,.tm:active,.mec:active,.inv:active,.snav button:active,.mn button:active,.pb:active{background:rgba(0,0,0,.08)}
+.send:active{transform:scale(.92)}.b:active{transform:scale(.98)}
+@keyframes pop{from{opacity:0;transform:translateY(-4px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.mn{animation:pop .12s ease-out;transform-origin:top right}
+.shb{animation:fade .15s ease-out}.shb .sheet,.shb .alert{animation:pop .16s ease-out}
+.float{animation:fade .15s ease-out}
+.ms.new{animation:rise .18s ease-out}
+.going{animation:fade .12s ease-out}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+@media (max-width:1040px){.app{grid-template-columns:220px minmax(0,1fr) 330px}.app.narrow{grid-template-columns:220px minmax(0,1fr) 280px}}
+@media (max-width:900px){.app{grid-template-columns:200px minmax(0,1fr) 300px}.app.narrow{grid-template-columns:200px minmax(0,1fr) 260px}}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+// The language its owner reads the page in (coteam3/lang.py): the one the core says (chosen on the account, else this
+// window's), and before the core said anything, this window's own. Every word is written in Chinese where it is used;
+// WORDS, filled in by the server that sends this page, say it in each other language: tr('{n} 条', {n: 3}). N_ only
+// marks a sentence that is said later, through tr, where it is shown (a table of words made before the language is known).
+var WORDS = {};
+function lang(){ return (S && S.lang) || (/^zh/i.test((navigator.languages || [])[0] || navigator.language || '') ? 'zh' : 'en'); }
+function N_(text){ return text; }
+function tr(text, o){
+  const w = WORDS[lang()], s = (w && w[text]) || text.split('##')[0];      // '同事##左栏分组': what follows ## is never shown
+  return o ? s.replace(/\{(\w+)\}/g, (m, k) => k in o ? String(o[k]) : m) : s;
+}
+var S = null, T = null, LOG = null, peer = '', err = '', said = '', shown = '';
+var drafts = {};        // what its owner changed in a draft and the core does not have yet, or that is being changed here: {question: text}
+var saving = {};        // a change of a draft waiting to be kept by the core: {question: timer}
+var keptDraft = {};     // what the core last said it keeps of a draft changed here: {question: text}
+var typedAt = {};       // when a key was last pressed in a draft here: {question: ms}
+// a page in a browser with no computer of its owner's behind it now: nothing of an agent can be seen or set. With one
+// (mac_on), the browser is a window of that computer, as its own page is
+const far = () => !!(S && S.web && !S.mac_on);
+// the Mac app this page is shown in (it says its version in the address), and whether the relay has a newer one
+const SHELL = new URLSearchParams(location.search).get('shell') || '';
+function newer(a, b){ const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number);
+  for (let i = 0; i < Math.max(x.length, y.length); i++){ if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); } return false; }
+const appUpdate = () => !!(window.latShell && SHELL && S && S.latest_app && S.latest_app.version && newer(S.latest_app.version, SHELL));
+var kept = {};          // what was typed into the other boxes, by box: it is there again when the page is drawn anew
+var open = {};          // drafts whose "what it is based on" is unfolded: {question: true}
+var picked = '';        // the question whose draft the right pane shows (one at a time; '' the oldest)
+var goingOn = null;     // the answer the next question goes on from ("ask on from this one"): {peer, id, text}
+var drawnMsgs = {};     // colleague -> the messages already shown: only one that comes after eases in
+var threads = {};       // the conversation with each colleague as last fetched: switching to one shows it at once, the newest follows
+var asking = null;      // what waits for a second click: {type: 'del' | 'again' | 'clear' | 'decline', id}
+var menu = '';          // the list of choices that is unfolded under its button in a dialog ('' | 'model' | 'quick-key')
+var adding = '';        // adding a system: '' | 'pick' (which one) | the kind being filled in (connections.PRESETS)
+var setup = '';         // the source whose way to connect is unfolded in "my agent" ('' | 'notion' | 'localdocs')
+var gcheck = '';        // the team's Google file: '' | 'checking' | why it was not shared, said under its button (the dialog's top is out of sight there)
+var gwait = '';         // the Google service whose consent page was just opened in the browser: its line says what to look for there
+var sheet = '', part = 'members';       // the dialog over the conversation ('' | 'team' | 'agent'), and which part of it is shown
+var own = false;        // on the login page: the box for a company's own relay is shown (asked for by its link)
+// Asking for an invitation code, in no team yet (stage 'team', where the relay gives codes to who asks: S.apply).
+// view: '' what the relay says of this person (two questions / the code / asked and waiting); 'own' they have a code
+// from elsewhere and type it; 'dl' they pressed "download"; 'team' the code is theirs and they start the team here
+var ap = {view: '', mac: '', people: '', more: false, mailed: false};
+const WANT = new URLSearchParams(location.search).has('apply');        // came by the site's "request an invite code"
+function applying(){ return S && S.stage === 'team' && S.need_code && S.apply ? S.apply : null; }
+function narrow(){ return !!(S && S.web) && innerWidth < 720; }
+// On a phone the three columns have no room; logging in, asking for a code and reading it do
+function phoneOk(){ if (S.stage === 'login') return true; const a = applying(); return !!a && ap.view !== 'own' && a.state !== 'used'; }
+var scrolls = {}, jump = '';            // where each list was scrolled to; the list that is to show its newest line next
+// the question the first steps ask its owner's own agent, in the language they read the page in
+Object.defineProperty(window, 'SAMPLE', {get: () => tr('我这周主要在做什么？')});
+var CALLS = {search_sessions: N_('查会话记录'), search_local_docs: N_('查本机文件夹'), read_local_doc: N_('读本机文件'), search_notion: N_('查 Notion'), read_notion: N_('读 Notion 页面'),
+  search_mail: N_('查邮件'), read_mail: N_('读邮件'), list_events: N_('查日历'), find_sheet: N_('找表格'), read_sheet: N_('读表格')};
+// what was done in the team, as its record says it ("Alex invited mia@…"): each said in the language of now when it is read
+var DID = new Proxy({created: N_('新建了团队'), invited: N_('邀请了'), uninvited: N_('取消了对这个邮箱的邀请：'), joined: N_('加入了团队'), left: N_('离开了团队'), removed: N_('移出了'),
+  made_admin: N_('设为管理员：'), made_member: N_('取消了管理员：'), rules: N_('改了团队规则'), device: N_('在一台电脑上登录')}, {get: (o, k) => typeof k === 'string' && o[k] ? tr(o[k]) : undefined});
+var TOOLS = {claude:'Claude Code', codex:'Codex', cursor:'Cursor', qwen:'Qwen Code', opencode:'OpenCode', pi:'Pi'};
+var HUES = ['#3478f6', '#0e9f8e', '#d9822b', '#c2559a', '#7a5af8', '#2e9f4d', '#d1493f', '#4f7fa8'];
+if (window.latOverlay) document.body.classList.add('overlay');      // the Mac app: no title bar, the page leaves room for the window's three buttons
+window.latFull = function(on){ document.body.classList.toggle('full', !!on); };       // the Mac app says when the window is over the whole screen
+/* small drawings, a few lines each, in the colour of the words around them */
+const svg = (d, size, w) => '<svg viewBox="0 0 16 16" width="' + (size || 16) + '" height="' + (size || 16) + '" fill="none" stroke="currentColor" stroke-width="' + (w || 1.3) +
+  '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>';
+var SESSIONS = svg('M3 4.5 6.5 8 3 11.5M8.5 11.5H13');
+var IC = {down: svg('M4 6.5 8 10.5 12 6.5', 11, 1.6), right: svg('M6.5 4 10.5 8 6.5 12', 11, 1.6), both: svg('M5 6 8 3 11 6M5 10 8 13 11 10', 13, 1.5), x: svg('M4 4 12 12M12 4 4 12', 13, 1.5), check: svg('M3.5 8.5 6.5 11.5 12.5 4.5', 14, 1.8),
+  person: svg('M8 8.2a2.7 2.7 0 1 0 0-5.4 2.7 2.7 0 0 0 0 5.4zM2.8 13.6c.5-2.4 2.6-3.7 5.2-3.7s4.7 1.3 5.2 3.7'), people: svg('M6 8a2.4 2.4 0 1 0 0-4.8A2.4 2.4 0 0 0 6 8zM1.6 13.2c.4-2.1 2.2-3.2 4.4-3.2s4 1.1 4.4 3.2M10.6 3.4a2.3 2.3 0 0 1 0 4.4M12 10.2c1.3.4 2.2 1.4 2.5 3'),
+  shield: svg('M8 1.8 13 3.6v4.1c0 3-2.1 5.2-5 6.5-2.9-1.3-5-3.5-5-6.5V3.6z'), link: svg('M6.8 9.2a2.6 2.6 0 0 0 3.7 0l2.2-2.2a2.6 2.6 0 0 0-3.7-3.7l-.9.9M9.2 6.8a2.6 2.6 0 0 0-3.7 0L3.3 9a2.6 2.6 0 0 0 3.7 3.7l.9-.9'),
+  clock: svg('M8 14A6 6 0 1 0 8 2a6 6 0 0 0 0 12zM8 4.8V8l2.2 1.4'), keys: svg('M2 4.5h12v7H2zM4.5 7h.01M7 7h.01M9.5 7h.01M12 7h.01M5 9.4h6'), books: svg('M2.5 3h4.2v10H2.5zM6.7 3h3.2v10H6.7zM10.4 3.6l2.9-.7 2 9.3-2.9.7z', 16, 1.2),
+  up: svg('M8 13V3.5M3.8 7.5 8 3.3 12.2 7.5', 15, 1.8), plus: svg('M8 3.5v9M3.5 8h9', 13, 1.5), back: svg('M9.5 4 5.5 8 9.5 12', 12, 1.6), fwd: svg('M6.5 4 10.5 8 6.5 12', 12, 1.6),
+  out: svg('M6 3.5H3.5v9h9V10M9 3h4v4M13 3 7.5 8.5', 11, 1.4), web: svg('M8 14A6 6 0 1 0 8 2a6 6 0 0 0 0 12zM2 8h12M8 2c1.7 1.7 2.5 3.7 2.5 6S9.7 12.3 8 14C6.3 12.3 5.5 10.3 5.5 8S6.3 3.7 8 2z'),
+  claude: SESSIONS, codex: SESSIONS, cursor: SESSIONS,
+  localdocs: svg('M1.8 4.3c0-.8.6-1.4 1.4-1.4h2.9l1.5 1.6h5.2c.8 0 1.4.6 1.4 1.4v5.5c0 .8-.6 1.4-1.4 1.4H3.2c-.8 0-1.4-.6-1.4-1.4z'),
+  notion: svg('M4.2 1.8h5.1l3.5 3.5v7.9c0 .6-.4 1-1 1H4.2c-.6 0-1-.4-1-1V2.8c0-.6.4-1 1-1zM9.2 1.9v3.5h3.5M5.6 8.4h4.8M5.6 10.9h4.8'),
+  gmail: svg('M2 3.6h12v8.8H2zM2.3 4.2 8 8.7l5.7-4.5'), calendar: svg('M2.5 3.6h11v9.9h-11zM2.5 6.6h11M5.5 2v3M10.5 2v3'),
+  sheets: svg('M2.5 2.5h11v11h-11zM2.5 6.2h11M2.5 9.8h11M6.6 2.5v11'),
+  copy: svg('M5.5 5.5h7v7h-7zM10.5 5.5v-2h-7v7h2', 15, 1.3), reply: svg('M6.5 4 3 7.5 6.5 11M3 7.5h6.5a3.5 3.5 0 0 1 3.5 3.5V13', 15, 1.3),
+  pen: svg('M10.8 2.8l2.4 2.4-7.6 7.6-3 .6.6-3z', 12, 1.4), dots: svg('M3.5 8h.01M8 8h.01M12.5 8h.01', 16, 2.4)};
+
+function callName(t){
+  if (CALLS[t]) return tr(CALLS[t]);
+  const site = /^read_site_/.test(t) && S && (S.readers || []).filter(s => s.site && 'read_site_' + s.site.id === t)[0];
+  return site ? tr('查 {site}', {site: site.label}) : t;
+}
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const two = n => ('0' + n).slice(-2);
+function hm(t){ const d = new Date(t * 1000); return two(d.getHours()) + ':' + two(d.getMinutes()); }
+// a day as said in the page's language: 12-14 (2025-12-14 in another year); in English Dec 14 (Dec 14, 2025)
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function md(d, year){ return lang() === 'zh' ? (year ? d.getFullYear() + '-' : '') + (d.getMonth() + 1) + '-' + two(d.getDate()) : MONTHS[d.getMonth()] + ' ' + d.getDate() + (year ? ', ' + d.getFullYear() : ''); }
+function day(t){ return md(new Date(t * 1000)) + (lang() === 'zh' ? ' ' : ', ') + hm(t); }
+function when(t){ return new Date(t * 1000).toDateString() === new Date().toDateString() ? hm(t) : day(t); }
+// the day a message was written, as said above its first message of that day: 今天, 昨天, 12-14 (2025-12-14 in another year)
+function dayName(t){
+  const d = new Date(t * 1000), n = new Date(), k = Math.round((new Date(n.getFullYear(), n.getMonth(), n.getDate()) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 86400000);
+  return k === 0 ? tr('今天') : k === 1 ? tr('昨天') : md(d, d.getFullYear() !== n.getFullYear());
+}
+function ago(t){ const d = dayName(t); return lang() === 'zh' ? d + ' ' + hm(t) : /\d$/.test(d) ? d + ', ' + hm(t) : d.toLowerCase() + ' ' + hm(t); }      // within a sentence: "last online today 10:24"
+const oneLine = t => { const x = String(t || '').replace(/[*`#>]/g, '').replace(/\s+/g, ' ').trim(); return x.length > 60 ? x.slice(0, 60) + '…' : x; };
+
+/* a little of Markdown, as the agents write it: paragraphs, lists (one in another too), headings, **bold**, `code`, links.
+   What it is made from is escaped first; a link is opened by the program on this computer, in the browser (open-link). */
+function inline(t){          // t: escaped already
+  return t.replace(/`([^`\n]+)`/g, '<code>$1</code>').replace(/\*\*([^*\n]+?)\*\*/g, '<b>$1</b>')
+    // [text](link) and a bare link in one pass: a link made here is never looked at again (a link in a link's
+    // address would put a tag inside the attribute, and what follows it would be read as HTML)
+    .replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s)"<]+)\)|(^|[^"=>\/])(https?:\/\/[^\s<"]*[^\s<".,;:!?)\]」』，。；：！？、）])/g,
+      (m, text, link, before, bare) => link ? '<a data-href="' + link + '">' + text + '</a>' : before + '<a data-href="' + bare + '">' + bare + '</a>');
+}
+function md(text){
+  const out = [], stack = [];          // the lists open now: {tag, indent}
+  let para = [];
+  const flush = () => { if (para.length){ out.push('<p>' + para.map(inline).join('<br>') + '</p>'); para = []; } };
+  const close = to => { while (stack.length > to) out.push('</li></' + stack.pop().tag + '>'); };
+  esc(text).replace(/\r/g, '').split('\n').forEach(raw => {
+    const m = raw.match(/^(\s*)([-*+]|\d+[.)])\s+(.*)$/);
+    if (m){
+      flush();
+      const ind = m[1].replace(/\t/g, '    ').length, tag = /\d/.test(m[2]) ? 'ol' : 'ul';
+      while (stack.length && ind < stack[stack.length - 1].indent) out.push('</li></' + stack.pop().tag + '>');
+      const top = stack[stack.length - 1];
+      if (top && ind > top.indent){ stack.push({tag: tag, indent: ind}); out.push('<' + tag + '><li>'); }
+      else if (top && top.tag === tag) out.push('</li><li>');
+      else { if (top) out.push('</li></' + stack.pop().tag + '>'); stack.push({tag: tag, indent: ind}); out.push('<' + tag + (tag === 'ol' && parseInt(m[2]) > 1 ? ' start="' + parseInt(m[2]) + '"' : '') + '><li>'); }
+      out.push(inline(m[3]));
+      return;
+    }
+    if (!raw.trim()){ flush(); return; }
+    if (stack.length && /^\s/.test(raw)){ out.push('<br>' + inline(raw.trim())); return; }       // a line more of the item above
+    close(0);
+    const h = raw.match(/^#{1,6}\s+(.*)$/);
+    if (h){ flush(); out.push('<p><b>' + inline(h[1]) + '</b></p>'); return; }
+    para.push(raw);
+  });
+  flush(); close(0);
+  return out.join('');
+}
+// back from the laid-out draft its owner wrote in, to the text that is sent
+function mdOf(root){
+  const kids = n => [].slice.call(n.childNodes);
+  const inl = nodes => nodes.map(c => {
+    if (c.nodeType === 3) return c.nodeValue;
+    if (c.nodeType !== 1) return '';
+    const t = c.tagName;
+    if (t === 'BR') return '\n';
+    if (t === 'B' || t === 'STRONG'){ const x = inl(kids(c)); return x.trim() ? '**' + x + '**' : x; }
+    if (t === 'CODE') return '`' + c.textContent + '`';
+    if (t === 'A'){ const h = c.getAttribute('data-href') || '', x = inl(kids(c)); return h && x !== h ? '[' + x + '](' + h + ')' : x || h; }
+    if (t === 'OL' || t === 'UL') return '\n' + list(c, 0) + '\n';
+    if (t === 'P' || t === 'DIV' || t === 'LI') return inl(kids(c)) + '\n';
+    return inl(kids(c));
+  }).join('');
+  const list = (l, depth) => { let i = parseInt(l.getAttribute('start') || '1');
+    return kids(l).filter(c => c.tagName === 'LI').map(li => {
+      const own = kids(li).filter(c => !(c.nodeType === 1 && /^(OL|UL)$/.test(c.tagName))), subs = kids(li).filter(c => c.nodeType === 1 && /^(OL|UL)$/.test(c.tagName));
+      const pad = '   '.repeat(depth), text = inl(own).replace(/\n+$/, '').replace(/\n/g, '\n' + pad + '   ');
+      return pad + (l.tagName === 'OL' ? (i++) + '. ' : '- ') + text + subs.map(x => '\n' + list(x, depth + 1)).join('');
+    }).join('\n'); };
+  const block = n => kids(n).map(c => c.nodeType === 1 && /^(OL|UL)$/.test(c.tagName) ? '\n' + list(c, 0) + '\n\n' :
+    c.nodeType === 1 && c.tagName === 'P' ? inl(kids(c)) + '\n\n' : c.nodeType === 1 && c.tagName === 'DIV' ? block(c) + '\n' : inl([c])).join('');
+  return block(root).replace(/ /g, ' ').replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+// where the caret is in a laid-out box, counted in letters: the box is drawn anew now and then
+function caretAt(el){
+  const s = getSelection(); if (!s.rangeCount || !el.contains(s.anchorNode)) return null;
+  const r = document.createRange(); r.selectNodeContents(el); r.setEnd(s.getRangeAt(0).endContainer, s.getRangeAt(0).endOffset);
+  return r.toString().length;
+}
+function caretTo(el, n){
+  el.focus();
+  const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let t;
+  while ((t = w.nextNode())){ if (n <= t.length){ const r = document.createRange(); r.setStart(t, n); r.collapse(true); const s = getSelection(); s.removeAllRanges(); s.addRange(r); return; } n -= t.length; }
+}
+// how long a colleague took to answer me (T.pace: seconds, oldest first, the last 30 days)
+function took(x){
+  const n = x < 3600 ? Math.max(1, Math.round(x / 60)) : x < 86400 ? Math.round(x / 3600) : Math.round(x / 86400);
+  if (x < 3600) return n === 1 ? tr('1 分钟') : tr('{n} 分钟', {n: n});
+  if (x < 86400) return n === 1 ? tr('1 小时') : tr('{n} 小时', {n: n});
+  return n === 1 ? tr('1 天') : tr('{n} 天', {n: n});
+}
+var WITHIN = [60, 300, 600, 900, 1200, 1800, 2700, 3600, 7200, 10800, 21600, 43200, 86400, 172800, 259200, 604800];
+function paceLine(){          // only once they answered me 5 times in 30 days: fewer say nothing of what is usual
+  const p = (T.pace || []).slice(-5);
+  if (p.length < 5) return '';
+  const fourth = p.slice().sort((a, b) => a - b)[3], top = WITHIN.filter(w => w >= fourth)[0] || fourth, n = p.filter(x => x <= top).length;
+  return n === 5 ? tr('最近 5 次都在 {t}内回答你。', {t: took(top)}) : tr('最近 5 次，有 {n} 次在 {t}内回答你。', {n: n, t: took(top)});
+}
+function copyText(t){
+  const done = () => tell(tr('已复制'));
+  if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t).then(done, () => copyOld(t, done));
+  return copyOld(t, done);
+}
+function copyOld(t, done){ const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); done(); } catch (x) {} a.remove(); }
+function get(path){ return fetch('/api/' + path).then(r => r.json()); }
+function post(path, body){
+  said = '';
+  return fetch('/api/' + path, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body || {})})
+    .then(r => r.json().then(d => { err = d.error || ''; return d; }))
+    .catch(() => { err = S && S.web ? tr('连不上服务器，请检查网络后再试') : tr('这个页面连不上本机的程序，它可能已经退出'); return {}; })
+    .then(d => load(true).then(() => { if (d.asked_here) tell(d.said, 30000); return d; }));      // asked on the Mac first: not done yet
+}
+function val(key){ const e = document.querySelector('[data-f="' + key + '"]'); return e ? e.value.trim() : ''; }
+var diag = null;             // what "send diagnostics" would send, once its owner asked to see it (the account page)
+var diagBusy = '';           // 'reading' or 'sending': the button says so at once
+var composing = false;       // a Chinese input method is putting a word together: the box it is in must not be replaced
+function busy(){ const a = document.activeElement; return composing || !!(a && a.tagName === 'SELECT'); }
+function tell(text, ms){ said = text; render(); clearTimeout(tell.t); tell.t = setTimeout(() => { if (said === text){ said = ''; render(); } }, ms || 6000); }
+function clearBox(key){ delete kept[key]; const e = document.querySelector('[data-f="' + key + '"]'); if (e) e.value = ''; }
+function forget(){ [].forEach.call(arguments, k => { delete kept[k]; }); shown = ''; }       // what is shown in these boxes is again what is saved
+/* a face for a name: its initials (the last two characters of a Chinese name) on a colour of its own */
+function ini(name){
+  const n = String(name || '').trim();
+  if (!n) return '?';
+  if (/[㐀-鿿]/.test(n)) return n.replace(/\s+/g, '').slice(-2);
+  const p = n.split(/\s+/);
+  return (p[0][0] + (p.length > 1 ? p[p.length - 1][0] : '')).toUpperCase();
+}
+function hue(key){ let h = 0; for (const ch of String(key)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return HUES[h % HUES.length]; }
+function av(name, key, on, cls){ return '<span class="av ' + (cls || '') + (on ? ' on' : '') + '" style="--c:' + (key ? hue(key) : '#7d7d85') + '" aria-hidden="true">' + esc(ini(name)) + '</span>'; }
+const me = () => S.colleagues.find(c => c.me);
+const oops = () => err ? '<div class="msgline bad">' + esc(err) + '</div>' : '';
+const notes = () => oops() + (said ? '<div class="msgline good">' + esc(said) + '</div>' : '');
+const GATE = '<div class="gate"><div class="grab" data-tauri-drag-region></div>';        // before the team is there: one thing in the middle of the window
+
+function load(force){
+  return get(SHELL ? 'state?w=mac' : 'state').then(s => {         // in the Mac app's window: the relay counts who uses it, by the day
+    S = s;
+    if (s.mac_on) agentCmd = '';
+    if (s.stage !== 'in'){ T = null; return; }
+    if ((!peer || !s.colleagues.some(c => c.slug === peer)) && s.colleagues.length) peer = (s.colleagues.find(c => c.need) || s.colleagues[0]).slug;      // what waits for its owner first
+    const p = peer, more = [p ? fetchThread(p).then(t => { if (p === peer) T = t; }) : null];          // a colleague clicked meanwhile: theirs stays
+    s.colleagues.forEach(c => { if (!(c.slug in threads) && c.slug !== p) fetchThread(c.slug); });      // each one once, ahead of a click
+    // answers that went to this colleague without me: once their conversation is in front of me, I am told here and
+    // their line stops saying so (the core keeps it until then, also while this window is closed)
+    const sent = s.colleagues.find(c => c.slug === peer && c.sent_unseen);
+    if (sent && !sheet && !busy() && document.visibilityState === 'visible' && document.hasFocus()) more.push(more[0].then(() => {
+      if (!T) return;
+      sent.sent_unseen = 0;
+      fetch('/api/seen', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({with: sent.slug})}).catch(() => {});
+      tell(tr('你的 Agent 已自动回答 {who}，没有经过你确认。不对的话，在那个问题上点「重新回答」。', {who: sent.name}));
+    }));
+    if (sheet === 'team') more.push(get('log').then(l => { LOG = l.log || null; }));
+    return Promise.all(more);
+  }).catch(() => { err = tr('这个页面连不上本机的程序，它可能已经退出'); })
+    .then(() => { if (force || !busy()) render(); });
+}
+
+function fetchThread(who){ return get('thread?with=' + encodeURIComponent(who)).then(t => { t = t.error ? null : t; threads[who] = t; return t; }); }
+function render(){
+  settleDrafts();
+  // drawn again only when what it shows changed: a page that redraws every few seconds loses the place its owner was at
+  const now = JSON.stringify([S && Object.assign({}, S, {now: 0, synced: 0}), T, LOG, peer, err, said, open, asking, setup, menu, sheet, part, own, adding, goingOn, agentCmd, ap, narrow(), kept.unsaid, diag, diagBusy, picked, gcheck, gwait]);
+  if (now === shown) return;
+  shown = now;
+  const root = document.getElementById('root'), a = document.activeElement;
+  const focus = a && a.dataset && a.dataset.f ? {key: a.dataset.f, at: a.isContentEditable ? null : a.selectionStart, to: a.selectionEnd, top: a.scrollTop, caret: a.isContentEditable ? caretAt(a) : null} : null;
+  root.querySelectorAll('[data-keep]').forEach(e => { kept[e.dataset.f] = e.value; });
+  root.querySelectorAll('[data-scroll]').forEach(e => { scrolls[e.dataset.scroll] = {top: e.scrollTop, end: e.scrollHeight - e.scrollTop - e.clientHeight < 40}; });
+  if (jump){ delete scrolls[jump]; jump = ''; }
+  document.documentElement.lang = lang() === 'zh' ? 'zh-CN' : lang();
+  const html = !S ? GATE + '<div class="card"><p>' + esc(tr('正在连接…')) + '</p>' + notes() + '</div></div>' : narrow() && !phoneOk() ? small() : S.stage === 'in' ? app() : gate();
+  const drawn = document.createElement('template'); drawn.innerHTML = html;
+  kids(root, drawn.content);          // only what is different changes (morph)
+  root.querySelectorAll('[data-keep]').forEach(e => { const v = kept[e.dataset.f];
+    if (v != null && e.value !== v && (e.tagName !== 'SELECT' || [].some.call(e.options, o => o.value === v))) e.value = v; });
+  root.querySelectorAll('[data-scroll]').forEach(e => { const was = scrolls[e.dataset.scroll];
+    const top = e.dataset.newest != null && (!was || was.end) ? e.scrollHeight : was ? was.top : 0;      // a conversation opens at its newest message, and stays there
+    if (Math.abs(e.scrollTop - top) > 1) e.scrollTop = top; });
+  // the box being written in is mostly still there and still has the caret; only one that was made anew gets it back
+  if (focus){ const e = root.querySelector('[data-f="' + focus.key + '"]'); if (e && e !== document.activeElement){ if (focus.caret != null) caretTo(e, focus.caret); else e.focus(); try { if (focus.at != null) e.setSelectionRange(focus.at, focus.to); } catch (x) {} e.scrollTop = focus.top || 0; } }
+}
+
+/* The page is not put together anew each time something changes: what is drawn now is laid over what is there, and
+   only what differs changes. So what is under the pointer stays under it (no flicker of its highlight), what was
+   selected stays selected, a box keeps its caret and a list where it was scrolled to, and a change can be eased in.
+   Two children are the same one when their tag and their key are: a message, a colleague, a box, a list each have one. */
+function keyOf(n){
+  if (n.nodeType !== 1) return '';
+  const a = k => n.getAttribute(k);
+  return a('data-key') || (n.id ? '#' + n.id : '') || (a('data-f') ? 'f:' + a('data-f') : '') || (a('data-peer') ? 'p:' + a('data-peer') : '') || (a('data-scroll') ? 's:' + a('data-scroll') : '');
+}
+function alike(a, b){ return a.nodeType === b.nodeType && (a.nodeType !== 1 || (a.tagName === b.tagName && keyOf(a) === keyOf(b))); }
+function morph(from, to){          // from: in the page; to: just drawn, not in the page
+  if (from.nodeType !== 1){ if (from.nodeValue !== to.nodeValue) from.nodeValue = to.nodeValue; return; }
+  [].slice.call(from.attributes).forEach(x => { if (!to.hasAttribute(x.name)) from.removeAttribute(x.name); });
+  [].slice.call(to.attributes).forEach(x => { if (from.getAttribute(x.name) !== x.value) from.setAttribute(x.name, x.value); });
+  if (from.tagName === 'TEXTAREA') return;                              // what is written in it is its own (data-keep)
+  // being written in. A draft is so only while what was changed here is its own (drafts, settleDrafts): once that is
+  // kept and left a moment, the draft is the core's again, and what the other window changed shows, caret or not
+  if (from.isContentEditable && from.contains(document.activeElement) && (!from.dataset.draft || drafts[from.dataset.draft] != null)) return;
+  kids(from, to);
+}
+function kids(from, to){
+  const old = [].slice.call(from.childNodes), keyed = {}, used = new Set(), want = [].slice.call(to.childNodes);
+  old.forEach(n => { const k = keyOf(n); if (k && !keyed[k]) keyed[k] = n; });
+  let at = 0;           // the next old child without a key that may be used again
+  want.forEach((n, i) => {
+    const k = keyOf(n);
+    let m = null;
+    if (k) m = keyed[k] && !used.has(keyed[k]) && alike(keyed[k], n) ? keyed[k] : null;
+    else {
+      while (at < old.length && (keyOf(old[at]) || used.has(old[at]))) at++;
+      if (at < old.length && alike(old[at], n)) m = old[at++];
+    }
+    if (m){ used.add(m); morph(m, n); } else m = n;          // a new one moves from what was drawn into the page
+    if (from.childNodes[i] !== m) from.insertBefore(m, from.childNodes[i] || null);
+  });
+  while (from.childNodes.length > want.length) from.removeChild(from.lastChild);
+}
+
+/* ---------- before the team is there ---------- */
+function small(){          // the page in a browser that is too narrow for its three columns: a phone
+  return GATE + '<div class="card"><h1>' + esc(tr('请在电脑上打开')) + '</h1><p>' + esc(tr('Co Team 3 要在电脑上用：左边同事、中间对话、右边草稿，手机屏幕放不下。用电脑的浏览器打开这个网址就行。')) + '</p></div></div>';
+}
+// Asking for an invitation code: two questions that have to be answered, two that need not
+function askPage(a, e){
+  const pick = (key, list) => list.map(o => '<button class="ap-opt" role="radio" aria-checked="' + (ap[key] === o[0]) + '" data-do="ap-pick" data-name="' + key + ':' + o[0] + '">' + esc(o[1]) + '</button>').join('');
+  const ready = ap.mac && ap.people;
+  return GATE + '<div class="card"><h1>' + esc(tr('再回答两个问题')) + '</h1><p>' + esc(tr('邀请码会记在 {email} 名下。', {email: S.id})) + '</p>' +
+    '<div class="ap-q" role="radiogroup"><b>' + esc(tr('你的 Mac 是哪种？')) + '</b>' + pick('mac', [['as', tr('Apple 芯片（M1 及以后）')], ['intel', tr('Intel 芯片')], ['none', tr('没有 Mac')]]) +
+      (ap.mac && ap.mac !== 'as' ? '<p class="ap-w">' + esc(tr('Agent 要装在 Apple 芯片的 Mac 上。没有的话，你可以在网页上提问、自己写回答。')) + '</p>' : '') + '</div>' +
+    '<div class="ap-q" role="radiogroup"><b>' + esc(tr('打算几个人一起用？')) + '</b>' + pick('people', [['1', tr('先我自己试试')], ['3', tr('2–3 人')], ['4', tr('4 人以上')]]) +
+      (ap.people === '4' && a.seats && a.seats < 4 ? '<p class="ap-w">' + esc(tr('现在一个团队最多 {n} 人。', {n: a.seats})) + '</p>' : '') + '</div>' +
+    (ap.more ? '<div class="ap-more"><label>' + esc(tr('你在团队里是？')) + '<select data-f="ap-role" data-keep><option value="">' + esc(tr('不选')) + '</option><option value="lead">' + esc(tr('团队负责人或老板')) + '</option><option value="member">' + esc(tr('团队成员')) + '</option><option value="solo">' + esc(tr('我一个人工作')) + '</option></select></label>' +
+      '<label>' + esc(tr('最想用它解决什么问题？')) + '<textarea data-f="ap-why" data-keep maxlength="500"></textarea></label></div>' :
+      '<div><button class="lk" data-do="ap-more">' + esc(tr('还想多说一点（选填）')) + '</button></div>') + e +
+    '<div class="rw"><button class="b pri" data-do="ap-send"' + (ready ? '' : ' disabled') + '>' + esc(tr('申请邀请码')) + '</button>' + (ready ? '' : '<span class="hint">' + esc(tr('两道题都选了才能申请')) + '</span>') + '</div>' +
+    '<div class="ap-foot"><span>' + esc(tr('被同事邀请了？不用申请。请管理员用 {email} 邀请你，然后重新登录。', {email: S.id})) + '</span>' +
+    '<span>' + ownLink() + '<button class="lk" data-do="logout">' + esc(tr('退出登录')) + '</button></span></div></div></div>';
+}
+// "I have a code already": it is typed where the team is started, which a phone has no room for
+function ownLink(){ return narrow() ? '' : '<button class="lk" data-do="ap-own">' + esc(tr('已经有邀请码？直接填')) + '</button> · '; }
+// The code is theirs: shown at once, with the two ways to go on. On a phone: the next step is at a computer
+function gotPage(a, e){
+  const head = '<div class="card"><h1>' + esc(tr('你的邀请码')) + '</h1><div class="ap-code">' + esc(a.code) + '</div><p>' +
+    esc(a.seats ? tr('记在 {email} 名下，能建一个团队，最多 {n} 人。', {email: S.id, n: a.seats}) : tr('记在 {email} 名下，能建一个团队。', {email: S.id})) + '</p>';
+  if (narrow()) return GATE + head + '<p style="color:var(--tx)">' + esc(tr('接下来要在电脑上做。在电脑上打开 {site}，用 {email} 登录，邀请码会自动填好。', {site: location.host, email: S.id})) + '</p>' + e +
+    (ap.mailed ? '<p class="ap-ok">' + esc(tr('已发到 {email}。', {email: S.id})) + '</p>' : '<button class="b pri ap-big" data-do="ap-mail">' + esc(tr('把这段话发到我的邮箱')) + '</button>') +
+    '<div class="ap-foot"><span><button class="lk" data-do="logout">' + esc(tr('退出登录')) + '</button></span></div></div></div>';
+  return GATE + head + e +
+    (S.download ? '<div class="ap-way"><button class="b pri ap-big" data-do="ap-dl">' + esc(tr('下载 Mac 版')) + '</button><small>' + esc(tr('Apple 芯片。装好后用 {email} 登录，邀请码会自动填好。Agent 就在这台 Mac 上替你查资料、写草稿。', {email: S.id})) + '</small></div>' +
+      '<div class="ap-way"><button class="b ap-big" data-do="ap-web">' + esc(tr('先在网页上建团队')) + '</button><small>' + esc(tr('以后再装 Mac 版也行，团队和对话都在。')) + '</small></div>' :
+      '<button class="b pri ap-big" data-do="ap-web">' + esc(tr('在网页上建团队')) + '</button>') +
+    '<div class="ap-foot"><span><button class="lk" data-do="logout">' + esc(tr('退出登录')) + '</button></span></div></div></div>';
+}
+// "Download" was pressed: the page stays, and says what to do once the app is there
+function dlPage(a, e){
+  return GATE + '<div class="card"><h1>' + esc(tr('正在下载 Mac 版')) + '</h1><p>' + tr('没开始下载？{link}', {link: '<button class="lk ln" data-do="ap-dl">' + esc(tr('再点一次')) + '</button>'}) + '</p>' +
+    '<ol class="ap-steps"><li>' + esc(tr('打开下载好的安装包（.dmg），把 Co Team 3 拖进「应用程序」。')) + '</li><li>' + esc(tr('打开 Co Team 3，用 {email} 登录。', {email: S.id})) + '</li>' +
+    '<li>' + esc(tr('邀请码 {code} 已经填好，写个团队名字就建好了。', {code: a.code})) + '</li></ol>' + e +
+    '<div class="ap-foot"><span>' + tr('现在不方便装？{link}', {link: '<button class="lk ln" data-do="ap-web">' + esc(tr('先在网页上建团队')) + '</button>'}) + '</span>' +
+    '<span><button class="lk" data-do="ap-back">' + esc(tr('返回')) + '</button></span></div></div></div>';
+}
+function gate(){
+  const e = notes();
+  if (S.stage === 'login') return GATE + '' + (S.sent ?
+    '<div class="card"><h1>' + esc(tr('填验证码')) + '</h1><p>' + esc(tr('验证码已发到 {email}，10 分钟内有效。', {email: S.email})) + '</p><label>' + esc(tr('验证码')) + '<input type="text" data-f="code" data-keep inputmode="numeric" autocomplete="one-time-code"></label>' + e +
+      '<div class="rw"><button class="b pri" data-do="finish">' + esc(WANT ? tr('下一步') : tr('登录')) + '</button><button class="lk" data-do="restart">' + esc(tr('换一个邮箱')) + '</button></div></div>' :
+    '<div class="card"><h1>' + esc(WANT ? tr('申请邀请码') : tr('登录 Co Team 3')) + '</h1><p>' + esc(WANT ? tr('先用邮箱收一个验证码，确认这个邮箱是你的。企业邮箱和个人邮箱都可以。') : tr('用邮箱登录，企业邮箱和个人邮箱都可以。我们会发一个验证码到这个邮箱。')) + '</p><label>' + esc(tr('邮箱')) + '<input type="email" data-f="email" data-keep value="' + esc(S.email) + '" autocomplete="email"></label>' +
+      (S.official && !own && !S.own ? '' : '<label>' + esc(S.official ? tr('公司自己的服务器地址（留空就用官方服务）') : tr('公司自己的服务器地址')) + '<input type="text" data-f="relay" data-keep value="' + esc(S.own || !S.official ? S.relay : '') + '" placeholder="https://relay.example.com"></label>') + e +
+      '<div class="rw"><button class="b pri" data-do="start">' + esc(tr('获取验证码')) + '</button>' + (S.official && !own && !S.own && !S.web ? '<button class="lk" data-do="own">' + esc(tr('使用公司自己的服务')) + '</button>' : '') + '</div>' +
+      (WANT ? '<div class="ap-foot"><span>' + esc(tr('已经在用 Co Team 3？也在这里登录。')) + '</span></div>' : '') + '</div>') + '</div>';
+  if (S.stage === 'team'){
+    const a = applying(), mine = a && a.state === 'got' ? a.code : '';
+    if (a && ap.view !== 'own'){
+      if (a.state === 'none') return askPage(a, e);
+      if (a.state === 'waiting') return GATE + '<div class="card"><h1>' + esc(tr('已申请')) + '</h1><p>' +
+        esc(a.why === 'full' ? tr('今天的邀请码发完了。明天有名额时，会自动发到 {email}。', {email: S.id}) : tr('批准后会发邮件到 {email}。', {email: S.id})) + '</p>' + e +
+        '<div class="ap-foot"><span>' + ownLink() + '<button class="lk" data-do="logout">' + esc(tr('退出登录')) + '</button></span></div></div></div>';
+      // the code is theirs. In a browser: where to go with it (the Mac app, or here). In the Mac app: the team at once
+      if (mine && S.web && ap.view !== 'team') return ap.view === 'dl' && !narrow() ? dlPage(a, e) : gotPage(a, e);
+    }
+    if (mine && !kept['team-code']) kept['team-code'] = mine;
+    const back = a && (ap.view === 'own' || (mine && S.web)) ? '<button class="lk" data-do="ap-back">' + esc(tr('返回')) + '</button>' : '';
+    return GATE + '<div class="card"><h1>' + esc(tr('新建团队')) + '</h1><p>' + esc(tr('{id} 还没有被邀请进任何团队。新建一个，你就是它的管理员；或者请管理员用这个邮箱邀请你，然后重新登录。', {id: S.id})) + '</p>' +
+    (S.need_code ? (a ? (mine ? '' : '<p>' + esc(tr('有邀请码就填在下面，一个码能建一个团队。')) + '</p>') :
+      '<p>' + (S.signup ? tr('现在是邀请体验：新建团队要填邀请码，一个码能建一个团队。还没有邀请码？{link}。', {link: '<a class="ln" href="#" data-href="' + esc(S.signup) + '">' + esc(tr('去申请')) + '</a>'}) :
+      esc(tr('现在是邀请体验：新建团队要填邀请码，一个码能建一个团队。还没有邀请码？请向管理这个服务器的人要。'))) + '</p>') +
+      '<label>' + esc(tr('邀请码')) + '<input type="text" data-f="team-code" data-keep maxlength="12" autocapitalize="characters" autocomplete="off" spellcheck="false" value="' + esc(mine) + '" placeholder="' + esc(tr('5 位字母和数字')) + '">' +
+      (mine ? '<span class="ap-ok">' + esc(tr('邀请码已填好')) + '</span>' : '') + '</label>' : '') +
+    '<label>' + esc(tr('团队名字')) + '<input type="text" data-f="team-name" data-keep></label>' + e + '<div class="rw"><button class="b pri" data-do="create">' + esc(tr('新建团队')) + '</button>' + back + '<button class="lk" data-do="logout">' + esc(tr('退出登录')) + '</button></div></div></div>';
+  }
+  return GATE + '<div class="card"><h1>' + esc(S.removed ? tr('你已经不在这个团队里') : S.elsewhere ? tr('你的账号已在另一台电脑上启用') : tr('正在加入团队…')) + '</h1><p>' +
+    esc(S.removed ? tr('管理员把你移出了团队，这台电脑不能再收发消息。') : S.elsewhere ? tr('一个账号同一时间只在一台电脑上运行。想回到这台电脑，点下面的按钮，另一台会自动停用。你的对话两边都看得到。') : tr('稍等片刻。')) + '</p>' + e +
+    '<div class="rw">' + (S.elsewhere && !S.removed ? '<button class="b pri" data-do="claim">' + esc(tr('改回在这台电脑上用')) + '</button>' : '') + '<button class="lk" data-do="logout">' + esc(tr('退出登录')) + '</button></div></div></div>';
+}
+
+/* ---------- the window: colleagues, the conversation with one, the draft ---------- */
+function sideText(c){
+  if (c.need) return c.manual ? (far() ? tr('等你回答') : tr('没写出草稿，要你自己答')) : c.unsure ? tr('草稿已写好 · {n} 处拿不准', {n: c.unsure}) : tr('草稿已写好');
+  if (c.cooking) return tr('Agent 正在写草稿');
+  if (c.sent_unseen) return c.sent_unseen > 1 ? tr('已自动回答 {n} 条，你还没看过', {n: c.sent_unseen}) : tr('已自动回答，你还没看过');
+  if (c.asking) return tr('等对方回答');
+  if (c.me) return tr('问自己，试试我的 Agent');
+  return c.online ? tr('在线') : c.seen ? tr('不在线 · 上次在线 {when}', {when: ago(c.seen)}) : tr('还没有登录 Co Team 3');
+}
+function app(){
+  const mine = S.colleagues.filter(c => c.need || c.cooking), rest = S.colleagues.filter(c => !(c.need || c.cooking)).sort((a, b) => !!b.sent_unseen - !!a.sent_unseen), on = S.readers.filter(s => s.on && s.ok).length, ok = S.tool && on;
+  const row = c => '<button class="r' + (c.need ? ' need' : '') + '" data-peer="' + esc(c.slug) + '" aria-current="' + (c.slug === peer) + '">' + av(c.name, c.me ? '' : c.slug, c.online) + '<span class="t"><b>' + esc(c.name) + esc(c.me ? tr('（我自己）') : '') + '</b><small>' + esc(sideText(c)) + '</small></span>' +
+    (c.need ? '<i class="u" title="' + esc(tr('要你处理')) + '"></i>' : c.sent_unseen ? '<i class="u" style="background:var(--tx3)" title="' + esc(tr('自动发出的回答，你还没看过')) + '"></i>' : '') + '</button>';
+  const old = !S.update ? '' : S.download ? tr('这个版本太旧，服务器已经不支持了，现在收发不了消息。请下载新版：{url}', {url: S.download}) : tr('这个版本太旧，服务器已经不支持了，现在收发不了消息。请向管理这个服务器的人要新版。');
+  const word = sheet ? said : err || said || old;          // in a dialog, what went wrong is said in the dialog itself
+  return '<div class="app' + (T && !T.zones.length ? ' narrow' : '') + '"><aside class="sb"><div class="sbt" data-tauri-drag-region="deep"><button class="tm" data-do="team" data-part="members" title="' + esc(tr('团队：成员、邀请、规则')) + '"><span>' + esc(S.roster.team || tr('团队')) + '</span>' + IC.down + '</button></div>' +
+    '<div class="sbl" data-scroll="sbl">' + notesOff() + (mine.length ? '<div class="gl">' + esc(tr('要你处理 · {n}', {n: mine.length})) + '</div>' + mine.map(row).join('') : '') + (rest.length ? '<div class="gl">' + esc(mine.length ? tr('其他同事') : tr('同事##左栏分组')) + '</div>' + rest.map(row).join('') : '') +
+      (S.roster.admin ? '<button class="inv" data-do="team" data-part="invite">' + IC.plus + esc(tr('邀请同事')) + '</button>' : '') + '</div>' +
+    (appUpdate() ? '<div class="hint" style="padding:6px 14px">' + tr('Mac 应用有新版本 {v}。{link}，装好后重新打开应用。', {v: esc(S.latest_app.version), link: '<a class="ln" href="#" data-href="' + esc(S.latest_app.url) + '">' + esc(tr('下载')) + '</a>'}) + '</div>' : '') +
+    '<button class="mec" data-do="agent" title="' + esc(tr('我的 Agent 和账号')) + '">' + av(S.me, '', true) + '<span class="t"><b>' + esc(S.me) + '</b><small><i class="' + ((far() ? S.mac : !ok) ? 'no' : '') + '"></i>' +
+      esc(far() ? (S.mac ? tr('你的 Mac 现在没开') : tr('问题由你回答')) : ok ? (on === 1 ? tr('Agent 就绪 · 能查 1 类') : tr('Agent 就绪 · 能查 {n} 类', {n: on})) : !S.tool ? tr('Agent 写不了草稿') : tr('Agent 查不到资料')) + '</small></span>' + IC.both + '</button></aside>' +
+    thread() + side() + (sheet ? panel() : '') + sure() + (word ? '<div class="float ' + (!sheet && (err || word === old) ? 'bad' : 'good') + '">' + esc(word) + '</div>' : '') + '</div>';
+}
+function message(m, bar, quote, fresh){
+  const mine = T.me || m.out, who = mine ? S.me : T.with, waits = m.kind === 'q' && m.waiting && (T.me || !m.out), on = asking && asking.id === m.id, ans = m.kind === 'a';
+  let more = '';
+  if (on && asking.type === 'again') more = '<div class="sure"><div>' + esc(tr('你的 Agent 会重新查资料，写一份新草稿给你确认。之前发出的回答还留着，要删可以单独删。')) + '</div><input type="text" data-f="again" data-keep placeholder="' + esc(tr('想让它怎么改，可以不填')) + '">' +
+    '<div class="rw"><button class="b pri" data-do="again-yes" data-id="' + esc(m.id) + '" data-conv="' + esc(m.conv) + '">' + esc(tr('让我的 Agent 重新回答')) + '</button><button class="b" data-do="cancel">' + esc(tr('算了')) + '</button></div></div>';
+  const text = m.text || (m.answer === 'talk' ? tr('这个问题我们当面聊。') : '');
+  // the top of a message says only who, when, and whether its owner looked at it; the rest is beside it, under the pointer
+  const state = ans ? (m.answer === 'declined' ? '<em class="mut">' + esc(tr('不回答')) + '</em>' : m.answer === 'talk' ? '<em class="mut">' + esc(tr('改成当面聊')) + '</em>' :
+      m.auto ? '<em class="mut">' + esc(mine ? tr('Agent 自动回答，你没看过') : tr('Agent 自动回答，本人没看过##{who}', {who: who})) + '</em>' : '<em class="ok">✓ ' + esc(mine ? tr('你确认过') : tr('本人确认##{who}', {who: who})) + '</em>') :
+    waits ? (T.zones.length > 1 ? '<button class="lk em" data-do="zone" data-id="' + esc(m.id) + '">' + esc(tr('等你回答 · 看草稿')) + '</button>' : '<em>' + esc(tr('等你回答')) + '</em>') : '';
+  const tools = (ans && text ? '<button class="ti" data-do="copy" data-id="' + esc(m.id) + '" title="' + esc(tr('复制')) + '" aria-label="' + esc(tr('复制')) + '">' + IC.copy + '</button>' : '') +
+    (ans && !m.out && m.answer === 'answered' && text ? '<button class="ti" data-do="go-on" data-id="' + esc(m.id) + '" title="' + esc(tr('接着这条问')) + '" aria-label="' + esc(tr('接着这条问')) + '">' + IC.reply + '</button>' : '') +
+    (m.again && !far() ? '<button class="lk" data-do="again" data-id="' + esc(m.id) + '">' + esc(tr('重新回答')) + '</button>' : '') + (m.deletable ? '<button class="lk" data-do="del" data-id="' + esc(m.id) + '">' + esc(tr('删除')) + '</button>' : '');
+  // which side: what I wrote on the right; in the conversation with myself my question is on the right and the answer on the left
+  return '<div class="ms' + (m.out ? ' me' : '') + (waits ? ' wait' : '') + (fresh ? ' new' : '') + '" data-key="m:' + esc(m.id) + '">' + av(who, mine ? '' : T.slug, false, 'sm') + '<div><div class="mh">' + (m.out ? '' : '<b>' + esc(m.by) + '</b>') + '<span>' + hm(m.at) + '</span>' + state + '</div>' +
+    (quote ? '<div class="qt">' + esc(tr('回答：{q}', {q: quote})) + '</div>' : '') + (m.quote ? '<div class="qt go" title="' + esc(m.quote) + '">' + esc(tr('接着问：{q}', {q: oneLine(m.quote)})) + '</div>' : '') +
+    '<div class="bw"><div class="mb' + (ans ? ' ans rt' : '') + '">' + (ans ? md(text) : esc(text)) + '</div>' + (tools ? '<span class="tools">' + tools + '</span>' : '') + '</div>' + (bar || '') + more + '</div></div>';
+}
+// questions are answered one by one, not always in the order they were asked: an answer that does not come right
+// after its question says which one it answers
+function quoteOf(m, before){
+  if (m.kind !== 'a' || !m.covers || !m.covers.length || (before && before.kind === 'q' && m.covers.indexOf(before.id) >= 0 && m.covers.length === 1)) return '';
+  const zh = lang() === 'zh', qs = T.messages.filter(x => x.kind === 'q' && m.covers.indexOf(x.id) >= 0).map(x => (zh ? '「' : '“') + (x.text.length > 40 ? x.text.slice(0, 40) + '…' : x.text) + (zh ? '」' : '”'));
+  return qs.join(zh ? '、' : ', ');
+}
+function sure(){          // deleting a message, or the whole conversation: asked in an alert over the window
+  if (asking && asking.type === 'install') return installSure();
+  if (T && !T.me && asking && asking.type === 'about') return about();
+  if (!T || !asking || (asking.type !== 'del' && asking.type !== 'clear')) return '';
+  const m = asking.type === 'del' && T.messages.find(x => x.id === asking.id);
+  if (asking.type === 'del' && !m) return '';
+  const gone = T.me ? tr('删除后不能恢复。') : tr('删除后不能恢复，{who} 那边也会删掉。', {who: T.with});
+  return '<div class="shb" data-do="cancel"><div class="grab" data-tauri-drag-region></div><div class="alert" data-stop role="alertdialog" aria-label="' + esc(m ? tr('删除这条消息') : tr('清空对话')) + '">' +
+    (m ? '<b>' + esc(tr('删除这条消息？')) + '</b><blockquote>' + esc(m.text || (m.answer === 'talk' ? tr('这个问题我们当面聊。') : '')) + '</blockquote><p>' + esc(gone) + '</p>' :
+      '<b>' + esc(T.me ? tr('清空你和自己的全部对话？') : tr('清空你和 {who} 的全部对话？', {who: T.with})) + '</b><p>' + esc(T.me ? tr('全部消息都会删掉，不能恢复。') : tr('双方的全部消息都会删掉，不能恢复。')) + '</p>') +
+    '<div class="twob"><button class="b" data-do="cancel" data-f="sure-no">' + esc(tr('取消')) + '</button><button class="b danger" data-do="' + (m ? 'del-yes' : 'clear-yes') + '" data-id="' + (m ? esc(m.id) : '') + '">' + esc(m ? tr('删除') : tr('全部删掉')) + '</button></div></div></div>';
+}
+function installSure(){          // what installing runs is said before it runs
+  const x = S.tools.filter(y => y.tool === asking.id)[0];
+  if (!x) return '';
+  return '<div class="shb" data-do="cancel"><div class="grab" data-tauri-drag-region></div><div class="alert wide" data-stop role="alertdialog" aria-label="' + esc(tr('安装 {tool}', {tool: x.label})) + '">' +
+    '<b>' + esc(tr('安装 {tool}？', {tool: x.label})) + '</b><p>' + esc(tr('会在后台运行 {tool} 官方的安装命令，大约一两分钟：', {tool: x.label})) + '</p><pre class="er">' + esc(x.install) + '</pre><p>' + esc(tr('装好后还要登录一次才能用。')) + '</p>' +
+    '<div class="twob"><button class="b" data-do="cancel" data-f="sure-no">' + esc(tr('取消')) + '</button><button class="b pri" data-do="tool-install-yes">' + esc(tr('安装')) + '</button></div></div></div>';
+}
+// while a tool is being installed, the page looks at it every few seconds, until it is installed or failed
+function lookSoon(t){
+  return new Promise(done => { const again = () => post('tools-check', {}).then(r => { if (!r.ok) return done();
+    S.tools = r.tools; S.tool = r.tool; const x = S.tools.filter(y => y.tool === t)[0] || {}; render();
+    if (x.installing) setTimeout(again, 4000); else { if (x.installed) tell(x.ready ? tr('{tool} 装好了，可以用了。', {tool: label(t)}) : tr('{tool} 装好了，再登录一次就能用。', {tool: label(t)})); else if (x.install_error) tell(tr('{tool} 没有装成，原因写在它下面。', {tool: label(t)})); done(); } });
+    setTimeout(again, 4000); });
+}
+function about(){          // what its owner wants their agent to know about this colleague: on this computer only
+  const who = T.with;
+  return '<div class="shb" data-do="cancel"><div class="grab" data-tauri-drag-region></div><div class="alert wide" data-stop role="dialog" aria-label="' + esc(tr('关于 {who} 的说明', {who: who})) + '">' +
+    '<b>' + esc(tr('关于 {who} 的说明', {who: who})) + '</b><p>' + esc(tr('写给你的 Agent 看：{who} 问你问题时，Agent 会参考这段话。只存在这台电脑上，{who} 看不到。', {who: who})) + '</p>' +
+    '<textarea data-f="about" data-keep rows="5" maxlength="2000" placeholder="' + esc(tr('例如：新人，回答要细，带上文档链接')) + '"></textarea>' +
+    '<div class="twob"><button class="b" data-do="cancel">' + esc(tr('取消')) + '</button><button class="b pri" data-do="about-yes">' + esc(tr('保存')) + '</button></div></div></div>';
+}
+function progress(st, hint){          // of one question I asked that is not answered yet: how far it is; hint: say what it means too
+  // a colleague whose agent answers without them: no step of confirming, until this answer turns out to wait for them after all
+  st = st || 'sent';
+  if (T.installed && T.app === false){       // no agent on their side: it is with them, then answered
+    const at = st === 'sent' || st === 'added' ? 0 : 1;
+    return '<div class="pg">' + [tr('已发出'), tr('等 {who} 回答', {who: T.with}), tr('已回复')].map((n, i) => '<span class="' + (i < at ? 'd' : i === at ? 'n' : '') + '">' + esc(n) + '</span>').join('') + '</div>' +
+      (hint === false ? '' : '<div class="hint" style="margin-top:4px">' + esc(tr('{who} 没装 Mac 应用，问题直接给本人回答。', {who: T.with})) + '</div>');
+  }
+  const at = st === 'sent' || st === 'added' ? 0 : st === 'working' || st === 'redo' ? 1 : 2, direct = T.auto && at < 2 && st !== 'redo', w = {who: T.with};
+  return '<div class="pg">' + (direct ? [tr('已发出'), tr('Agent 在查'), tr('已回复')] : [tr('已发出'), tr('Agent 在查'), tr('等 {who} 确认', w), tr('已回复')]).map((n, i) => '<span class="' + (i < at ? 'd' : i === at ? 'n' : '') + '">' + esc(n) + '</span>').join('') + '</div>' + (hint === false ? '' : '<div class="hint" style="margin-top:4px">' +
+    esc(st === 'failed' ? tr('{who} 的 Agent 这次没有写出草稿，要等本人来回答。', w) : st === 'redo' ? tr('{who} 让自己的 Agent 重新回答，写好后还要本人确认，你不用做什么。', w) :
+      !T.installed ? tr('{who} 还没有登录 Co Team 3，登录后才会处理。', w) : !T.online ? tr('{who} 不在线，上线后才会处理。', w) :
+      direct ? tr('Agent 写好就直接回答你。它拿不准的，会等 {who} 本人确认。', w) : T.auto && st === 'drafted' ? tr('这一次 {who} 的 Agent 没有直接回答，要等 {who} 本人确认。', w) :
+      tr('你只看得到进度，看不到草稿，也看不到 Agent 查了什么。')) + '</div>');
+}
+// sentences one after another: in Chinese nothing is between them, in English a space
+function cat(){ return [].filter.call(arguments, Boolean).join(lang() === 'zh' ? '' : ' '); }
+// under the box: what is sure now, before a question is sent. How long they usually take only once there is enough to say
+// it from (paceLine); what is not known is not guessed
+function waitLine(){
+  const w = {who: T.with}, line = (dot, t) => '<div class="stat' + (dot === 'full' ? ' full' : '') + '">' + (dot === 'full' ? '' : '<i class="' + dot + '"></i>') + '<span>' + esc(t) + '</span></div>';
+  if (T.full) return line('full', tr('{who} 的 Agent 手上已经有 {n} 个问题，等它写完一个再问。你可以先把问题写在框里。', {who: T.with, n: T.limit}));
+  if (T.me) return line('', S.confirm === false ? tr('你的 Agent 查完资料就直接回答，不等你确认；它拿不准的会等你确认。') : tr('问题交给你自己的 Agent，它查完资料写草稿，草稿在右边等你确认。'));
+  const how = T.auto ? tr('它查完就直接回答你，拿不准的会等 {who} 确认。', w) : tr('{who} 本人确认后你才收到回答。', w);
+  if (T.installed && T.app === false) return line(T.online ? '' : 'off', cat(tr('{who} 没装 Mac 应用，问题直接给本人回答，没有 Agent 先写草稿。', w),
+    T.online ? '' : T.seen ? tr('{who} 现在不在线（上次在线 {when}），可以先发。', {who: T.with, when: ago(T.seen)}) : tr('{who} 现在不在线，可以先发。', w)));
+  if (!T.installed) return line('off', tr('{who} 还没有登录 Co Team 3，登录后才会处理你的问题。', w));
+  if (!T.online) return line('off', T.seen ? tr('{who} 不在线（上次在线 {when}），上线后才开始查。可以先发，问题会排着。', {who: T.with, when: ago(T.seen)}) : tr('{who} 不在线，上线后才开始查。可以先发，问题会排着。', w));
+  // what is ahead of a question of mine is others' questions: mine that it is on already are not (they are on the bar above)
+  if (T.ahead) return line('queued', cat(T.ahead > 1 ? tr('{who} 的 Agent 手上还有 {n} 个别人的问题，你的问题排在它们后面；', {who: T.with, n: T.ahead}) : tr('{who} 的 Agent 手上还有 1 个别人的问题，你的问题排在它后面；', w), how));
+  if (T.mine_open) return line('', cat(tr('{who} 在线，Agent 在处理你的问题；', w), how));
+  const p = paceLine();
+  return line('', p ? cat(tr('{who} 在线。', w), p) : cat(tr('{who} 在线，Agent 会马上开始查；', w), how));
+}
+function thread(){
+  if (!T) return '<section class="th"><div class="hd" data-tauri-drag-region="deep"></div><div class="ml"><div class="hint" style="padding:16px 0">' +
+    esc(S.colleagues.length ? tr('正在读取对话…') : cat(tr('团队里还没有同事。'), S.roster.admin ? tr('点左边「邀请同事」，同事用被邀请的邮箱登录后，你们就能互相提问。') : tr('等管理员邀请同事进来。'))) + '</div></div></section>';
+  // each question of mine that waits says how far it is: they are answered one by one
+  const mine = T.me ? [] : T.messages.filter(m => m.kind === 'q' && m.waiting && m.out), bars = {};
+  mine.forEach((m, i) => { bars[m.id] = progress(m.progress, i === mine.length - 1); });
+  const note = esc(T.about ? tr('给我的 Agent 的说明 ✓') : tr('给我的 Agent 写说明'));
+  const name = '<b>' + esc(T.with) + esc(T.me ? tr('（我自己）') : '') + '</b>' +
+    (T.me || far() ? '' : '<button class="pen" data-do="about" title="' + esc(tr('写给你的 Agent 看的说明，{who} 看不到', {who: T.with})) + '">' + IC.pen + note + '</button>');
+  // what is seldom done is under "…": writing the note (also here), emptying the conversation
+  const items = (T.me || far() ? '' : '<button role="option" data-do="about">' + note + '…</button>') + (T.messages.length ? '<button role="option" class="bad" data-do="clear">' + esc(tr('清空对话…')) + '</button>' : '');
+  const more = items ? '<span class="pp"><button class="more" data-do="menu" data-menu="thread" title="' + esc(tr('更多')) + '" aria-label="' + esc(tr('更多')) + '" aria-haspopup="listbox" aria-expanded="' + (menu === 'thread') + '">' + IC.dots + '</button>' +
+    (menu === 'thread' ? '<div class="mn" role="listbox">' + items + '</div>' : '') + '</span>' : '';
+  let last = '';
+  const was = drawnMsgs[T.slug], now = {};
+  const list = T.messages.map((m, i) => { const d = dayName(m.at), sep = d !== last ? '<div class="dsep" data-key="d:' + d + '">' + d + '</div>' : ''; last = d;
+    const said = m.kind + ':' + m.text;          // shown at once before the program had it (local-…), then with its own id: not new again
+    now[m.id] = now[said] = 1;
+    return sep + message(m, bars[m.id] || '', quoteOf(m, T.messages[i - 1]), was && !was[m.id] && !was[said]); }).join('');
+  drawnMsgs[T.slug] = now;
+  const go = goingOn && goingOn.peer === peer ? '<div class="going"><span>' + esc(tr('接着问：{q}', {q: oneLine(goingOn.text)})) + '</span><button class="ti" data-do="go-off" title="' + esc(tr('不接着这条问')) + '" aria-label="' + esc(tr('不接着这条问')) + '">' + IC.x + '</button></div>' : '';
+  return '<section class="th"><div class="hd" data-tauri-drag-region="deep">' + name + '<span>' + esc(T.unsent ? tr('有消息还没发出，联网后自动补发') : '') + '</span><span class="end">' + more + '</span></div>' +
+    '<div class="ml" data-scroll="ml:' + esc(T.slug) + '" data-newest>' +
+      (T.messages.length ? list + (T.asking && !mine.length ? progress(T.asking.state) : '') :
+        '<div class="hint" style="padding:16px 0">' + esc(T.me ? tr('还没有对话。问自己一个问题，看看你的 Agent 怎么查资料、写草稿。') : T.app === false ? tr('还没有对话。在下面写下你想问 {who} 的事。', {who: T.with}) : tr('还没有对话。在下面写下你想问 {who} 的 Agent 的事。', {who: T.with})) + '</div>') + '</div>' +
+    '<div class="cm"><div class="f">' + go + '<div class="line"><textarea rows="2" data-f="q:' + esc(T.slug) + '" data-keep data-ask placeholder="' + esc(T.app === false ? tr('问 {who}：写下你想知道的事', {who: T.with}) : tr('问 {who} 的 Agent：写下你想知道的事', {who: T.with})) + '"></textarea><button class="send" data-do="ask" title="' + esc(tr('发出（回车）')) + '" aria-label="' + esc(tr('发出')) + '"' + (T.full ? ' disabled' : '') + '>' + IC.up + '</button></div></div>' +
+      waitLine() + '<small class="hint">' + esc(tr('回车发出，Shift+回车换行。')) + '</small></div></section>';
+}
+// a list of a few things, as the language writes one: 「a」、「b」 / a, b
+function listOf(xs){ return xs.join(lang() === 'zh' ? '、' : ', '); }
+
+/* ---------- the right pane: a draft that waits for its owner, else who this colleague is ---------- */
+function basis(id, d){
+  const ns = d.sources ? d.sources.length : 0, nc = d.calls ? d.calls.length : 0;
+  const n = [ns ? (ns === 1 ? tr('用到 1 份资料') : tr('用到 {n} 份资料', {n: ns})) : '', nc ? (nc === 1 ? tr('查了 1 步') : tr('查了 {n} 步', {n: nc})) : ''].filter(Boolean).join(' · ');
+  if (!n) return '';
+  const what = c => { try { const o = JSON.parse(c.what), v = []; for (const k in o) v.push(o[k]); return v.join(' · '); } catch (x) { return c.what; } };
+  return '<button class="dis" data-do="basis" data-id="' + esc(id) + '">' + (open[id] ? '▾' : '▸') + ' ' + esc(tr('依据：{what}', {what: n})) + '</button>' + (!open[id] ? '' : '<div class="bs">' +
+    (d.sources || []).map(s => '<div>' + esc(tr('用到：{what}', {what: s})) + '</div>').join('') + (d.calls || []).map((c, i) => '<div>' + (i + 1) + '. ' + esc(callName(c.tool)) + (lang() === 'zh' ? '：' : ': ') + '<code>' + esc(what(c)) + '</code>' + esc(c.failed ? tr('（没查成）') : '') + '</div>').join('') + '</div>');
+}
+// why a draft waits although its owner switched the confirming off (the core's _hold)
+var HELD = {unsure: N_('Agent 有拿不准的地方。'), empty: N_('Agent 没写出回答。'), denied: N_('Agent 有操作被拦下。'), redo: N_('是你让它重写的。')};
+function zone(z, i, all){
+  // one for each question that waits: they are answered one by one, the oldest first
+  const direct = S.confirm === false && !z.draft.redo, d = z.draft, id = z.q, cv = ' data-conv="' + esc(z.conv) + '"', who = esc(z.from), w = {who: z.from}, text = drafts[id] != null ? drafts[id] : d.text, off = d.working ? ' disabled' : '', no = asking && asking.type === 'decline' && asking.id === id;
+  // more than one: "‹ 2 / 5 ›" beside the title, the arrows go to the one before and after (round from the last to the first)
+  const nav = all.length < 2 ? '' : '<span class="zn" role="group" aria-label="' + esc(tr('{who} 等你处理的问题，第 {i} 个，共 {n} 个', {who: z.from, i: i + 1, n: all.length})) + '">' +
+    '<button class="ar" data-do="zone" data-id="' + esc(all[(i + all.length - 1) % all.length].q) + '" title="' + esc(tr('上一个')) + '" aria-label="' + esc(tr('上一个')) + '">' + IC.back + '</button>' +
+    '<span>' + (i + 1) + ' / ' + all.length + '</span>' +
+    '<button class="ar" data-do="zone" data-id="' + esc(all[(i + 1) % all.length].q) + '" title="' + esc(tr('下一个')) + '" aria-label="' + esc(tr('下一个')) + '">' + IC.fwd + '</button></span>';
+  return '<header data-tauri-drag-region="deep"><div class="zh"><b>' + esc(direct && d.working ? tr('{who} 的问题，Agent 正在回答', w) : d.working ? tr('{who} 的问题，Agent 正在写草稿', w) : d.text ? tr('{who} 的问题，等你确认', w) : tr('{who} 的问题，等你回答', w)) + '</b>' + nav + '</div><span>' + esc(tr('{who} 现在看不到这一栏', w)) + '</span></header><div class="isc" data-scroll="isc:' + esc(id) + '">' +
+    '<h6>' + esc(tr('{who} 问的', w)) + '</h6>' + z.questions.map(q => '<div class="qr">' + esc(q) + '</div>').join('') +
+    (d.working ? '<div class="busy">' + esc(tr('你的 Agent 正在查资料、写草稿，通常要半分钟到几分钟。')) + '<br>' + esc(cat(tr('它只能读，不能改任何东西。'), direct ? tr('写好就直接发给 {who}；它拿不准的会留在这里等你确认。', w) : tr('写好会通知你。'))) + '</div>' :
+      (S.confirm === false && HELD[d.held] ? '<div class="hint">' + esc(tr('这份没有自动发出：{why}', {why: tr(HELD[d.held])})) + '</div>' : '') +
+      (!d.note || far() && !S.mac ? '' : far() ? '<p class="hint">' + esc(d.note) + '</p>' : '<div class="wr"><i>!</i><div>' + esc(d.note) + '</div></div>') +
+      (d.unsure.length ? '<h6>' + esc(tr('Agent 拿不准的地方')) + '</h6>' + d.unsure.map(u => '<div class="wr"><i>!</i><div>' + esc(u) + '</div></div>').join('') : '') +
+      (d.denied && d.denied.length ? '<div class="wr"><i>!</i><div>' + esc(d.denied.length === 1 ? tr('它有 1 个操作被拦下了，没有执行：{what}', {what: listOf(d.denied)}) : tr('它有 {n} 个操作被拦下了，没有执行：{what}', {n: d.denied.length, what: listOf(d.denied)})) + '</div></div>' : '') +
+      '<h6>' + esc(d.text ? tr('要发给 {who} 的回答（可以直接改）', w) : far() ? tr('写给 {who} 的回答', w) : tr('这次没有写出草稿，你可以自己写')) + '</h6>' +
+      // laid out as it will be read (no ** or # showing), and written in directly; what is sent is made back into text (mdOf)
+      '<div class="rich" contenteditable="true" role="textbox" aria-multiline="true" aria-label="' + esc(tr('要发给 {who} 的回答', w)) + '" data-draft="' + esc(id) + '" data-conv="' + esc(z.conv) + '" data-f="draft:' + esc(id) + '" data-ph="' + esc(tr('在这里写你的回答')) + '">' + md(text) + '</div>' +
+      (d.tool && d.text ? '<p class="by">' + esc(d.seconds ? tr('这份草稿由 {tool} 写的，用时 {s} 秒。它只能查，不能改任何东西。', {tool: (TOOLS[d.tool] || d.tool) + (d.model ? ' · ' + d.model : ''), s: d.seconds}) :
+        tr('这份草稿由 {tool} 写的。它只能查，不能改任何东西。', {tool: (TOOLS[d.tool] || d.tool) + (d.model ? ' · ' + d.model : '')})) + '</p>' : '') + basis(id, d) +
+      (far() ? '' : '<div class="rw"><input type="text" data-f="revise:' + esc(id) + '" data-keep placeholder="' + esc(tr('告诉你的 Agent 想怎么改，例如：只留结论，两句话')) + '"><button class="b" data-do="revise" data-id="' + esc(id) + '"' + cv + '>' + esc(tr('让它重写')) + '</button></div>')) +
+    '</div><footer>' + (no ?
+      '<div>' + esc(tr('告诉 {who} 你不回答这个问题。原因可以不填。', w)) + '</div><input type="text" data-f="decline:' + esc(id) + '" data-keep placeholder="' + esc(tr('原因，例如：这个要问 Sam')) + '">' +
+      '<div class="twob"><button class="b pri" data-do="decline-yes" data-id="' + esc(id) + '"' + cv + '>' + esc(tr('告诉 {who} 不回答', w)) + '</button><button class="b" data-do="cancel">' + esc(tr('算了')) + '</button></div>' :
+      '<button class="b pri" data-do="confirm" data-id="' + esc(id) + '"' + cv + off + '>' + esc(d.text ? tr('确认并发给 {who}', w) : tr('发给 {who}', w)) + '<kbd>⌘↩</kbd>' + '</button>' +
+      '<div class="twob"><button class="b" data-do="decline" data-id="' + esc(id) + '"' + cv + off + '>' + esc(tr('不回答，告诉 {who} 原因', w)) + '</button><button class="b" data-do="talk" data-id="' + esc(id) + '"' + cv + off + '>' + esc(tr('改成当面聊')) + '</button></div>' +
+      '<small>' + esc(tr('发出的是框里的文字，只有你和 {who} 能看到', w)) + '</small>') + '</footer>';
+}
+function guide(){
+  const g = S.guide;
+  if (!g || !g.show || far()) return '';
+  const step = (n, done, title, text, btn) => '<div><span class="n' + (done ? ' dn' : '') + '">' + (done ? '✓' : n) + '</span><div class="t">' + esc(title) + '<small>' + esc(text) + '</small>' + (done ? '' : btn || '') + '</div></div>';
+  const second = g.draft === 'working' ? tr('你的 Agent 正在查资料、写草稿，通常要半分钟到几分钟。') : g.draft === 'ready' ? tr('草稿写好了，在和自己的对话里。看一眼，可以改，然后点确认。') : S.confirm === false ? tr('你已经设成不用确认：Agent 写好就直接发出，回答上会标明本人没看过。它拿不准的仍然等你确认。') : tr('草稿只有你看得到。你可以改，点确认之后，提问的人才收到回答。');
+  return '<h6>' + esc(tr('开始使用：先自己走一遍，再叫上同事')) + '</h6>' + (S.tool ? '' : '<div class="wr"><i>!</i><div>' + esc(tr('这台电脑上还没有能用的起草工具，你的 Agent 写不了草稿，问题要你自己回答。在「我的 Agent」→「起草工具」里装一个并登录。')) + '</div></div>') +
+    '<div class="gs">' + step(1, g.ask, tr('问自己一个问题'), tr('问题会发给你自己的 Agent，它去查你的资料、写草稿。'), '<div><button class="b pri" data-do="guide-ask">' + esc(tr('发出示例问题「{q}」', {q: SAMPLE})) + '</button></div>') +
+    step(2, g.confirm, S.confirm === false ? tr('看 Agent 的回答') : tr('确认 Agent 写的草稿'), second, g.ask && g.draft === 'ready' && !(T && T.me) ? '<div><button class="b" data-do="guide-draft">' + esc(tr('去看草稿')) + '</button></div>' : '') +
+    (g.admin ? step(3, g.third, tr('邀请同事'), tr('同事用被邀请的邮箱登录后（装 Mac 应用，或者直接在浏览器里用），你们就能互相提问。'), '<div><button class="b" data-do="team" data-part="invite">' + esc(tr('去邀请同事')) + '</button></div>') :
+               step(3, g.third, tr('问同事一个问题'), tr('在左边选一位同事，写下你想知道的事。回答来了会通知你。'), '')) + '</div><button class="lk" data-do="guide-off" style="justify-self:start">' + esc(tr('不再显示这三步')) + '</button>';
+}
+// the system's notifications did not show on this Mac (the Mac app says so): its owner may not know a colleague asked
+function notesOff(){
+  const n = S.notices_off;
+  if (!n || far()) return '';
+  return '<div class="wr nf"><i>!</i><div>' + esc(tr('这台 Mac 的系统通知没有弹出来，同事问你时你可能不知道。')) + '<small>' + esc(tr('在「通知」里找到「{app}」，打开「允许通知」。', {app: n.app})) + '</small>' +
+    '<div class="nfb"><button class="b" data-do="notice-settings">' + esc(tr('打开通知设置')) + '</button><button class="b" data-do="notice-test">' + esc(tr('试一下通知')) + '</button><button class="b q" data-do="notice-hush">' + esc(tr('不用提醒我')) + '</button></div></div></div>';
+}
+function side(){
+  if (!T) return '<aside class="in"></aside>';
+  if (T.zones.length){          // one draft at a time: the one picked, else the oldest question's
+    const i = Math.max(0, T.zones.findIndex(z => z.q === picked));
+    return '<aside class="in">' + zone(T.zones[i], i, T.zones) + '</aside>';
+  }
+  const next = S.colleagues.find(c => c.need && c.slug !== T.slug), w = esc(T.with), fa = (dot, t) => '<div class="fa"><i class="' + dot + '"></i>' + t + '</div>';
+  const where = T.online ? tr('在线') : T.installed ? (T.seen ? tr('不在线 · 上次在线 {when}', {when: ago(T.seen)}) : tr('不在线')) : tr('还没有登录 Co Team 3');
+  // how long they took to answer me, as it was: every time (the last five), not a guess
+  const p = T.pace || [], last = p.slice(-5).map(took), x = {who: T.with};
+  const pace = !p.length ? '' : '<h6>' + esc(tr('最近 30 天回答过你')) + '</h6>' + fa('', esc(p.length === 1 ? tr('1 次，在 {t}后', {t: last[0]}) : p.length > 5 ? tr('{n} 次，最近 5 次分别在 {list}后', {n: p.length, list: listOf(last)}) : tr('{n} 次，分别在 {list}后', {n: p.length, list: listOf(last)})));
+  return '<aside class="in"><div class="grab" data-tauri-drag-region></div><div class="isc" data-scroll="isc:info" style="padding-top:10px">' + guide() +
+    '<div class="bigc">' + av(T.with, T.me ? '' : T.slug, false, 'big') + '<b>' + w + esc(T.me ? tr('（我自己）') : '') + '</b>' +
+      (T.me ? '<span class="hint">' + esc(tr('问自己，可以试试你的 Agent 查得到什么')) + '</span>' : '<span class="onl' + (T.online ? '' : ' off') + '"><i></i>' + esc(where) + '</span>' +
+        (far() ? '' : '<button class="pen2" data-do="about">' + IC.pen + esc(T.about ? tr('给我的 Agent 的说明 ✓') : tr('给我的 Agent 写说明')) + '</button>')) + '</div>' +
+    (T.me ? '' : T.installed && T.app === false ? '<h6>' + esc(tr('{who} 的回答', x)) + '</h6>' + fa('g', esc(tr('{who} 没装 Mac 应用，问题由本人直接回答', x))) + pace : (T.reads && T.reads.length ? '<h6>' + esc(tr('{who} 的 Agent 能查', x)) + '</h6>' + T.reads.map(r => fa('', esc(r))).join('') :
+        '<div class="hint" style="text-align:center">' + esc(T.installed ? tr('{who} 的 Agent 现在什么资料都没开。', x) : tr('登录后才知道 {who} 的 Agent 能查什么。', x)) + '</div>') +
+      // said before anything is asked: does this colleague look at an answer before it is sent
+      (!T.installed ? '' : '<h6>' + esc(tr('{who} 的回答', x)) + '</h6>' + (T.auto ? fa('w', esc(tr('Agent 写好就直接发给你，{who} 本人通常没看过', x))) +
+        '<div class="hint">' + esc(tr('Agent 拿不准的、没写出来的，会等 {who} 本人确认。每条回答上都标着是不是本人确认过。', x)) + '</div>' : fa('g', esc(tr('{who} 本人确认后才发给你', x))))) + pace +
+      '<div class="hint" style="margin-top:8px">' + esc(S.confirm === false ? tr('这里没有等你确认的草稿。{who} 问你问题时，你的 Agent 写好就直接发出；它拿不准的才会出现在这一栏等你确认。', x) : tr('这里没有等你确认的草稿。{who} 问你问题时，草稿会出现在这一栏。', x)) + '</div>') + '</div>' +
+    (far() && !S.mac ? '<div class="hint" style="padding:0 16px 14px">' + esc(tr('想让 Agent 先查资料、写好草稿再给你确认？')) + '<button class="lk blue" data-do="agent" data-part="mac">' + esc(tr('在 Mac 上装 Agent')) + '</button></div>' : '') +
+    (next ? '<footer><button class="b pri" data-peer="' + esc(next.slug) + '">' + esc(tr('下一条等你确认：{who}', {who: next.name})) + '</button></footer>' : '') + '</aside>';
+}
+
+/* ---------- the dialogs over the conversation: the team, my agent ---------- */
+function panel(){
+  const d = sheet === 'agent' ? agent() : team(), name = d.name || d.parts.filter(p => p[0] === d.at)[0][1];
+  return '<div class="shb" data-do="close"><div class="grab" data-tauri-drag-region></div><div class="sheet" data-stop role="dialog" aria-label="' + esc(d.title) + '">' +
+    '<nav class="snav"><h4>' + esc(d.title) + '</h4>' + d.parts.map(p => '<button data-do="part" data-part="' + p[0] + '" aria-current="' + (d.at === p[0]) + '">' + (IC[p[2]] || '') + '<span>' + esc(p[1]) + '</span></button>').join('') + '</nav>' +
+    '<div class="sbody"><div class="shd">' + (d.back ? '<button class="xb" data-do="' + d.back + '" title="' + tr('返回') + '" aria-label="' + tr('返回') + '">' + IC.back + '</button>' : '') + '<h3>' + esc(name) + '</h3><button class="xb" data-do="close" title="' + tr('关闭（Esc）') + '" aria-label="' + tr('关闭') + '">' + IC.x + '</button></div>' +
+    '<div class="sc" data-scroll="' + sheet + ':' + d.at + '">' + oops() + d.body + '</div></div></div></div>';
+}
+function team(){
+  const r = S.roster, admin = r.admin, banned = (r.rules && r.rules.banned_kinds) || [], sh = S.shared;
+  const parts = [['members', tr('成员'), 'people']].concat(admin ? [['invite', tr('邀请同事'), 'plus']] : [], [['rules', tr('团队规则'), 'shield']], admin && !far() ? [['shared', tr('共用的连接'), 'link']] : [], [['log', tr('变更记录'), 'clock']]);
+  const at = parts.some(p => p[0] === part) ? part : 'members';
+  let body;
+  if (at === 'members'){
+    const admins = r.members.filter(m => m.role === 'admin').length, out = asking && asking.type === 'remove' ? asking.id : '';
+    const used = r.used == null ? r.members.length : r.used;
+    body = (!r.plan ? '' : '<p class="hint">' + (r.plan === 'free' ? tr('免费版') : tr('付费版')) + ' · ' +
+        (r.seats == null ? tr('人数不限，已占 {used} 个名额（已邀请还没加入的也算）', {used: used}) : tr('最多 {n} 人，已占 {used} 个名额（已邀请还没加入的也算）', {n: r.seats, used: used})) +
+        (r.plan === 'free' && r.seats != null && r.used >= r.seats ? tr('。名额已满：4 人以上的付费版还没有开放。') : '') + '</p>') +
+      (admin && admins < 2 && r.members.length > 1 ? '<div class="wr"><i>!</i><div>' + tr('再设一位管理员，避免你不在时没人能加人。') + '</div></div>' : '') +
+      '<div class="ls">' + r.members.map(m => '<div class="row">' + av(m.name, m.me ? '' : m.slug, m.online) + '<div class="t">' + esc(m.name) + (m.me ? tr('（我）') : '') + (m.role === 'admin' ? '<span class="mut"> · ' + tr('管理员') + '</span>' : '') +
+        '<small class="sel">' + esc(m.id) + ' · ' + (m.device ? (m.online ? tr('在线') : m.seen ? tr('上次在线 {day}', {day: day(m.seen)}) : tr('已登录')) : tr('还没有在电脑上登录')) + '</small></div>' +
+        (!admin || m.me ? '' : out === m.id ?
+          '<span class="hint">' + tr('移出后，对方的电脑不能再收发团队的消息') + '</span><button class="b danger" data-do="remove-yes" data-id="' + esc(m.id) + '" data-name="' + esc(m.name) + '">' + tr('移出') + '</button><button class="b" data-do="cancel">' + tr('不移了') + '</button>' :
+          '<button class="b q" data-do="role" data-id="' + esc(m.id) + '" data-role="' + (m.role === 'admin' ? 'member' : 'admin') + '">' + (m.role === 'admin' ? tr('取消管理员') : tr('设为管理员')) + '</button>' +
+          '<button class="b q" data-do="remove" data-id="' + esc(m.id) + '">' + tr('移出团队') + '</button>') + '</div>').join('') + '</div>' +
+      '<p class="hint">' + tr('管理员能邀请、移出成员和定团队规则，看不到别人的对话。') + '</p>';
+  } else if (at === 'invite'){
+    body = '<div class="rw"><input type="text" data-f="invite" data-keep placeholder="mia@example.com, sam@example.com" aria-label="' + tr('同事的邮箱') + '"><button class="b pri" data-do="invite">' + tr('发出邀请') + '</button></div>' +
+      '<p class="hint">' + tr('填同事的邮箱，可以一次填多个。对方会收到一封邮件，用这个邮箱登录就加入了：可以在浏览器里直接用，也可以装 Mac 应用让 Agent 先写草稿。只有被邀请的邮箱能进团队。') + '</p>' +
+      (r.invites && r.invites.length ? '<div class="sec"><h5>' + tr('已邀请，还没登录') + '</h5><div class="ls">' + r.invites.map(i => '<div class="row"><div class="t sel">' + esc(i.id) + '</div><button class="b q" data-do="uninvite" data-id="' + esc(i.id) + '">' + tr('取消邀请') + '</button></div>').join('') + '</div></div>' : '');
+  } else if (at === 'rules'){
+    body = '<p class="hint">' + (admin ? tr('勾上的那几类资料，全团队的 Agent 都不能查，成员自己也打不开。规则只能让 Agent 少查，不能替别人打开开关。') : tr('管理员定的：下面勾上的资料，全团队的 Agent 都不能查。')) + '</p>' +
+      '<div class="ls">' + S.readers.filter(s => !s.site).concat([{name: 'sites', label: tr('成员自己添加的系统（Confluence、Jira 等）')}]).map(s => '<label class="row"><input type="checkbox" data-kind="' + s.name + '"' + (banned.indexOf(s.name) >= 0 ? ' checked' : '') + (admin ? '' : ' disabled') + '><div class="t">' + tr('不允许查：{what}', {what: esc(s.label)}) + '</div></label>').join('') + '</div>' +
+      (admin ? '<div><button class="b" data-do="rules">' + tr('保存团队规则') + '</button></div>' : '');
+  } else if (at === 'shared'){
+    body = '<p class="hint">' + tr('放一次，成员就不用各自配置。只有团队成员用得到。成员离开团队后，建议把这里的密钥换一个。') + '</p><div class="ls">' +
+      '<div class="row top"><span class="tile">' + IC.notion + '</span><div class="t">' + tr('Notion 的集成密钥') + '<small>' + (sh.notion.shared ? tr('已共用给团队') : tr('还没有')) + '</small>' +
+        '<div class="rw" style="margin-top:6px"><input type="password" data-f="team-notion" data-keep placeholder="' + (sh.notion.shared ? tr('要换就粘贴新的密钥') : tr('粘贴团队用的 Notion 集成密钥')) + '" aria-label="' + tr('Notion 的集成密钥') + '"><button class="b" data-do="share-notion">' + tr('共用给团队') + '</button></div></div></div>' +
+      '<div class="row top"><span class="tile">' + IC.gmail + '</span><div class="t">' + tr('Google（Gmail、日历、表格）') + googleSteps(sh.google) + '</div></div></div>';
+  } else body = LOG && LOG.length ? '<div class="ls">' + LOG.slice(0, 40).map(l => '<div class="row"><div class="t">' + esc(l.by) + ' ' + esc(DID[l.what] ? tr(DID[l.what]) : l.what) + (l.whom ? ' ' + esc(l.whom) : '') + '</div><time>' + day(l.at) + '</time></div>').join('') + '</div>' :
+    '<p class="hint">' + (LOG ? tr('还没有变更记录。') : tr('正在读取…')) + '</p>';
+  return {title: r.team || tr('团队'), parts: parts, at: at, body: body};
+}
+/* The team's Google connection, made by its admin in Google's console: four steps, each with the page it is done on,
+   then the file it gives, checked before it is shared (a "Web application" client or one Google does not know is
+   said here, not to each member later). Folded away once a good one is shared. */
+function googleSteps(g){
+  const bad = g.shared && g.kind === 'web';
+  const go = (step) => '<button class="lk blue" data-do="open-page" data-kind="google-' + step + '">' + tr('打开那一页') + ' ' + IC.out + '</button>';
+  const steps = '<ol class="gst">' +
+    '<li><span>' + tr('选一个 Google Cloud 项目，没有就新建一个。') + '</span>' + go('project') + '</li>' +
+    '<li><span>' + tr('打开 Gmail、日历、表格要用的四个接口') + '<small>' + tr('Gmail API、Google Calendar API、Google Sheets API、Google Drive API。打开的页面上点「启用」') + '</small></span>' + go('apis') + '</li>' +
+    '<li><span>' + tr('设置谁能连接（Audience）') + '<small>' + tr('团队都在公司的 Google Workspace 里：选「内部」（Internal），公司里的人都能连。') + '<br>' +
+      tr('用个人 Gmail：选「外部」（External），再把每位成员的邮箱加进「测试用户」（Test users）。这样连上的，7 天后要重新连一次。') + '<br>' + tr('第一次会先让你填应用名和联系邮箱，照填就行。') + '</small></span>' + go('audience') + '</li>' +
+    '<li><span>' + tr('新建客户端，应用类型选「桌面应用」（Desktop app）') + '<small>' + tr('建好后点下载，得到一个 client_secret_….json 文件。不要选「网页应用」，Co Team 3 用不了。') + '</small></span>' + go('client') + '</li>' +
+    '<li><span>' + tr('把下载的文件放到这里') + '<small>' + tr('共用前会先检查：类型不对或者 Google 不认的，不会共用出去。') + '</small>' +
+      '<span class="rw" style="margin-top:6px"><input type="file" id="gfile" accept=".json,application/json" style="flex:1;min-width:0" aria-label="' + tr('Google 的客户端文件') + '">' +
+      '<button class="b pri" data-do="gfile"' + (gcheck === 'checking' ? ' disabled>' + tr('正在检查…') : '>' + tr('检查并共用给团队')) + '</button></span>' +
+      (gcheck && gcheck !== 'checking' ? '<span class="msgline bad" style="display:block;margin-top:6px">' + esc(gcheck) + '</span>' : '') + '</span><span></span></li></ol>';
+  return '<small class="lines' + (bad ? ' warn' : '') + '">' + (bad ? tr('现在共用的是「网页应用」类型的客户端，成员都连不上。按下面的步骤换一个「桌面应用」类型的。') :
+      g.shared ? tr('已共用给团队，成员可以连接自己的 Google 账号。') : tr('还没有。按下面的步骤在 Google 那边建好，下载一个文件放到这里。')) + '</small>' +
+    (g.shared && !bad ? '<details class="gre"><summary>' + tr('要换一个：按步骤重新建') + '</summary>' + steps + '</details>' : steps);
+}
+/* A button that says what is chosen now; clicked, the choices unfold under it, the chosen one with a check. Picked
+   with a click, or with the arrow keys and Enter; Esc or a click beside it folds it away. */
+function choose(what, list, now, label){          // list: [value, words, can not be picked]
+  const cur = list.filter(o => o[0] === now)[0] || list[0] || ['', ''];
+  return '<span class="pp"><button class="pb" data-do="menu" data-menu="' + what + '" aria-haspopup="listbox" aria-expanded="' + (menu === what) + '" aria-label="' + esc(label) + '"><span>' + esc(cur[1]) + '</span>' + IC.down + '</button>' +
+    (menu !== what ? '' : '<span class="mn" role="listbox" aria-label="' + esc(label) + '">' + list.map(o => '<button role="option" aria-selected="' + (o[0] === cur[0]) + '" data-do="pick" data-set="' + what + '" data-v="' + esc(o[0]) + '"' + (o[2] ? ' disabled' : '') + '>' +
+      '<span class="ck">' + (o[0] === cur[0] ? IC.check : '') + '</span><span>' + esc(o[1]) + '</span></button>').join('') + '</span>') + '</span>';
+}
+/* one kind of source, as a line of the list: what it is, how it stands, and the one thing there is to do about it.
+   A switch only where there is something to switch: what is not connected yet has a button that connects it. */
+function source(s){
+  if (s.site) return siteRow(s);
+  const g = S.google, gs = g.services[s.name], open = setup === s.name;
+  let state = s.hint, act = '', form = '', after = '', warn = false;
+  if (s.ok){
+    state = !s.on ? tr('已关闭，Agent 查不到这一类') : s.name === 'localdocs' && S.local_dirs.length ? S.local_dirs.join('\n') : s.detail;      // the folders, a line each
+    act = (s.name === 'notion' ? (S.notion === 'oauth' ? '<button class="lk" data-do="setup" data-name="notion">' + tr('改用密钥') + '</button><button class="lk" data-do="notion-clear">' + tr('断开') + '</button>' :
+             S.notion === 'token' ? '<button class="lk" data-do="n-oauth">' + tr('改用账号授权') + '</button><button class="lk" data-do="notion-clear">' + tr('清除我的密钥') + '</button>' :
+             '<button class="lk" data-do="n-oauth">' + tr('改用我自己的账号') + '</button><button class="lk" data-do="setup" data-name="notion">' + tr('改用我自己的密钥') + '</button>') :
+           s.name === 'localdocs' ? '<button class="lk" data-do="setup" data-name="localdocs">' + tr('改文件夹') + '</button>' :
+           gs ? '<button class="lk" data-do="g-forget" data-name="' + s.name + '">' + tr('断开') + '</button>' : '') +
+      '<button class="sw" role="switch" aria-checked="' + !!s.on + '" data-do="reads" data-name="' + s.name + '" data-on="' + !s.on + '" aria-label="' + esc(s.label) + '"></button>';
+  } else if (s.banned) state = tr('团队规则不允许查这一类');
+  // the core says an expired authorization in its owner's language (tools.py): either word is looked for
+  else if (s.name === 'notion' && /过期|expired/i.test(s.hint)){ warn = true; act = '<button class="lk" data-do="setup" data-name="notion">' + tr('改用密钥') + '</button><button class="b" data-do="n-oauth">' + tr('重新授权') + '</button>'; }
+  else if (s.name === 'notion'){ state = tr('还没连接'); act = '<button class="b" data-do="setup" data-name="notion">' + tr('连接') + '</button>'; }
+  else if (s.name === 'localdocs') act = '<button class="b" data-do="setup" data-name="localdocs">' + tr('设置') + '</button>';
+  else if (gs && g.client && g.kind !== 'web' && S.web) state = tr('到你的 Mac 上连接：Google 授权要在那台电脑上的 Co Team 3 里做');
+  else if (gs && g.client && g.kind !== 'web' && gwait === s.name){
+    const admins = S.roster.members.filter(m => m.role === 'admin' && !m.me).map(m => m.name);
+    state = tr('已在浏览器里打开 Google 的授权页。在那里选账号、点「继续」，回来就连上了');
+    act = '<button class="b" data-do="g-connect" data-name="' + s.name + '">' + tr('再打开一次') + '</button>';
+    after = '<p class="hint" style="margin:0 0 8px 39px">' + tr('Google 说「已屏蔽访问」或「Access blocked」：多半是你的邮箱还没被加进团队 Google 连接的测试用户。') +
+      (S.roster.admin ? tr('你是管理员，到「团队」的「共用的连接」第 3 步把自己的邮箱加进去。') :
+        admins.length ? tr('请管理员 {who}把你的邮箱加进去。', {who: esc(admins.join(lang() === 'zh' ? '、' : ', '))}) : tr('请管理员把你的邮箱加进去。')) + '</p>';
+  }
+  else if (gs && g.client && g.kind !== 'web'){ state = tr('还没连接。会打开 Google 的授权页，只申请读取权限'); act = '<button class="b" data-do="g-connect" data-name="' + s.name + '">' + tr('连接') + '</button>'; }
+  else if (gs) state = '';          // waits for what the team shares, or a right one of it: said once, under the list
+  // two ways: its owner's Notion account (the browser asks Notion), or an integration token pasted here
+  if (open && s.name === 'notion') form = '<div class="setup">' + (s.ok || warn ? '' : '<div class="way"><button class="b pri" data-do="n-oauth">' + tr('用 Notion 账号授权') + '</button>' +
+      '<span class="hint">' + tr('会打开 Notion 的授权页，你确认后回到这里。Agent 能查你在 Notion 里看得到的页面。') + '</span></div><div class="or"><span>' + tr('或者') + '</span></div>') +
+    '<div class="rw"><input type="password" data-f="notion-token" data-keep placeholder="' + tr('粘贴 Notion 的集成密钥') + '" aria-label="' + tr('Notion 的集成密钥') + '">' +
+    '<button class="b" data-do="notion-save">' + tr('用密钥连接') + '</button><button class="b q" data-do="setup" data-name="">' + tr('取消') + '</button></div>' +
+    '<p class="hint">' + tr('密钥的做法：在 Notion 的「集成」设置里新建一个内部集成，复制它的密钥，再把要查的页面连到这个集成上。Agent 只查连上的那些页面。密钥只存在这台电脑上，只用来读。') + '</p></div>';
+  // one folder a line: a long path or several of them stay readable, and nothing is hidden behind the buttons
+  if (open && s.name === 'localdocs') form = '<div class="setup"><textarea class="dirs" data-f="dirs" data-keep rows="' + Math.min(8, Math.max(3, S.local_dirs.length + 1)) + '" spellcheck="false" ' +
+      'placeholder="' + tr('~/Documents/team-notes&#10;~/Documents/项目资料') + '" aria-label="' + tr('允许 Agent 查的文件夹') + '">' + esc(S.local_dirs.join('\n')) + '</textarea>' +
+    '<div class="rw end"><span class="hint">' + tr('一行填一个文件夹。Agent 只读这些文件夹里的文本文件，不会改。') + '</span><button class="b" data-do="setup" data-name="">' + tr('取消') + '</button><button class="b pri" data-do="dirs">' + tr('保存') + '</button></div></div>';
+  return '<div class="row' + (s.ok || act ? '' : ' dim') + (form ? ' open' : '') + '"><span class="tile">' + (IC[s.name] || '') + '</span><div class="t">' + esc(s.label) + (state ? '<small class="lines' + (warn ? ' warn' : '') + '">' + esc(state) + '</small>' : '') + '</div>' +
+    (form && !s.ok && !warn ? '' : act) + '</div>' + form + after;
+}
+/* a system its owner added: what it is, how it stands; unfolded, where it is, whose token, and changing or deleting it */
+function kindOf(k){ return (S.site_kinds || []).filter(p => p.kind === k)[0] || {kind: 'other', label: tr('其他网站'), ab: ''}; }
+function siteTile(k){ const p = kindOf(k); return p.ab ? '<span class="tile tx">' + esc(p.ab) + '</span>' : '<span class="tile">' + IC.web + '</span>'; }
+function cloudy(k, url){ return (k === 'confluence' || k === 'jira') && /\.atlassian\.net(\/|$)/i.test(url || ''); }
+function siteRow(s){
+  const x = s.site, open = setup === s.name, p = kindOf(x.kind), c = cloudy(x.kind, x.url) && p.cloud ? Object.assign({}, p, p.cloud) : p;
+  const sure = asking && asking.type === 'site-del' && asking.id === x.id;
+  const more = '<div class="setup">' + (x.at ? '<p class="hint">' + esc(x.shown) + (x.account ? ' · ' + tr('账号 {who}', {who: esc(x.account)}) : '') + ' · ' +
+      (s.ok ? tr('{day} 检查过，能读', {day: day(x.at)}) : tr('{day} 检查过', {day: day(x.at)})) + '</p>' : '') +
+    '<div class="rw"><input type="password" data-f="site-new" data-keep placeholder="' + (s.ok ? tr('要换令牌就粘贴新的') : c.token ? tr('粘贴新的{what}', {what: esc(c.token)}) : tr('粘贴新的令牌')) + '" aria-label="' + tr('新的令牌') + '"><button class="b' + (s.ok ? '' : ' pri') + '" data-do="site-token" data-id="' + esc(x.id) + '">' + (s.ok ? tr('换令牌') : tr('检查并保存')) + '</button>' +
+      (s.ok ? '<button class="b" data-do="site-check" data-id="' + esc(x.id) + '">' + tr('检查一下') + '</button>' : '') + '</div>' +
+    (!s.ok && c.where ? '<p class="hint">' + esc(c.where) + (c.where_url ? ' <button class="lk blue" data-do="open-page" data-kind="' + esc(x.kind) + '" data-url="' + esc(x.url) + '">' + tr('打开那一页') + ' ' + IC.out + '</button>' : '') + '</p>' : '') +
+    (sure ? '<div class="rw"><span class="hint" style="flex:1">' + tr('删除后 Agent 查不到这一类，令牌也从这台电脑上删掉。') + '</span><button class="b danger" data-do="site-del-yes" data-id="' + esc(x.id) + '">' + tr('删除') + '</button><button class="b" data-do="cancel">' + tr('不删了') + '</button></div>' :
+      '<p class="hint">' + tr('令牌保存后页面上不再显示。') + '<button class="lk danger" data-do="site-del" data-id="' + esc(x.id) + '">' + tr('删除这个连接') + '</button></p>') + '</div>';
+  if (!s.ok){
+    const state = s.banned ? tr('团队规则不允许查这一类') : s.hint;
+    return '<div class="row' + (s.banned ? ' dim' : '') + (open ? ' open' : '') + '">' + siteTile(x.kind) + '<div class="t">' + esc(s.label) + '<small class="lines' + (s.banned ? '' : ' warn') + '">' + esc(state) + '</small></div>' +
+      (s.banned || open ? '' : '<button class="b" data-do="setup" data-name="' + esc(s.name) + '">' + tr('换令牌') + '</button>') + '</div>' + (open && !s.banned ? more : '');
+  }
+  return '<div class="row' + (open ? ' open' : '') + '">' + siteTile(x.kind) +
+    '<button class="t fold" data-do="setup" data-name="' + (open ? '' : esc(s.name)) + '" aria-expanded="' + open + '">' + esc(s.label) + '<small>' + esc(s.on ? s.detail : tr('已关闭，Agent 查不到这一类')) + '</small></button>' +
+    '<button class="sw" role="switch" aria-checked="' + !!s.on + '" data-do="reads" data-name="' + esc(s.name) + '" data-on="' + !s.on + '" aria-label="' + esc(s.label) + '"></button>' +
+    '<button class="xb" data-do="setup" data-name="' + (open ? '' : esc(s.name)) + '" aria-label="' + (open ? tr('收起') : tr('展开')) + '">' + (open ? IC.down : IC.right) + '</button></div>' + (open ? more : '');
+}
+/* adding a system: first which one, then its name, address and token; it is kept only when the token reads */
+function sitePick(){
+  const one = p => '<div class="row">' + siteTile(p.kind) + '<div class="t">' + esc(p.label) + '<small>' + esc(p.what) + '</small></div><button class="b" data-do="add-kind" data-kind="' + p.kind + '">' + tr('添加') + '</button></div>';
+  const all = S.site_kinds || [];
+  return '<p class="hint" style="font-size:12.5px;color:var(--tx2)">' + tr('把你工作里用的系统接给自己的 Agent。Co Team 3 拿你的令牌替 Agent 去读：Agent 看不到令牌，也改不了里面的任何内容。') + '</p>' +
+    '<div class="sec"><h5>' + tr('常用') + '</h5><div class="ls">' + all.filter(p => p.kind !== 'other').map(one).join('') + '</div></div>' +
+    '<div class="sec"><h5>' + tr('不在上面') + '</h5><div class="ls">' + all.filter(p => p.kind === 'other').map(one).join('') + '</div></div>';
+}
+function siteForm(k){
+  const p = kindOf(k), other = k === 'other', two = !!p.cloud, cl = two ? Object.assign({}, p, p.cloud) : p;
+  const f = (label, input, note, cls) => '<label class="fl' + (cls ? ' ' + cls : '') + '"><span>' + label + '</span>' + input + (note ? '<small>' + note + '</small>' : '') + '</label>';
+  // one box for the token; what it is called and where it is made differ for Atlassian's cloud, shown as the address is typed
+  const both = (a, b) => two ? '<span class="ifnot">' + esc(a) + '</span><span class="ifcloud">' + esc(b) + '</span>' : esc(a);
+  const tok = () => f(both(p.token, cl.token), '<input type="password" data-f="site-token" data-keep placeholder="' + tr('粘贴令牌') + '">',
+    other ? '' : both(p.where, cl.where) + (p.where_url ? ' <button type="button" class="lk blue" data-do="open-page" data-kind="' + k + '">' + tr('打开那一页') + ' ' + IC.out + '</button>' : ''));
+  return (other ? '<p class="hint" style="font-size:12.5px;color:var(--tx2)">' + tr('适合有接口、能用令牌读的系统。填好后 Co Team 3 会先用令牌读一次「检查用的地址」，读得到才保存。') + '</p>' : '') +
+    '<div class="fm' + (two && cloudy(k, kept['site-url']) ? ' cloud' : '') + '" data-kind="' + k + '">' +
+    f(tr('名字'), '<input type="text" data-f="site-name" data-keep placeholder="' + esc(p.name || tr('例如：公司知识库')) + '">', tr('同事看到你的 Agent「能查哪几类」时，看到的就是这个名字。不填就叫「{name}」', {name: esc(p.name || tr('其他网站'))})) +
+    f(tr('网址'), '<input type="text" data-f="site-url" data-keep placeholder="' + esc(p.url || 'https://') + '">', other ? tr('Agent 只能从这个网址读，读不到别的网站') : '') +
+    (two ? f(tr('邮箱'), '<input type="email" data-f="site-user" data-keep placeholder="' + tr('你登录 Atlassian 用的邮箱') + '">', tr('网址是 atlassian.net 的（Atlassian 云上的版本）要用邮箱加令牌'), 'ifcloud') : '') + tok() +
+    (other ? f(tr('令牌放在哪'), '<select data-f="site-auth" data-keep><option value="bearer">' + tr('请求头 Authorization: Bearer 令牌（最常见）') + '</option><option value="basic">' + tr('用户名加令牌（Basic）') + '</option><option value="header">' + tr('放在别的请求头里') + '</option></select>', tr('不确定就用第一个；接口文档里一般会写')) +
+        f(tr('用户名'), '<input type="text" data-f="site-user" data-keep placeholder="' + tr('选「用户名加令牌」时才要填') + '">') +
+        f(tr('请求头的名字'), '<input type="text" data-f="site-header" data-keep placeholder="' + tr('选「放在别的请求头里」时才要填，例如 PRIVATE-TOKEN') + '">') +
+        f(tr('检查用的地址'), '<input type="text" data-f="site-check" data-keep placeholder="' + tr('例如：/api/me，可以不填') + '">', tr('不填就读网址首页')) +
+        f(tr('告诉 Agent 怎么查'), '<textarea data-f="site-how" data-keep rows="3" placeholder="' + tr('例如：搜索用 /api/search?q=关键词，读一条用 /api/items/编号') + '"></textarea>', tr('可以不填。写清搜索和读一条的地址，Agent 查得更准')) :
+      '<details class="adv"><summary>' + tr('Agent 怎么查（已经写好，一般不用改）') + '</summary><textarea rows="3" data-f="site-how" data-keep>' + esc(p.how) + '</textarea></details>') +
+    '</div>' +
+    '<p class="hint">' + tr('令牌存在这台电脑的钥匙串里，保存后页面上不再显示。Agent 看不到令牌，只能请 Co Team 3 用它从这个网址读内容。') + '</p>' +
+    '<div class="rw end"><button class="b" data-do="add">' + tr('取消') + '</button><button class="b pri" data-do="site-save" data-kind="' + k + '">' + tr('检查并保存') + '</button></div>';
+}
+/* one drafting tool, as a line: what it is and how it stands, and the one thing to do about it; clicked, the line
+   unfolds what there is to know (version, where it is, how to sign in or install it). The one in use is unfolded. */
+function toolRow(x){
+  const using = x.tool === S.tool, open = setup === 'tool:' + x.tool || (using && setup !== 'tool:-' + x.tool);
+  let state = x.by, act = '', more = '';
+  const cmd = '<code>' + esc(x.login) + '</code>';
+  const login = '<p class="hint">' + (x.then ? tr('点「打开终端登录」会打开「终端」并运行 {cmd}，{then}。', {cmd: cmd, then: esc(x.then)}) : tr('点「打开终端登录」会打开「终端」并运行 {cmd}，按提示登录（多数会跳到浏览器）。', {cmd: cmd})) +
+      '</p><div class="rw"><button class="b" data-do="tools-check" data-tool="' + x.tool + '">' + (x.failed ? tr('再试一次') : tr('我登录好了')) + '</button><span class="hint">' + (x.failed ? tr('登录好或者改好设置后点这里，会马上再试一句') : tr('在终端里登录好后点这里')) + '</span></div>' +
+    (x.key ? '<p class="hint">' + tr('想用 API 密钥：在终端里设置 {key} 后重新打开 Co Team 3。', {key: '<code>' + esc(x.key) + '</code>'}) + '</p>' : '');
+  if (x.trying) state = tr('正在确认能不能用…');
+  if (x.ready){
+    act = using ? '<span class="on">' + IC.check + tr('正在用') + '</span>' : '<button class="b" data-do="pick" data-set="tool" data-v="' + x.tool + '">' + tr('用它写草稿') + '</button>';
+    // what was chosen ('' its own default); one chosen that is no longer listed is still said as it is
+    const picked = S.tool_model || '', list = x.models.map(m => [m.id, m.name || m.id || tr('默认'), !!m.off]);
+    if (!list.some(o => o[0] === picked)) list.push([picked, picked || tr('默认')]);
+    more = (using ? '<div class="rw"><span>' + tr('模型') + '</span>' + (x.models.length ? choose('model', list, picked, tr('模型')) : '<span class="hint">' + tr('正在读取这个工具有哪些模型…') + '</span>') +
+        '<span class="hint">' + tr('模型越强，草稿越慢、花费越多') + '</span></div>' : '') +
+      '<p class="hint">' + [x.version ? tr('版本 {v}', {v: esc(x.version)}) : '', x.signed_in ? (x.account ? tr('已登录（{who}）', {who: esc(x.account)}) : tr('已登录')) : '', x.path ? tr('装在 {path}', {path: esc(x.path)}) : ''].filter(Boolean).join(' · ') + '</p>';
+  } else if (x.installed){
+    state = x.trying ? tr('正在确认能不能用…') : x.failed ? tr('试过了，没写出来：{why}', {why: x.failed}) : tr('没有登录');
+    act = '<button class="b" data-do="tool-login" data-tool="' + x.tool + '">' + tr('打开终端登录') + '</button>';
+    more = login;
+  } else if (x.installing){
+    state = tr('正在安装，大约一两分钟…'); act = '<span class="on dim">' + tr('正在安装…') + '</span>';
+  } else {
+    if (x.install_error) state = tr('没有装成：{why}', {why: x.install_error.split('\n').slice(-1)[0]});
+    act = x.install ? '<button class="b" data-do="tool-install" data-tool="' + x.tool + '">' + tr('安装') + '</button>' : '<button class="b" data-do="setup" data-name="tool:' + x.tool + '">' + tr('怎么安装') + '</button>';
+    more = (x.install ? '<p class="hint">' + tr('点「安装」会在后台运行 {tool} 官方的安装命令：{cmd}。装好后还要登录一次才能用。', {tool: esc(x.label), cmd: '<code>' + esc(x.install) + '</code>'}) + '</p>' :
+        '<p class="hint">' + tr('这台电脑上缺少安装它要用的 Node.js，没法一键安装。') + '</p>') +
+      (x.install_error ? '<pre class="er">' + esc(x.install_error) + '</pre>' : '') +
+      '<p class="hint">' + tr('官网的安装说明：') + '<a class="ln" href="' + esc(x.link) + '">' + esc(x.link.replace(/^https:\/\//, '')) + '</a></p>';
+  }
+  return '<div class="row' + (open ? ' open' : '') + '"><span class="tile tx">' + esc(x.label.slice(0, 2)) + '</span>' +
+    '<button class="t fold" data-do="setup" data-name="' + (open ? (using ? 'tool:-' + x.tool : '') : 'tool:' + x.tool) + '" aria-expanded="' + open + '">' + esc(x.label) + '<small>' + esc(state) + '</small></button>' +
+    act + '<button class="xb" data-do="setup" data-name="' + (open ? (using ? 'tool:-' + x.tool : '') : 'tool:' + x.tool) + '" aria-label="' + (open ? tr('收起') : tr('展开')) + '">' + (open ? IC.down : IC.right) + '</button></div>' +
+    (open ? '<div class="setup">' + more + '</div>' : '');
+}
+var agentCmd = '';          // the command that installs the agent on a Mac, with its one-time code (relay/web.py)
+// how the agent is put on a Mac: a command for the Terminal, made when it is asked for (its code lasts ten minutes)
+function installBox(){
+  if (!agentCmd) return '<div class="rw" style="margin-top:10px"><button class="b pri" data-do="agent-code">' + tr('在 Mac 上装 Agent') + '</button></div>' +
+    '<p class="hint">' + tr('只能装在 Apple 芯片（M1 及以后）的 Mac 上。装好后不用开着任何窗口，开机自动运行。') + '</p>';
+  return '<p class="hint" style="margin-top:10px">' + tr('在要装的那台 Mac 上：') + '<br>' + tr('1. 打开「终端」（按 ⌘ 空格，搜「终端」）') + '<br>' + tr('2. 粘贴下面这行，按回车') + '<br>' + tr('3. 看到「装好了」后回到这个页面，几秒后这里就和 Mac 应用一样') + '</p>' +
+    '<div class="sel" style="font:12px ui-monospace,Menlo,monospace;background:var(--fill);border-radius:8px;padding:10px 12px;word-break:break-all;margin:8px 0">' + esc(agentCmd) + '</div>' +
+    '<div class="rw"><button class="b pri" data-do="copy-cmd">' + tr('复制这行') + '</button><span class="hint">' + tr('10 分钟内有效，只能用一次。过期了再点一次重新生成：') + '</span><button class="lk" data-do="agent-code">' + tr('重新生成') + '</button></div>';
+}
+/* what my agent does not write in a reply: a box of lines, saved with its button as a note on a colleague is; the
+   default is there until its owner saves their own (S.unsaid), and a cleared box keeps nothing out */
+const unsaidLines = t => String(t || '').split('\n').map(x => x.trim()).filter(Boolean).join('\n');
+function unsaidBox(first){
+  const now = kept.unsaid != null ? kept.unsaid : S.unsaid, changed = unsaidLines(now) !== unsaidLines(S.unsaid);
+  const state = changed ? tr('还没保存') : !unsaidLines(S.unsaid) ? tr('现在是空的') : unsaidLines(S.unsaid) === unsaidLines(S.unsaid_default) ? tr('现在用的是默认的几条') : tr('你改过，和默认的不一样');
+  return '<div class="sec ns"><h5>' + tr('Agent 回答时不说的事') + '</h5>' +
+    '<p class="hint">' + (first ? tr('Agent 查资料时可能会看到这些内容，但不会写进回答。同事问的事要用到这些才答得了，草稿会等你确认。一行写一条。') :
+      tr('Agent 查资料时可能会看到这些内容，但不会写进回答。同事问的事要用到这些才答得了，草稿会等你确认，上面的开关关着也一样。一行写一条。')) + '</p>' +
+    '<textarea data-f="unsaid" data-keep rows="7" maxlength="2000" placeholder="' + tr('例如：客户的报价和合同金额') + '" aria-label="' + tr('Agent 回答时不说的事') + '">' + esc(now) + '</textarea>' +
+    (unsaidLines(now) ? '' : '<p class="warnline">' + tr('清空后，Agent 不会刻意避开任何内容。') + '</p>') +
+    '<div class="rw"><button class="b pri" data-do="unsaid-save"' + (changed ? '' : ' disabled') + '>' + tr('保存') + '</button>' +
+    (unsaidLines(now) !== unsaidLines(S.unsaid_default) ? '<button class="lk" data-do="unsaid-reset">' + tr('恢复默认') + '</button>' : '') + '<span class="st2">' + state + '</span></div></div>';
+}
+function agent(){
+  if (far() && part !== 'account'){          // nothing of an agent is set in a browser with no computer behind it
+    return {title: tr('我的 Agent'), parts: [['mac', 'Agent', 'claude'], ['account', tr('账号'), 'person']], at: 'mac', body: '<div class="sec"><h5>' +
+      (S.mac ? tr('你的 Mac 现在没开') + '</h5><p class="hint">' + tr('同事问你的问题，由你 Mac 上的 Agent 查资料、写草稿。那台电脑开着、Co Team 3 在运行时，这里和 Mac 上一样：能查的资料、起草工具、回答方式都能在这里设置，草稿也在这里确认。') +
+          '<br>' + tr('现在可以在这里直接写回答。') + '</p>' +
+          '<p class="hint">' + tr('那台 Mac 上要是只装了 Co Team 3 应用，关掉应用 Agent 就停了。在那台 Mac 上装一个后台 Agent，不开应用也会起草：') + '</p>' :
+        tr('你还没有 Agent') + '</h5><p class="hint">' + tr('现在同事的问题直接给你，在这里写回答发出。') + '<br>' +
+          tr('在你的 Mac 上装 Agent 后，它会先查那台电脑上的资料（Claude Code 的会话、本机文件夹、Notion 等）写好草稿，等你在这里确认。能查什么、用哪个起草工具，也都在这里设置。') + '</p>') +
+      installBox() + '</div>'};
+  }
+  let parts = [['reads', tr('能查的资料'), 'books'], ['answers', tr('回答方式'), 'check'], ['tool', tr('起草工具'), 'claude']].concat(window.latShell ? [['quick', tr('快捷提问'), 'keys']] : [], [['account', tr('账号'), 'person']]);
+  const at = parts.some(p => p[0] === part) ? part : 'reads', on = S.readers.filter(s => s.on && s.ok), ok = S.tool && on.length;
+  let body, name = '', back = '';
+  if (at === 'reads' && adding){          // adding a system: which one, then what it needs
+    const what = kindOf(adding).label;
+    name = adding === 'pick' ? tr('添加其他系统') : /^[A-Za-z]/.test(what) ? tr('添加 {what}', {what: what}) : tr('添加{what}', {what: what});
+    back = adding === 'pick' ? 'add-done' : 'add';
+    body = adding === 'pick' ? sitePick() : siteForm(adding);
+  } else if (at === 'reads'){
+    const gok = S.google.client && S.google.kind !== 'web';          // a "Web application" client: Google refuses every member's connection
+    const can = s => !s.ok && !s.banned && (s.name === 'notion' || s.name === 'localdocs' || !!s.site || !!(S.google.services[s.name] && gok));
+    const rules = (S.roster.rules && S.roster.rules.banned_kinds) || [];
+    const add = rules.indexOf('sites') >= 0 ? '<p class="hint" style="margin-top:6px">' + tr('团队规则不允许查自己添加的系统。') + '</p>' :
+      '<button class="addb" data-do="add">' + IC.plus + '<span>' + tr('添加其他系统') + '</span><small>' + tr('公司的 Confluence、Jira、GitLab，或者别的能用令牌读的网站') + '</small></button>';
+    const rest = S.readers.filter(s => !s.ok && !can(s)), waits = rest.some(s => !s.banned && S.google.services[s.name]);       // Google's, which wait for what the team shares
+    const group = (name, list, more) => list.length ? '<div class="sec"><h5>' + name + '</h5><div class="ls">' + list.map(source).join('') + '</div>' + (more || '') + '</div>' : '';
+    body = '<div class="st' + (ok ? '' : ' no') + '"><i></i><div><b>' + (ok ? tr('你的 Agent 可以替你起草') : !S.tool ? tr('你的 Agent 现在写不了草稿') : tr('你的 Agent 现在什么资料都查不到')) + '</b><small>' +
+        (ok ? tr('这台电脑开着时，同事的问题几秒内开始起草；合上盖子时先存着，打开后一起处理。') : !S.tool ? tr('这台电脑上还没有能用的起草工具，同事的问题要你自己回答。到「起草工具」里装一个并登录。') : tr('下面的资料都关着。至少打开一类，它才写得出有依据的草稿。')) + '</small></div></div>' +
+      group(tr('已可用'), S.readers.filter(s => s.ok)) +
+      '<div class="sec"><h5>' + tr('可以连接') + '</h5>' + (S.readers.filter(can).length ? '<div class="ls">' + S.readers.filter(can).map(source).join('') + '</div>' : '') + add + '</div>' +
+      // an admin can set it up: a line that looks like the one that adds a system, and goes to where it is set up
+      group(tr('现在用不了'), rest, !waits ? '' : S.google.client ? (S.roster.admin ? '<button class="addb" data-do="team" data-part="shared">' + IC.link + '<span>' + tr('换掉团队的 Google 连接') + '</span>' +
+          '<small>' + tr('现在共用的是「网页应用」类型的，成员都连不上。打开「共用的连接」，按步骤换一个「桌面应用」类型的') + '</small></button>' :
+          '<p class="hint" style="margin-top:4px">' + tr('团队的 Google 连接设置得不对，成员都连不上，要管理员在「团队」的「共用的连接」里换一个。') + '</p>') :
+        S.roster.admin ? '<button class="addb" data-do="team" data-part="shared">' + IC.link + '<span>' + tr('设置团队的 Google 连接') + '</span>' +
+          '<small>' + tr('打开「团队」里的「共用的连接」。放好一次，每个人就能连接自己的 Google 账号，查上面这几类') + '</small></button>' :
+        '<p class="hint" style="margin-top:4px">' + tr('Google 的这几类，要管理员先在「团队」的「共用的连接」里设置好，之后你就能连接自己的 Google 账号。') + '</p>') +
+      '<p class="hint">' + tr('关掉的那一类，Agent 完全查不到。同事只看得到你开了哪几类，看不到里面的内容。连接只存在这台电脑上，都只有读取的权限。') + '</p>';
+  } else if (at === 'answers'){          // does an answer wait for its owner: one switch, and what waits for them whichever way it is set
+    const first = S.confirm !== false;
+    body = '<div class="ls"><div class="row"><div class="t">' + tr('回答发出前由我确认') + '<small>' + (first ? tr('Agent 写好草稿后等你确认，你点了确认才发出') : tr('Agent 写好就直接发给提问的人。它拿不准的、没写出来的，仍然等你确认')) + '</small></div>' +
+        '<button class="sw" role="switch" aria-checked="' + first + '" data-do="confirm-first" data-on="' + !first + '" aria-label="' + tr('回答发出前由我确认') + '"></button></div></div>' +
+      (first ? '' : '<div class="sec"><h5>' + tr('这几种情况仍然等你确认') + '</h5><p class="hint">' + [tr('Agent 标了拿不准的地方'), tr('Agent 没写出回答'), tr('Agent 有操作被拦下'), tr('回答要用到下面「不说的事」'), tr('你点了「重新回答」或「让它重写」')].join('<br>') + '</p></div>') +
+      unsaidBox(first) +
+      '<p class="hint">' + tr('这些设置只管你自己的 Agent，保存在这台电脑上，同事看不到「不说的事」写了什么。同事提问前能看到你的 Agent 是不是直接回答。直接发出的回答会标明「Agent 自动回答，本人没看过」，你随时可以点「重新回答」改正。') + '</p>';
+  } else if (at === 'tool'){
+    // a card that says which tool writes the drafts now; under it every tool, by how far it is from writing them
+    const chosen = S.tool_chosen || S.tool, c = S.tools.filter(x => x.tool === chosen)[0], now = S.tools.filter(x => x.tool === S.tool)[0];
+    // why the one chosen does not write now, said whole (its name and the one writing meanwhile in it)
+    const why = (x, n) => !x.installed ? tr('你选的 {tool} 没有装，先由 {now} 来写；{tool} 能用了会自动换回去。', n) : x.failed ? tr('你选的 {tool} 试过了没写出来，先由 {now} 来写；{tool} 能用了会自动换回去。', n) :
+      tr('你选的 {tool} 没有登录，先由 {now} 来写；{tool} 能用了会自动换回去。', n);
+    const group = (name, list) => list.length ? '<div class="sec"><h5>' + name + '</h5><div class="ls">' + list.map(toolRow).join('') + '</div></div>' : '';
+    body = '<div class="st' + (now ? '' : ' no') + '"><i></i><div><b>' + (now ? tr('正在用 {tool} 写草稿', {tool: esc(now.label)}) : tr('你的 Agent 现在写不了草稿')) + '</b><small>' +
+        (!now ? tr('这台电脑上还没有能用的起草工具，同事的问题要你自己回答。在下面装一个并登录。') :
+          c && c !== now ? why(c, {tool: esc(c.label), now: esc(now.label)}) :
+          tr('同事问你问题时，由 {tool} 查资料、写草稿。费用算在你自己的 {tool} 账号上。', {tool: esc(now.label)})) + '</small></div></div>' +
+      group(tr('能用'), S.tools.filter(x => x.ready)) + group(tr('还差一步'), S.tools.filter(x => x.installed && !x.ready)) + group(tr('可以安装'), S.tools.filter(x => !x.installed)) +
+      '<p class="hint">' + tr('每个工具能查的东西完全一样，只能查、不能改。费用算在你自己这个工具的账号上。') + '</p>';
+  } else if (at === 'quick'){
+    body = '<div class="ls"><div class="row"><div class="t">' + tr('呼出提问框的按键') + '<small>' + tr('在任何应用里按下，屏幕中间出现提问框：选同事、写问题、按回车发出') + '</small></div>' +
+      choose('quick-key', S.quick_keys.map(k => [k.key, k.label]), S.quick_key, tr('呼出提问框的按键')) + '</div></div>' +
+      '<p class="hint">' + tr('按了没有反应，多半是这组键被别的应用占用了，换一组试试。点菜单栏图标里的「快捷提问」也能打开。') + '</p>';
+  } else {
+    body = '<div class="ls"><div class="row"><div class="t">' + tr('同事看到的名字') + '</div><input type="text" data-f="my-name" data-keep value="' + esc(S.me) + '" style="width:200px" aria-label="' + tr('同事看到的名字') + '"><button class="b" data-do="name">' + tr('保存') + '</button></div>' +
+      // its name is said in both languages: whoever picked the one they cannot read still finds it
+      '<div class="row"><div class="t">语言 / Language</div>' + choose('lang', [['zh', '中文'], ['en', 'English']], lang(), '语言 / Language') + '</div>' +      // zh-only: said in both languages on purpose
+      '<div class="row"><div class="t">' + tr('登录的邮箱') + '<small class="sel">' + esc(S.id) + '</small></div><button class="b" data-do="logout">' + tr('退出登录') + '</button></div>' +
+      '<div class="row"><div class="t">' + tr('服务器') + '<small class="sel">' + esc(S.relay) + '</small></div></div>' +
+      '<div class="row"><div class="t">' + tr('发送使用情况') + '</div><button class="sw" role="switch" aria-checked="' + (S.usage !== false) + '" data-do="usage" data-on="' + (S.usage === false) + '" aria-label="' + tr('发送使用情况') + '"></button></div>' +
+      (S.web ? '' : '<div class="row"><div class="t">' + tr('发送诊断信息') + '<small>' + tr('应用出问题时，把这台电脑上最近的日志发给服务器的管理员。发之前你会先看到全部内容。') + '</small></div>' +
+        (diag === null ? '<button class="b" data-do="diag-open"' + (diagBusy === 'reading' ? ' disabled>' + tr('正在读取…') : '>' + tr('查看要发的内容')) + '</button>' : '') + '</div>') + '</div>' +
+      (S.web || diag === null ? '' : '<div class="sec"><h5>' + tr('要发送的内容') + '</h5><textarea readonly rows="8" style="width:100%;font:12px ui-monospace,SFMono-Regular,Menlo,monospace" aria-label="' + tr('要发送的内容') + '">' + esc(diag) + '</textarea>' +
+        '<input type="text" data-f="diag-note" data-keep maxlength="500" placeholder="' + tr('出了什么问题（可以不写）') + '" aria-label="' + tr('出了什么问题') + '" style="width:100%;margin-top:8px">' +
+        '<div class="rw"><button class="b pri" data-do="diag-send"' + (diagBusy === 'sending' ? ' disabled>' + tr('正在发送…') : '>' + tr('发送')) + '</button><button class="b" data-do="diag-close"' + (diagBusy ? ' disabled' : '') + '>' + tr('不发了') + '</button></div></div>') +
+      (S.keychain ? '<p class="hint">' + tr('登录信息保存在系统的「钥匙串」里，不写在文件里。') + '</p>' : '');
+  }
+  if (far()) parts = [['mac', 'Agent', 'claude'], ['account', tr('账号'), 'person']];
+  return {title: tr('我的 Agent'), parts: parts, at: at, body: body, name: name, back: back};
+}
+
+// A draft is kept by the core a moment after the last key, quietly (the page is not drawn again under the hand): the
+// other window of the same computer (the Mac app, or a browser) shows it at its next look. Once this window has left
+// the draft and the core has it, the draft here is the core's again, so what the other window changes shows here too.
+function keepDraft(ed){
+  const id = ed.dataset.draft, conv = ed.dataset.conv;
+  clearTimeout(saving[id]);
+  saving[id] = setTimeout(() => {
+    delete saving[id];
+    const text = drafts[id];
+    if (text == null || !conv) return;
+    fetch('/api/draft', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({id: conv, q: id, text: text})})
+      .then(r => r.json()).then(d => {
+        if (!d.ok) return;
+        const z = T && T.zones.find(x => x.q === id);
+        if (z) z.draft.text = text;
+        keptDraft[id] = text;
+        settleDrafts();
+      }).catch(() => {});
+  }, 700);
+}
+// What was changed here stays here while it is being changed: the change is not kept yet, or a key was pressed in it
+// a moment ago. Otherwise the core's draft is shown, which the other window may have changed since. (Not "the caret
+// is in it": a window left with its caret in a draft keeps it there, and shows its own old words when its owner is back.)
+const TYPING = 5000;
+function settleDrafts(){
+  for (const id of Object.keys(drafts)){
+    if (!saving[id] && drafts[id] === keptDraft[id] && Date.now() - (typedAt[id] || 0) > TYPING){ delete drafts[id]; delete keptDraft[id]; }
+  }
+}
+document.addEventListener('focusout', settleDrafts);
+window.addEventListener('blur', settleDrafts);
+document.addEventListener('input', e => { const ed = e.target.closest && e.target.closest('[data-draft]'); if (ed){ drafts[ed.dataset.draft] = ed.isContentEditable ? mdOf(ed) : ed.value; typedAt[ed.dataset.draft] = Date.now(); keepDraft(ed); }
+  if (e.target.dataset.f === 'unsaid'){ kept.unsaid = e.target.value; render(); }
+  if (e.target.dataset.f === 'site-url'){ const fm = e.target.closest('.fm'); kept['site-url'] = e.target.value; if (fm) fm.classList.toggle('cloud', cloudy(fm.dataset.kind, e.target.value)); } });
+// into the laid-out draft, what is pasted goes as plain text: not the look of the page it was copied from
+document.addEventListener('paste', e => { if (!e.target.closest || !e.target.closest('.rich')) return;
+  e.preventDefault(); document.execCommand('insertText', false, (e.clipboardData || window.clipboardData).getData('text/plain')); });
+try { document.execCommand('defaultParagraphSeparator', false, 'p'); } catch (x) {}
+document.addEventListener('compositionstart', () => { composing = true; });
+document.addEventListener('compositionend', () => { composing = false; });
+// what is picked in "my agent" (the tool, its model, the quick question keys) is saved the moment it is picked
+function pick(what, v){
+  menu = '';
+  if (what === 'tool'){ if (v === S.tool) return render(); S.tool_chosen = S.tool = v; S.tool_model = ''; setup = ''; render();
+    return post('tool', {tool: v, model: ''}).then(r => { if (r.ok) tell(tr('已改用 {tool}，下一份草稿开始用它。', {tool: label(v)})); }); }
+  if (what === 'model'){ if (v === S.tool_model) return render(); S.tool_model = v; return post('tool', {tool: S.tool_chosen || S.tool, model: v}).then(r => { if (r.ok) tell(tr('已保存，下一份草稿开始用它。')); }); }
+  if (what === 'lang'){ if (v === lang()) return render(); S.lang = v; shown = ''; return post('lang', {lang: v}); }
+  if (what === 'quick-key'){ if (v === S.quick_key) return render(); S.quick_key = v; return post('quick-key', {key: v}).then(r => { if (r.ok) tell(v ? tr('已保存，几秒后生效。') : tr('已保存，不再用快捷键。')); }); }
+  return render();
+}
+// the drafting tools are looked at again the moment their page is opened (and when its owner says they signed in)
+function lookTools(tool){
+  return post('tools-check', tool ? {tool: tool, again: true} : {}).then(r => { if (r.ok){ S.tools = r.tools; S.tool = r.tool;
+    if (tool){ const c = S.tools.filter(x => x.tool === tool)[0] || {};
+      tell(c.trying ? tr('正在试 {tool}，试完这里会自己更新。', {tool: label(tool)}) : c.installed ? tr('还是没有登录，登录好再点一次。') : tr('还是没有找到，装好再点一次。')); } else render();
+    whileTrying(); } });
+}
+function whileTrying(){
+  clearTimeout(whileTrying.t);
+  if (!S.tools || !S.tools.some(x => x.trying) || sheet !== 'agent') return;
+  whileTrying.t = setTimeout(() => load(true).then(() => { render(); whileTrying(); }), 3000);
+}
+function label(t){ const x = S.tools.filter(y => y.tool === t)[0]; return x ? x.label : t; }
+function focusOn(key){ const e = document.querySelector('[data-f="' + key + '"]'); if (e) e.focus(); return null; }
+const SITE_BOXES = ['site-name', 'site-url', 'site-user', 'site-token', 'site-auth', 'site-header', 'site-check', 'site-how', 'site-new'];
+function shut(){ sheet = ''; setup = ''; adding = ''; menu = ''; asking = null; err = said = ''; forget.apply(null, ['my-name', 'dirs', 'notion-token', 'unsaid'].concat(SITE_BOXES)); render(); }       // the dialog goes away; what was typed and not saved is not kept
+document.addEventListener('keydown', e => {
+  if (menu){          // the unfolded choices take the keys: Esc folds them away, the arrows go up and down
+    const all = [].slice.call(document.querySelectorAll('.mn [role=option]')), at = all.indexOf(document.activeElement);
+    if (e.key === 'Escape'){ const was = menu; menu = ''; render(); const b = document.querySelector('[data-menu="' + was + '"]'); if (b) b.focus(); return; }
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp'){ e.preventDefault(); const to = all[(at + (e.key === 'ArrowDown' ? 1 : all.length - 1)) % all.length]; if (to) to.focus(); return; }
+    if (e.key === 'Tab'){ menu = ''; render(); return; }
+  }
+  if (e.key === 'Escape'){ if (asking){ asking = null; return render(); } if (adding && sheet === 'agent'){ adding = adding === 'pick' ? '' : 'pick'; err = ''; return render(); } if (setup){ setup = ''; forget('dirs', 'notion-token'); return render(); } if (sheet) return shut(); }
+  if ((e.metaKey || e.ctrlKey) && e.key === 'Enter'){ const b = document.querySelector('[data-do="confirm"]:not(:disabled)'); if (b && !sheet){ e.preventDefault(); b.click(); } return; }
+  // Enter sends a question; not while a Chinese input method is still composing the word
+  if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.keyCode !== 229 && e.target.dataset && e.target.dataset.ask != null){ e.preventDefault(); const b = document.querySelector('[data-do="ask"]'); if (b) b.click(); }
+});
+document.addEventListener('click', e => {
+  if (menu && !e.target.closest('.pp')){ menu = ''; render(); return; }        // a click beside the unfolded choices only folds them away
+  if (e.target.classList.contains('grab')) return;        // what the window is moved by: moving it does not close a dialog
+  if (e.target.closest('[data-stop]') && !e.target.closest('[data-stop] button')) return;      // a click inside a dialog is not a click beside it
+  // a link in a message opens in the browser (the window itself goes nowhere else); in the draft being written, a click only puts the caret there
+  const ln = e.target.closest('a[data-href]');
+  if (ln && !ln.closest('.rich')){ e.preventDefault(); if (S && S.web) return void window.open(ln.getAttribute('data-href'), '_blank', 'noopener'); return post('open-link', {url: ln.getAttribute('data-href')}); }
+  const b = e.target.closest('button,[data-do]'); if (!b) return;
+  if (b.dataset.peer){          // the colleague is picked at once, with their conversation as it was last fetched; the newest follows
+    const to = b.dataset.peer; peer = to; err = said = ''; asking = null; sheet = setup = ''; menu = '';
+    return (threads[to] ? Promise.resolve(threads[to]) : fetchThread(to)).then(t => { if (peer === to){ T = t; render(); } return load(true); });
+  }
+  const d = b.dataset, id = d.id;
+  switch (d.do){
+    case 'start': return post('login-start', {email: val('email'), relay: val('relay'), official: !val('relay')});
+    case 'own': own = true; return render();
+    case 'finish': return post('login-finish', {code: val('code')}).then(r => { if (r.ok) forget('code', 'email', 'relay'); });
+    case 'restart': return post('login-start', {email: ''}).then(() => { err = ''; S.sent = false; shown = ''; render(); });
+    case 'create': return post('create-team', {name: val('team-name'), code: val('team-code')}).then(r => { if (r.ok) forget('team-name', 'team-code'); });
+    case 'logout': sheet = ''; ap = {view: '', mac: '', people: '', more: false, mailed: false}; return post('logout');
+    // asking for an invitation code
+    case 'ap-pick': { const kv = d.name.split(':'); ap = Object.assign({}, ap, {[kv[0]]: kv[1]}); return render(); }
+    case 'ap-more': ap = Object.assign({}, ap, {more: true}); return render();
+    case 'ap-own': ap = Object.assign({}, ap, {view: 'own'}); err = ''; return render();
+    case 'ap-back': ap = Object.assign({}, ap, {view: ''}); err = ''; forget('team-code'); return render();
+    case 'ap-web': ap = Object.assign({}, ap, {view: 'team'}); err = ''; return render();
+    case 'ap-dl': ap = Object.assign({}, ap, {view: 'dl'}); err = ''; render(); location.href = '/download/mac'; return;      // a file to keep: the page stays
+    case 'ap-send': return post('apply', {mac: ap.mac, people: ap.people, role: val('ap-role'), why: val('ap-why')}).then(r => { if (r.ok) forget('ap-role', 'ap-why'); });
+    case 'ap-mail': return post('apply-mail').then(r => { if (r.ok){ ap = Object.assign({}, ap, {mailed: true}); render(); } });
+    case 'claim': return post('claim');
+    // a dialog opens at once with what is known; what is newest follows
+    case 'team': sheet = 'team'; part = d.part || 'members'; setup = ''; asking = null; menu = ''; err = said = ''; render(); return load(true);
+    case 'agent': sheet = 'agent'; part = d.part || 'reads'; setup = ''; adding = ''; asking = null; menu = ''; err = said = ''; render(); return load(true).then(() => part === 'tool' ? lookTools() : null);
+    case 'part': part = d.part; setup = ''; adding = ''; menu = ''; asking = null; err = said = ''; render(); return part === 'tool' ? lookTools() : null;
+    case 'menu': {          // unfold the choices under this button (or fold them away); the keys go to the one chosen now
+      menu = menu === d.menu ? '' : d.menu; render();
+      const on = document.querySelector('.mn [aria-selected=true]') || document.querySelector('.mn [role=option]'); if (on) on.focus();
+      return null;
+    }
+    case 'pick': return pick(d.set, d.v);
+    case 'tools-check': return lookTools(d.tool || S.tool_chosen || S.tool);
+    case 'tool-login': return post('tool-login', {tool: d.tool}).then(r => { if (r.ok){ setup = 'tool:' + d.tool; tell(tr('已打开「终端」。在里面登录好后，回到这里点「我登录好了」。')); } });
+    case 'tool-install': asking = {type: 'install', id: d.tool}; return render();
+    case 'tool-install-yes': { const t = asking && asking.id; asking = null; if (!t) return render();
+      return post('tool-install', {tool: t}).then(r => { if (r.ok){ setup = 'tool:' + t; tell(r.said || tr('正在安装 {tool}，装好后这里会自己更新。', {tool: label(t)})); return lookSoon(t); } }); }
+    case 'close': return shut();
+    case 'agent-code': return post('agent-code').then(r => { if (r.ok){ agentCmd = r.command; render(); } });
+    case 'copy-cmd': return navigator.clipboard.writeText(agentCmd).then(() => tell(tr('已复制，到那台 Mac 的「终端」里粘贴')), () => tell(tr('没能复制，请选中那一行手动复制')));
+    case 'setup': {         // the way to connect a source is unfolded under its line, or folded away again
+      setup = setup === d.name ? '' : d.name || ''; err = ''; forget('dirs', 'notion-token'); render();
+      const box = document.querySelector('.setup input, .setup textarea'); if (box) box.focus();
+      return null;
+    }
+    case 'ask': {
+      const key = 'q:' + peer, text = val(key), go = goingOn && goingOn.peer === peer ? goingOn : null; if (!text) return null;
+      clearBox(key); jump = 'ml:' + peer; goingOn = null;           // the box is empty at once; the conversation shows the new question
+      if (T) T = Object.assign({}, T, {messages: T.messages.concat([{id: 'local-' + Date.now(), kind: 'q', out: true, at: Date.now() / 1000, text: text, by: S.me,
+        waiting: true, progress: 'sent', quote: go ? go.text : '', conv: '', deletable: false}])});
+      render();         // there at once, as sent; what the program says of it follows (post -> load)
+      return post('ask', {to: peer, text: text, quote: go ? go.text : ''}).then(r => { if (!r.ok){ kept[key] = text; goingOn = go; shown = ''; render(); } });
+    }
+    case 'copy': { const m = T && T.messages.find(x => x.id === id); return m ? copyText(m.text) : null; }
+    case 'go-on': { const m = T && T.messages.find(x => x.id === id); if (!m) return null; goingOn = {peer: peer, id: id, text: m.text}; render(); return focusOn('q:' + peer); }
+    case 'go-off': goingOn = null; render(); return focusOn('q:' + peer);
+    case 'basis': open[id] = !open[id]; return render();
+    // a draft is for one question (id), in its conversation (d.conv)
+    case 'revise': return post('revise', {id: d.conv, q: id, ask: val('revise:' + id), text: drafts[id]}).then(r => { if (r.ok){ delete drafts[id]; clearBox('revise:' + id); } });
+    case 'confirm': {
+      // not written in: the draft goes as the agent wrote it, letter for letter; written in: what the box shows, as text
+      const box = document.querySelector('[data-draft="' + id + '"]'), z = T && T.zones.find(x => x.q === id);
+      const text = (drafts[id] == null && z ? z.draft.text || '' : box ? (box.isContentEditable ? mdOf(box) : box.value) : '').trim();
+      if (T && z){          // the draft goes away and the answer is there at once; what the program says follows
+        T = Object.assign({}, T, {zones: T.zones.filter(x => x.q !== id), messages: T.messages.map(m => m.id === id ? Object.assign({}, m, {waiting: false}) : m)
+          .concat([{id: 'local-' + Date.now(), kind: 'a', out: !T.me, at: Date.now() / 1000, text: text, by: S.me, answer: 'answered', covers: [id], auto: false, conv: z.conv, deletable: false}])});
+        jump = 'ml:' + peer; render();
+      }
+      return post('draft', {id: d.conv, q: id, text: text}).then(() => post('confirm', {id: d.conv, q: id, kind: 'answered', text: text})).then(r => { if (r.ok){ delete drafts[id]; jump = 'ml:' + peer; tell(tr('已发出')); } });
+    }
+    case 'decline': asking = {type: 'decline', id: id}; return render();
+    case 'decline-yes': return post('confirm', {id: d.conv, q: id, kind: 'declined', text: val('decline:' + id)}).then(r => { if (r.ok){ delete drafts[id]; clearBox('decline:' + id); asking = null; tell(tr('已告诉对方：这个问题你不回答')); } });
+    case 'talk': return post('confirm', {id: d.conv, q: id, kind: 'talk', text: ''}).then(r => { if (r.ok){ delete drafts[id]; tell(tr('已告诉对方：改成当面聊')); } });
+    case 'zone': picked = id; return render();
+    case 'about': menu = ''; asking = {type: 'about'}; kept['about'] = T.about || ''; shown = ''; render(); return focusOn('about');
+    case 'about-yes': { const text = val('about'); return post('about', {'with': peer, text: text}).then(r => { if (r.ok){ asking = null; forget('about'); tell(r.about ? tr('说明已保存，只有你看得到。') : tr('说明已清空。')); } }); }
+    case 'del': asking = {type: 'del', id: id}; render(); return focusOn('sure-no');
+    case 'again': asking = {type: 'again', id: id}; return render();
+    case 'clear': menu = ''; asking = {type: 'clear'}; render(); return focusOn('sure-no');
+    case 'cancel': asking = null; return render();
+    case 'del-yes': asking = null; return post('delete', {ids: [id]});
+    case 'clear-yes': asking = null; return post('delete', {'with': peer, all: true});
+    case 'again-yes': { const how = val('again'); asking = null; clearBox('again'); return post('again', {id: d.conv, q: id, ask: how}); }
+    case 'guide-ask': { const m = me(); if (!m) return null; peer = m.slug; return post('ask', {to: m.slug, text: SAMPLE}); }
+    case 'guide-draft': { const m = me(); if (m) peer = m.slug; return load(true); }
+    case 'guide-off': return post('guide', {off: true});
+    case 'invite': return post('invite', {text: val('invite')}).then(r => { if (r.ok){ clearBox('invite'); const sep = lang() === 'zh' ? '、' : ', ';
+      tell(tr('已邀请：{who}。', {who: (r.invited || []).join(sep)}) + (r.unmailed && r.unmailed.length ? tr('其中 {who} 的邀请邮件没有发出去，请直接告诉对方：用这个邮箱登录就能加入。', {who: r.unmailed.join(sep)}) : '')); } });
+    case 'uninvite': return post('uninvite', {id: id});
+    case 'role': return post('role', {id: id, role: d.role});
+    case 'remove': asking = {type: 'remove', id: id}; return render();
+    case 'remove-yes': asking = null; return post('remove', {id: id}).then(r => { if (r.ok) tell(tr('{name} 已移出团队。', {name: d.name}) +
+      (r.change && r.change.length ? tr('他的电脑上还留着团队共用的：{what}。需要的话请去更换。', {what: r.change.join(lang() === 'zh' ? '、' : ', ')}) : '')); });
+    case 'rules': {
+      const kinds = [].slice.call(document.querySelectorAll('[data-kind]')).filter(c => c.checked).map(c => c.dataset.kind);
+      return post('rules', {banned_kinds: kinds}).then(r => { if (r.ok) tell(tr('团队规则已保存，成员的电脑几秒内生效。')); });
+    }
+    case 'share-notion': return post('team-share', {what: 'notion', token: val('team-notion')}).then(r => { if (r.ok && !r.error){ clearBox('team-notion'); tell(tr('Notion 的集成密钥已共用给团队。')); } });
+    case 'gfile': {
+      const f = document.getElementById('gfile').files[0]; if (!f){ gcheck = tr('先点「选择文件」，选第 4 步下载的那个文件。'); return render(); }
+      const rd = new FileReader();
+      gcheck = 'checking'; err = ''; render();
+      rd.onload = () => { post('team-google-file', {text: String(rd.result), origin: location.origin}).then(r => {
+        gcheck = r.error || ''; err = ''; if (r.ok) tell(r.message); else render(); }); };
+      return rd.readAsText(f);
+    }
+    case 'reads': return post('reads', {name: d.name, on: d.on === 'true'});
+    case 'notice-settings': return post('notice-settings', {});
+    case 'notice-test': return post('notice-test', {}).then(r => { if (r.ok) tell(tr('已发出一条测试通知，看看屏幕右上角。弹出来了，这条提醒会自己消失。')); });
+    case 'notice-hush': return post('notice-hush', {}).then(r => { if (r.ok) tell(tr('好的，这台电脑上不再提醒，直到下一次又没弹出来。')); });
+    case 'usage': return post('usage', {on: d.on === 'true'}).then(r => { if (r.ok) tell(tr('已保存。')); });
+    case 'diag-open': diagBusy = 'reading'; render(); return get('diagnostics').then(r => { diag = (r && r.text) || ''; }).finally(() => { diagBusy = ''; render(); });
+    case 'diag-send': { diagBusy = 'sending'; render(); const note = val('diag-note');
+      return post('diagnostics', {text: diag, note: note}).then(r => { if (r.ok){ diag = null; forget('diag-note'); tell(tr('已发送，谢谢。')); } }).finally(() => { diagBusy = ''; render(); }); }
+    case 'diag-close': diag = null; return render();
+    case 'unsaid-save': { const box = document.querySelector('[data-f="unsaid"]'), text = box ? box.value : ''; return post('unsaid', {text: text}).then(r => { if (r.ok){ forget('unsaid'); tell(unsaidLines(r.unsaid) ? tr('已保存，只有你看得到。') : tr('已清空。Agent 不会刻意避开任何内容。')); } }); }
+    case 'unsaid-reset': { kept.unsaid = S.unsaid_default; const box = document.querySelector('[data-f="unsaid"]'); if (box) box.value = S.unsaid_default; return render(); }
+    case 'confirm-first': return post('confirm-first', {on: d.on === 'true'}).then(r => { if (r.ok) tell(d.on === 'true' ? tr('已保存。之后的回答等你确认才发出。') : tr('已保存。之后 Agent 写好就直接发出，拿不准的仍然等你确认。')); });
+    case 'name': return post('name', {name: val('my-name')}).then(r => { if (r.ok && !r.error){ forget('my-name'); tell(tr('名字已保存。')); } });
+    case 'dirs': {          // set for the first time, the folders are looked in at once; changed later, the switch stays as its owner left it
+      const first = !(S.readers.filter(s => s.name === 'localdocs')[0] || {}).ok;
+      // a line each (a comma still works). open: switched on with it, the first time (from a browser, asked once on the Mac for both)
+      return post('local-dirs', {dirs: val('dirs').split(/\s*[\n,，]\s*/).filter(Boolean), open: first}).then(r => {
+        if (!r.ok) return null;
+        forget('dirs'); setup = '';
+        if (!first) return tell(tr('文件夹已保存。'));
+        return post('reads', {name: 'localdocs', on: true}).then(q => { if (q.ok) tell(tr('文件夹已保存，你的 Agent 现在可以查这些文件夹。')); });
+      });
+    }
+    case 'notion-save': if (!val('notion-token')){ err = tr('先粘贴 Notion 的集成密钥'); return render(); }
+      return post('notion', {token: val('notion-token')}).then(r => { if (r.ok && !r.error){ clearBox('notion-token'); setup = ''; tell(tr('已用你的密钥连接 Notion，这一类已打开。')); } });
+    case 'notion-clear': { const was = S.notion; return post('notion', {token: ''}).then(r => { if (r.ok) tell(was === 'oauth' ? tr('已断开你的 Notion 账号。') : tr('已清除你自己的密钥。')); }); }
+    case 'n-oauth': return post('notion-start', {origin: location.origin}).then(r => { if (r.url) location.href = r.url; });
+    case 'add': adding = 'pick'; setup = ''; err = ''; forget.apply(null, SITE_BOXES); render(); return null;
+    case 'add-done': adding = ''; err = ''; forget.apply(null, SITE_BOXES); return render();
+    case 'add-kind': adding = d.kind; err = ''; forget.apply(null, SITE_BOXES); render(); return focusOn('site-url');
+    case 'open-page': {
+      if (!S.web) return post('open-page', {kind: d.kind, url: d.url || val('site-url')});
+      const win = window.open('', '_blank');           // opened now, while it is the click's: a window opened later is blocked
+      return post('open-page', {kind: d.kind, url: d.url || val('site-url'), address_only: true}).then(r => {
+        if (win){ if (r.ok && r.url){ win.opener = null; win.location = r.url; } else win.close(); } });
+    }
+    case 'site-save': {
+      const k = d.kind, p = kindOf(k), body = {kind: k, name: val('site-name') || p.name, url: val('site-url'), token: val('site-token'), user: val('site-user'),
+        auth: val('site-auth'), header: val('site-header'), check: val('site-check'), how: val('site-how')};
+      if (!body.name || !body.url || !body.token){ err = tr('名字、网址和令牌都要填。'); return render(); }
+      tell(tr('正在用令牌读一次 {url}…', {url: body.url.replace(/^https?:\/\//, '')}));
+      return post('site-add', body).then(r => { if (r.ok && !r.error){ adding = ''; forget.apply(null, SITE_BOXES); tell(r.message); } });
+    }
+    case 'site-token': { const t = val('site-new'); if (!t){ err = tr('先粘贴新的令牌。'); return render(); }
+      return post('site-token', {id: id, token: t}).then(r => { if (r.ok && !r.error){ clearBox('site-new'); setup = ''; tell(r.message); } }); }
+    case 'site-check': return post('site-check', {id: id}).then(r => { if (r.ok && !r.error) tell(r.message); });
+    case 'site-del': asking = {type: 'site-del', id: id}; return render();
+    case 'site-del-yes': asking = null; return post('site-delete', {id: id}).then(r => { if (r.ok){ setup = ''; tell(r.message); } });
+    case 'g-connect': return post('google-start', {origin: location.origin, service: d.name}).then(r => { if (r.url){ gwait = d.name; render(); location.href = r.url; } });
+    case 'g-forget': return post('google-forget', {service: d.name}).then(r => { if (r.ok) tell(tr('已断开，这一类也关掉了。')); });
+  }
+});
+
+// the Mac app calls this after a notification was clicked: go to the conversation it was about
+window.latOpen = function(slug){ if (slug) peer = slug; err = said = ''; asking = null; sheet = setup = ''; return load(true); };
+
+// back from Google's page: it sent the browser here with a code, which is handed to the program on this computer
+var back = new URLSearchParams(location.search);
+if ((back.get('state') || '').indexOf('coteam3notion.') === 0){         // back from Notion's consent page: the same, for Notion
+  sheet = 'agent'; part = 'reads';
+  var handed = {state: back.get('state'), code: back.get('code') || '', error: back.get('error') || ''};
+  history.replaceState(null, '', '/');
+  post('notion-finish', handed).then(r => { if (r.message) tell(r.message); });
+} else if ((back.get('state') || '').indexOf('agentteam.') === 0){
+  sheet = 'agent'; part = 'reads';
+  var handed = {state: back.get('state'), code: back.get('code') || '', error: back.get('error') || ''};
+  history.replaceState(null, '', '/');
+  post('google-finish', handed).then(r => { if (r.message) tell(r.message); });
+} else load(true);
+setInterval(() => { load(false); }, 4000);
+</script>
+</body>
+</html>
